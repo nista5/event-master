@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:30 AM 07-12-2026",
+  "last_update_time": "02:40:17 AM 07-12-2026",
   "total_matches": 384,
-  "live_match": 32,
-  "upcoming_match": 204,
+  "live_match": 36,
+  "upcoming_match": 200,
   "ended_match": 148,
   "matches": [
     {
@@ -819,6 +819,98 @@
     },
     {
       "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Arizona Cardinals Vs Philadelphia Eagles",
+      "eventInfo": {
+        "teamA": "Arizona Cardinals",
+        "teamB": "Philadelphia Eagles",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 03:05:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_334845c75401"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Denver Broncos Vs Miami Dolphins",
+      "eventInfo": {
+        "teamA": "Denver Broncos",
+        "teamB": "Miami Dolphins",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 03:05:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_92d370c8304b"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Minnesota Vikings Vs Carolina Panthers",
+      "eventInfo": {
+        "teamA": "Minnesota Vikings",
+        "teamB": "Carolina Panthers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 03:25:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_20b1f459af2b"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "New England Patriots Vs Buffalo Bills",
+      "eventInfo": {
+        "teamA": "New England Patriots",
+        "teamB": "Buffalo Bills",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 03:25:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2b2477d958de"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Gremio Vs Palmeiras",
       "eventInfo": {
@@ -1098,98 +1190,6 @@
       ],
       "id": "evt_38f0954e7439",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Arizona Cardinals Vs Philadelphia Eagles",
-      "eventInfo": {
-        "teamA": "Arizona Cardinals",
-        "teamB": "Philadelphia Eagles",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4428/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 03:05:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_334845c75401"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Denver Broncos Vs Miami Dolphins",
-      "eventInfo": {
-        "teamA": "Denver Broncos",
-        "teamB": "Miami Dolphins",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 03:05:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_92d370c8304b"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Minnesota Vikings Vs Carolina Panthers",
-      "eventInfo": {
-        "teamA": "Minnesota Vikings",
-        "teamB": "Carolina Panthers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4415/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 03:25:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_20b1f459af2b"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "New England Patriots Vs Buffalo Bills",
-      "eventInfo": {
-        "teamA": "New England Patriots",
-        "teamB": "Buffalo Bills",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 03:25:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2b2477d958de"
     },
     {
       "status": "UPCOMING",
