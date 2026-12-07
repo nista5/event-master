@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:30:23 PM 07-12-2026",
+  "last_update_time": "05:40:16 PM 07-12-2026",
   "total_matches": 451,
   "live_match": 19,
   "upcoming_match": 268,
@@ -6292,7 +6292,13 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
         "startTime": "05/12/2026 07:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LaLiga Hypermotion",
+          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ],
       "isHot": false,
       "id": "evt_c7db66d7f81b"
     },
