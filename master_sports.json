@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:50:16 PM 07-12-2026",
+  "last_update_time": "05:00:38 PM 07-12-2026",
   "total_matches": 451,
   "live_match": 18,
   "upcoming_match": 269,
@@ -788,6 +788,35 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
+      "event_name": "South Africa Vs Bangladesh",
+      "eventInfo": {
+        "teamA": "South Africa",
+        "teamB": "Bangladesh",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
+        "eventName": "ICC ODI Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/team/287712/image",
+        "startTime": "07/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "EUROSPORT - AQ",
+          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
+        }
+      ],
+      "id": "evt_36c11ac507e9",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
       "event_name": "Pakistan Women U19 Vs Thailand Women U19",
       "eventInfo": {
         "teamA": "Pakistan Women U19",
@@ -805,23 +834,6 @@
         }
       ],
       "id": "evt_b255cc3b99ee",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "South Africa Vs Bangladesh",
-      "eventInfo": {
-        "teamA": "South Africa",
-        "teamB": "Bangladesh",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
-        "eventName": "ICC ODI Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/team/287712/image",
-        "startTime": "07/12/2026 05:30:00 PM"
-      },
-      "streams": [],
-      "id": "evt_36c11ac507e9",
       "isHot": false
     },
     {
