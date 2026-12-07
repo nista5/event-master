@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:27 AM 07-12-2026",
+  "last_update_time": "08:10:27 AM 07-12-2026",
   "total_matches": 453,
-  "live_match": 23,
+  "live_match": 21,
   "upcoming_match": 269,
-  "ended_match": 161,
+  "ended_match": 163,
   "matches": [
     {
       "status": "LIVE",
@@ -610,45 +610,6 @@
       ],
       "isHot": false,
       "id": "evt_2f8d5207eb81"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Independiente Medellín Vs Atlético Nacional",
-      "eventInfo": {
-        "teamA": "Independiente Medellín",
-        "teamB": "Atlético Nacional",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6115/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6106/image",
-        "eventName": "Primera A",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
-        "startTime": "07/12/2026 05:30:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_c430f344db99"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Vancouver Whitecaps Vs San Jose Earthquakes",
-      "eventInfo": {
-        "teamA": "Vancouver Whitecaps",
-        "teamB": "San Jose Earthquakes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/21825/image",
-        "eventName": "MLS",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "07/12/2026 05:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7aca202a220d"
     },
     {
       "status": "LIVE",
@@ -9619,6 +9580,45 @@
       ],
       "isHot": false,
       "id": "evt_2b2477d958de"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Independiente Medellín Vs Atlético Nacional",
+      "eventInfo": {
+        "teamA": "Independiente Medellín",
+        "teamB": "Atlético Nacional",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6115/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6106/image",
+        "eventName": "Primera A",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
+        "startTime": "07/12/2026 05:30:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_c430f344db99"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Vancouver Whitecaps Vs San Jose Earthquakes",
+      "eventInfo": {
+        "teamA": "Vancouver Whitecaps",
+        "teamB": "San Jose Earthquakes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/21825/image",
+        "eventName": "MLS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "startTime": "07/12/2026 05:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7aca202a220d"
     }
   ]
 }
