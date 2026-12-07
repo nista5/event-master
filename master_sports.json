@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:27 AM 07-12-2026",
+  "last_update_time": "11:10:16 AM 07-12-2026",
   "total_matches": 453,
-  "live_match": 21,
+  "live_match": 20,
   "upcoming_match": 269,
-  "ended_match": 163,
+  "ended_match": 164,
   "matches": [
     {
       "status": "LIVE",
@@ -610,29 +610,6 @@
       ],
       "isHot": false,
       "id": "evt_2f8d5207eb81"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Pittsburgh Steelers Vs Houston Texans",
-      "eventInfo": {
-        "teamA": "Pittsburgh Steelers",
-        "teamB": "Houston Texans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 07:20:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b6eae02013d4"
     },
     {
       "status": "LIVE",
@@ -9619,6 +9596,29 @@
       ],
       "isHot": false,
       "id": "evt_7aca202a220d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Pittsburgh Steelers Vs Houston Texans",
+      "eventInfo": {
+        "teamA": "Pittsburgh Steelers",
+        "teamB": "Houston Texans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 07:20:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b6eae02013d4"
     }
   ]
 }
