@@ -1,12 +1,59 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:23 PM 08-12-2026",
-  "total_matches": 384,
+  "last_update_time": "11:40:22 PM 08-12-2026",
+  "total_matches": 383,
   "live_match": 28,
-  "upcoming_match": 349,
-  "ended_match": 7,
+  "upcoming_match": 346,
+  "ended_match": 9,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Siwelele FC Vs Durban City FC",
+      "eventInfo": {
+        "teamA": "Siwelele FC",
+        "teamB": "Durban City FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1113108/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/829159/image",
+        "eventName": "South African Premier Division",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/358/image/dark",
+        "startTime": "08/12/2026 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/MUUUAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/MUUUAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_15fa077aed89"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Peristeri BC Vs UCAM Murcia",
+      "eventInfo": {
+        "teamA": "Peristeri BC",
+        "teamB": "UCAM Murcia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3503/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6495/image",
+        "eventName": "Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
+        "startTime": "08/12/2026 11:30:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_067c80e24f5c"
+    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -431,84 +478,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "FC Bayern München U19 Vs Slavia Praha U19",
-      "eventInfo": {
-        "teamA": "FC Bayern München U19",
-        "teamB": "Slavia Praha U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43728/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/44163/image",
-        "eventName": "UEFA Youth League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "startTime": "08/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/DAAAQQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796739626-0-0-3355b8e39e228893962bd918dcc4f059",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "sonyliv - aq",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782"
-        },
-        {
-          "channel_name": "sonyliv - alt",
-          "stream_url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_25b1177a62e0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Club Atlético de Madrid Vs Costa Adeje Tenerife",
-      "eventInfo": {
-        "teamA": "Club Atlético de Madrid",
-        "teamB": "Costa Adeje Tenerife",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/77879/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/202971/image",
-        "eventName": "Liga F Moeve",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
-        "startTime": "08/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/DAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ed1b4517cb33"
-    },
-    {
-      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "ILT20 Vs ILT20",
       "eventInfo": {
@@ -609,48 +578,26 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Siwelele FC Vs Durban City FC",
+      "event_name": "Goals Show Xtra Vs Goals Show Xtra",
       "eventInfo": {
-        "teamA": "Siwelele FC",
-        "teamB": "Durban City FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1113108/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/829159/image",
-        "eventName": "South African Premier Division",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/358/image/dark",
-        "startTime": "08/12/2026 11:30:00 PM"
+        "teamA": "Goals Show Xtra",
+        "teamB": "Goals Show Xtra",
+        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "eventName": "UEFA Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "08/12/2026 11:40:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/MUUUAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "TNT3UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
         }
       ],
       "isHot": false,
-      "id": "evt_15fa077aed89"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Peristeri BC Vs UCAM Murcia",
-      "eventInfo": {
-        "teamA": "Peristeri BC",
-        "teamB": "UCAM Murcia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3503/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6495/image",
-        "eventName": "Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
-        "startTime": "08/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_067c80e24f5c"
+      "id": "evt_be792c6df595"
     },
     {
       "status": "LIVE",
@@ -753,6 +700,12 @@
           "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
         },
         {
+          "channel_name": "HD QUALITY ",
+          "stream_url": "https://hdl4.hzzdkj.cn/live/46858357.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
           "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.59/hls/KKKKK.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
@@ -813,28 +766,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Rasta Vechta Vs Cholet Basket",
-      "eventInfo": {
-        "teamA": "Rasta Vechta",
-        "teamB": "Cholet Basket",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/80759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3539/image",
-        "eventName": "Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
-        "startTime": "09/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_27b5dd22a88c"
-    },
-    {
-      "status": "LIVE",
       "Category": "Football",
       "event_name": "Real Madrid Vs Madrid CFF",
       "eventInfo": {
@@ -876,6 +807,45 @@
       ],
       "isHot": false,
       "id": "evt_1ddf3bf4e247"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Al-Ahli Vs Shabab Al-Ahli Dubai",
+      "eventInfo": {
+        "teamA": "Al-Ahli",
+        "teamB": "Shabab Al-Ahli Dubai",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264111/image",
+        "eventName": "AFC Champions League Elite",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "startTime": "09/12/2026 12:15:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_34e05e9a1d8d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Sampdoria Vs Modena",
+      "eventInfo": {
+        "teamA": "Sampdoria",
+        "teamB": "Modena",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2711/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2706/image",
+        "eventName": "Serie B",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "09/12/2026 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9819065fd050"
     },
     {
       "status": "LIVE",
@@ -1027,50 +997,6 @@
       ],
       "isHot": false,
       "id": "evt_e489559c08c2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Ahli Vs Shabab Al-Ahli Dubai",
-      "eventInfo": {
-        "teamA": "Al-Ahli",
-        "teamB": "Shabab Al-Ahli Dubai",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/264111/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "startTime": "09/12/2026 12:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_34e05e9a1d8d"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Sampdoria Vs Modena",
-      "eventInfo": {
-        "teamA": "Sampdoria",
-        "teamB": "Modena",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2711/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2706/image",
-        "eventName": "Serie B",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "09/12/2026 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_9819065fd050"
     },
     {
       "status": "UPCOMING",
@@ -1313,30 +1239,6 @@
       ],
       "isHot": false,
       "id": "evt_d98cfb6b791b"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Goals Show Xtra Vs Goals Show Xtra",
-      "eventInfo": {
-        "teamA": "Goals Show Xtra",
-        "teamB": "Goals Show Xtra",
-        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "eventName": "UEFA Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "startTime": "09/12/2026 01:55:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT3UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_be792c6df595"
     },
     {
       "status": "UPCOMING",
@@ -1730,12 +1632,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/406/image/dark",
         "startTime": "09/12/2026 05:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_8c879d45aa1a"
     },
@@ -2259,12 +2156,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
         "startTime": "09/12/2026 07:15:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_e214371b587b"
     },
@@ -7714,6 +7606,84 @@
       ],
       "isHot": false,
       "id": "evt_21cfb2b3913a"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "FC Bayern München U19 Vs Slavia Praha U19",
+      "eventInfo": {
+        "teamA": "FC Bayern München U19",
+        "teamB": "Slavia Praha U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43728/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/44163/image",
+        "eventName": "UEFA Youth League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
+        "startTime": "08/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/DAAAQQQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796739626-0-0-3355b8e39e228893962bd918dcc4f059",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782"
+        },
+        {
+          "channel_name": "sonyliv - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_25b1177a62e0"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Club Atlético de Madrid Vs Costa Adeje Tenerife",
+      "eventInfo": {
+        "teamA": "Club Atlético de Madrid",
+        "teamB": "Costa Adeje Tenerife",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/77879/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/202971/image",
+        "eventName": "Liga F Moeve",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+        "startTime": "08/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/DAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ed1b4517cb33"
     }
   ]
 }
