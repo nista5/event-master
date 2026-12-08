@@ -1,12 +1,182 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:33 PM 08-12-2026",
-  "total_matches": 379,
-  "live_match": 21,
-  "upcoming_match": 352,
-  "ended_match": 6,
+  "last_update_time": "11:10:18 PM 08-12-2026",
+  "total_matches": 384,
+  "live_match": 28,
+  "upcoming_match": 349,
+  "ended_match": 7,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "SK Slavia Praha Vs Surne Bilbao Basket",
+      "eventInfo": {
+        "teamA": "SK Slavia Praha",
+        "teamB": "Surne Bilbao Basket",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/361678/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5615/image",
+        "eventName": "Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
+        "startTime": "08/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "NOVA1 SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c471a59ea1db"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Fútbol Club Barcelona Vs RCD Espanyol de Barcelona",
+      "eventInfo": {
+        "teamA": "Fútbol Club Barcelona",
+        "teamB": "RCD Espanyol de Barcelona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/77889/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/38323/image",
+        "eventName": "Liga F Moeve",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+        "startTime": "08/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/NCCCAAAAQA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d3200a29c50e"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Klaipėdos Neptūnas Vs BV Chemnitz 99",
+      "eventInfo": {
+        "teamA": "Klaipėdos Neptūnas",
+        "teamB": "BV Chemnitz 99",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/58765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/26070/image",
+        "eventName": "Eurocup",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
+        "startTime": "08/12/2026 11:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_54120aff08f0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Handball",
+      "event_name": "Slovakia Vs Germany",
+      "eventInfo": {
+        "teamA": "Slovakia",
+        "teamB": "Germany",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38459/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6887/image",
+        "eventName": "European Championship Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
+        "startTime": "08/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/MUUUA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ab70fc78d08c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Handball",
+      "event_name": "Austria Vs Czechia",
+      "eventInfo": {
+        "teamA": "Austria",
+        "teamB": "Czechia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6883/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/38453/image",
+        "eventName": "European Championship Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
+        "startTime": "08/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/MUUU.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_37d5f0abf1b1"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Nea Salamina Famagusta Vs Karmiotissa Polemidion",
+      "eventInfo": {
+        "teamA": "Nea Salamina Famagusta",
+        "teamB": "Karmiotissa Polemidion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3399/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/120838/image",
+        "eventName": "Cyprus League by Stoiximan",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/171/image/dark",
+        "startTime": "08/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/NCCCAAAAQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d2e7c55025d6"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Volleyball",
+      "event_name": "Aluron CMC Warta Zawiercie Vs CV Guaguas",
+      "eventInfo": {
+        "teamA": "Aluron CMC Warta Zawiercie",
+        "teamB": "CV Guaguas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/209571/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/363296/image",
+        "eventName": "Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/586/image/dark",
+        "startTime": "08/12/2026 11:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_81df962591b1"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Volleyball",
+      "event_name": "Galatasaray Vs AO Panathinaikos",
+      "eventInfo": {
+        "teamA": "Galatasaray",
+        "teamB": "AO Panathinaikos",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/57511/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/25954/image",
+        "eventName": "Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/586/image/dark",
+        "startTime": "08/12/2026 11:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_71b43cf45bc9"
+    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -20,12 +190,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
         "startTime": "08/12/2026 10:30:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_1a3347fc9085"
     },
@@ -260,12 +425,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
         "startTime": "08/12/2026 10:00:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_5af6e8562e55"
     },
@@ -405,46 +565,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Other",
-      "event_name": "Horse Racing Vs Horse Racing",
-      "eventInfo": {
-        "teamA": "Horse Racing",
-        "teamB": "Horse Racing",
-        "teamAFlag": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
-        "teamBFlag": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
-        "eventName": "Horse Racing",
-        "event_logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
-        "startTime": "08/12/2026 06:05:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX2 SPORTS FHD.",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-        },
-        {
-          "channel_name": "FOX1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-          "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN).",
-          "stream_url": "http://193.47.62.55/hls/vavavavaq.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "2. LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/vavavava.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3c671d56b0ab"
-    },
-    {
-      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "Highlights Matches Vs Highlights Matches",
       "eventInfo": {
@@ -485,123 +605,6 @@
       ],
       "isHot": false,
       "id": "evt_a1a57442cef1"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "SK Slavia Praha Vs Surne Bilbao Basket",
-      "eventInfo": {
-        "teamA": "SK Slavia Praha",
-        "teamB": "Surne Bilbao Basket",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/361678/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5615/image",
-        "eventName": "Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
-        "startTime": "08/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "NOVA1 SPORTS FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c471a59ea1db"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Fútbol Club Barcelona Vs RCD Espanyol de Barcelona",
-      "eventInfo": {
-        "teamA": "Fútbol Club Barcelona",
-        "teamB": "RCD Espanyol de Barcelona",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/77889/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/38323/image",
-        "eventName": "Liga F Moeve",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
-        "startTime": "08/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/NCCCAAAAQA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d3200a29c50e"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Klaipėdos Neptūnas Vs BV Chemnitz 99",
-      "eventInfo": {
-        "teamA": "Klaipėdos Neptūnas",
-        "teamB": "BV Chemnitz 99",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/58765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/26070/image",
-        "eventName": "Eurocup",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
-        "startTime": "08/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_54120aff08f0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Handball",
-      "event_name": "Slovakia Vs Germany",
-      "eventInfo": {
-        "teamA": "Slovakia",
-        "teamB": "Germany",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/38459/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6887/image",
-        "eventName": "European Championship Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
-        "startTime": "08/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/MUUUA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ab70fc78d08c"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Handball",
-      "event_name": "Austria Vs Czechia",
-      "eventInfo": {
-        "teamA": "Austria",
-        "teamB": "Czechia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6883/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/38453/image",
-        "eventName": "European Championship Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
-        "startTime": "08/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/MUUU.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_37d5f0abf1b1"
     },
     {
       "status": "LIVE",
@@ -648,6 +651,231 @@
       ],
       "isHot": false,
       "id": "evt_067c80e24f5c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Villarreal Vs Sabah FK",
+      "eventInfo": {
+        "teamA": "Villarreal",
+        "teamB": "Sabah FK",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2819/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/267828/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "08/12/2026 11:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT4UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.50/hls/KKKKKA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796743632-0-0-d45ec1f992a10d6f0aa38c38c9ea6756",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=b02e33161b8e9944c3a8b52302fba293&wsABSTime=1796786833",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796743634-0-0-a0abb2b82cd839b1deb47fd4a954bab6",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://pull.niues.live/live/stream-532081_lhd.m3u8?auth_key=1796735410-0-0-f52140b0bf4e210e1a549b09c005bf9d",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 6",
+          "stream_url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796735410-0-0-c943f10332c82893e024f65d7f4f130e",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 7",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 8",
+          "stream_url": "https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 9",
+          "stream_url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=430e33be84b93263ceae06fd42d3c211&txTime=6b184802",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_284d97a23c11"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Viking FK Vs Feyenoord",
+      "eventInfo": {
+        "teamA": "Viking FK",
+        "teamB": "Feyenoord",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1164/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2959/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "08/12/2026 11:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "CBS SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "referer": "https://amazon.com",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.59/hls/KKKKK.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=ceb0cea8c4d560e3b76f9b3ed665c46b&wsABSTime=1796786822",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-13.flv?auth_key=3000001796743629-0-0-30e8b22f6af8158464a6ce473a882b4f",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796743630-0-0-f9ae66c46bf427ac80915bd67fe28e95",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://pull.niues.live/live/stream-622240_lhd.m3u8?auth_key=1796735350-0-0-8c70c3a4647a5eac802f9a79750aea31",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 6",
+          "stream_url": "https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796735350-0-0-f07b6380074d2a0e401f9d61db259885",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 7",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 8",
+          "stream_url": "https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 9",
+          "stream_url": "https://pull.niues.live/live/stream-291277_lhd.m3u8?auth_key=1796735350-0-0-d811f3711530869b651534e8dc236e44",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8946225e9164"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Rasta Vechta Vs Cholet Basket",
+      "eventInfo": {
+        "teamA": "Rasta Vechta",
+        "teamB": "Cholet Basket",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/80759/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3539/image",
+        "eventName": "Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
+        "startTime": "09/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_27b5dd22a88c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Real Madrid Vs Madrid CFF",
+      "eventInfo": {
+        "teamA": "Real Madrid",
+        "teamB": "Madrid CFF",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/305051/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/253896/image",
+        "eventName": "Liga F Moeve",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+        "startTime": "09/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_69d234f8ad0e"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "PAOK BC Vs KK Bosna",
+      "eventInfo": {
+        "teamA": "PAOK BC",
+        "teamB": "KK Bosna",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3509/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6660/image",
+        "eventName": "Eurocup",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
+        "startTime": "09/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1ddf3bf4e247"
     },
     {
       "status": "LIVE",
@@ -803,231 +1031,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Villarreal Vs Sabah FK",
-      "eventInfo": {
-        "teamA": "Villarreal",
-        "teamB": "Sabah FK",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2819/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/267828/image",
-        "eventName": "UEFA Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "startTime": "08/12/2026 11:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT4UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.50/hls/KKKKKA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796743632-0-0-d45ec1f992a10d6f0aa38c38c9ea6756",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 3",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=b02e33161b8e9944c3a8b52302fba293&wsABSTime=1796786833",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 4",
-          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796743634-0-0-a0abb2b82cd839b1deb47fd4a954bab6",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 5",
-          "stream_url": "https://pull.niues.live/live/stream-532081_lhd.m3u8?auth_key=1796735410-0-0-f52140b0bf4e210e1a549b09c005bf9d",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 6",
-          "stream_url": "https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796735410-0-0-c943f10332c82893e024f65d7f4f130e",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 7",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 8",
-          "stream_url": "https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 9",
-          "stream_url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=430e33be84b93263ceae06fd42d3c211&txTime=6b184802",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_284d97a23c11"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Viking FK Vs Feyenoord",
-      "eventInfo": {
-        "teamA": "Viking FK",
-        "teamB": "Feyenoord",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1164/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2959/image",
-        "eventName": "UEFA Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "startTime": "08/12/2026 11:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "CBS SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "referer": "https://amazon.com",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.59/hls/KKKKK.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=ceb0cea8c4d560e3b76f9b3ed665c46b&wsABSTime=1796786822",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-13.flv?auth_key=3000001796743629-0-0-30e8b22f6af8158464a6ce473a882b4f",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 3",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 4",
-          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796743630-0-0-f9ae66c46bf427ac80915bd67fe28e95",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 5",
-          "stream_url": "https://pull.niues.live/live/stream-622240_lhd.m3u8?auth_key=1796735350-0-0-8c70c3a4647a5eac802f9a79750aea31",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 6",
-          "stream_url": "https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796735350-0-0-f07b6380074d2a0e401f9d61db259885",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 7",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 8",
-          "stream_url": "https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 9",
-          "stream_url": "https://pull.niues.live/live/stream-291277_lhd.m3u8?auth_key=1796735350-0-0-d811f3711530869b651534e8dc236e44",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8946225e9164"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Rasta Vechta Vs Cholet Basket",
-      "eventInfo": {
-        "teamA": "Rasta Vechta",
-        "teamB": "Cholet Basket",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/80759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3539/image",
-        "eventName": "Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
-        "startTime": "09/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_27b5dd22a88c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Real Madrid Vs Madrid CFF",
-      "eventInfo": {
-        "teamA": "Real Madrid",
-        "teamB": "Madrid CFF",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/305051/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/253896/image",
-        "eventName": "Liga F Moeve",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
-        "startTime": "09/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_69d234f8ad0e"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "PAOK BC Vs KK Bosna",
-      "eventInfo": {
-        "teamA": "PAOK BC",
-        "teamB": "KK Bosna",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3509/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6660/image",
-        "eventName": "Eurocup",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
-        "startTime": "09/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1ddf3bf4e247"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Al-Ahli Vs Shabab Al-Ahli Dubai",
       "eventInfo": {
         "teamA": "Al-Ahli",
@@ -1156,6 +1159,28 @@
       ],
       "isHot": false,
       "id": "evt_14d9f5d038c6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Volleyball",
+      "event_name": "Cucine Lube Civitanova Vs Itas Trentino",
+      "eventInfo": {
+        "teamA": "Cucine Lube Civitanova",
+        "teamB": "Itas Trentino",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24222/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24221/image",
+        "eventName": "Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/586/image/dark",
+        "startTime": "09/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_02387a55d341"
     },
     {
       "status": "UPCOMING",
@@ -1750,12 +1775,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
         "startTime": "09/12/2026 05:30:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_e8ecdfece99f"
     },
@@ -1772,12 +1792,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
         "startTime": "09/12/2026 05:30:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_ce0e98f22f28"
     },
@@ -2005,12 +2020,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
         "startTime": "09/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_90de62879ad1"
     },
@@ -2027,12 +2037,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
         "startTime": "09/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_fe7ce68d0ce1"
     },
@@ -2049,12 +2054,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
         "startTime": "09/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_c92710362e80"
     },
@@ -2094,12 +2094,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
         "startTime": "09/12/2026 06:30:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_8bcefa09487f"
     },
@@ -2208,12 +2203,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
         "startTime": "09/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_635b4e82dd71"
     },
@@ -2238,6 +2228,23 @@
       ],
       "isHot": false,
       "id": "evt_fdb92239d221"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Penn St Nittany Lions Vs Nebraska Cornhuskers",
+      "eventInfo": {
+        "teamA": "Penn St Nittany Lions",
+        "teamB": "Nebraska Cornhuskers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/49856/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86762/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "09/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_c50401126e01"
     },
     {
       "status": "UPCOMING",
@@ -2351,12 +2358,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
         "startTime": "09/12/2026 08:30:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_ee1cb747ab47"
     },
@@ -7591,6 +7593,46 @@
       ],
       "isHot": false,
       "id": "evt_c3a162aa9f82"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Other",
+      "event_name": "Horse Racing Vs Horse Racing",
+      "eventInfo": {
+        "teamA": "Horse Racing",
+        "teamB": "Horse Racing",
+        "teamAFlag": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+        "teamBFlag": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+        "eventName": "Horse Racing",
+        "event_logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+        "startTime": "08/12/2026 06:05:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX2 SPORTS FHD.",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+        },
+        {
+          "channel_name": "FOX1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+          "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN).",
+          "stream_url": "http://193.47.62.55/hls/vavavavaq.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "2. LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/vavavava.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3c671d56b0ab"
     },
     {
       "status": "ENDED",
