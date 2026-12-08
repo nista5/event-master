@@ -1,12 +1,68 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:10:19 PM 08-12-2026",
-  "total_matches": 306,
-  "live_match": 4,
-  "upcoming_match": 302,
-  "ended_match": 0,
+  "last_update_time": "05:18:38 PM 08-12-2026",
+  "total_matches": 357,
+  "live_match": 6,
+  "upcoming_match": 350,
+  "ended_match": 1,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Sports",
+      "event_name": "APV Soak Test Asset 2 - 7 Dec 2026",
+      "eventInfo": {
+        "teamA": "APV Soak Test Asset 2 - 7 Dec 2026",
+        "teamB": "APV Soak Test Asset 2 - 7 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.756e3fd6-7799-472c-a85d-cdaf2966053f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.756e3fd6-7799-472c-a85d-cdaf2966053f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "apv soak test asset 2",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.756e3fd6-7799-472c-a85d-cdaf2966053f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "5 PM BDT"
+      },
+      "streams": [
+        {
+          "channel_name": "Fistly (Alpha)",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd",
+          "drm_key": "fd9c8ad5096afe6a6aa59fc42a29afdd:e72fb58bc4fa1586656ee7f26d813a5f"
+        },
+        {
+          "channel_name": "Amazon (Alpha)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd",
+          "drm_key": "fd9c8ad5096afe6a6aa59fc42a29afdd:e72fb58bc4fa1586656ee7f26d813a5f"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f8e47b96e130"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Sports",
+      "event_name": "APV Soak Test Asset 1 - 7 Dec 2026",
+      "eventInfo": {
+        "teamA": "APV Soak Test Asset 1 - 7 Dec 2026",
+        "teamB": "APV Soak Test Asset 1 - 7 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "apv soak test asset 1",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "5 PM BDT"
+      },
+      "streams": [
+        {
+          "channel_name": "Fistly (Alpha)",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc.mpd",
+          "drm_key": "1b43e9c319cc1074eaf5b50ded702415:eb38d47743cdc921253bdc80ba65c4a9"
+        },
+        {
+          "channel_name": "Amazon (Alpha)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc.mpd",
+          "drm_key": "1b43e9c319cc1074eaf5b50ded702415:eb38d47743cdc921253bdc80ba65c4a9"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1b384208d999"
+    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -156,6 +212,988 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
+      "event_name": "ILT T20 Vs ILT T20",
+      "eventInfo": {
+        "teamA": "ILT T20",
+        "teamB": "ILT T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+        "eventName": "International League T20",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+        "startTime": "2026-12-08 08:30:48 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9oc8pqxp2u/out/v1/8a90077dc074471b94c0841c237b2013/cenc.mpd",
+          "drm_key": "03e3c4d6053722cedb12cbb75b3c8c31:1487b40442c425cd7d691740fedbc36f"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9oc8pqxp2u/out/v1/8a90077dc074471b94c0841c237b2013/cenc.mpd",
+          "drm_key": "03e3c4d6053722cedb12cbb75b3c8c31:1487b40442c425cd7d691740fedbc36f"
+        },
+        {
+          "channel_name": "ZEE ZEST - IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+          "drm_key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
+        },
+        {
+          "channel_name": "UNITE8 SPORTS - IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+          "drm_key": "bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_60143c17cc46"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Gharafa Vs Al-Nassr",
+      "eventInfo": {
+        "teamA": "Al-Gharafa",
+        "teamB": "Al-Nassr",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34312/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+        "eventName": "AFC Champions League Elite",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "startTime": "2026-12-08 10:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_daea2ceb6c56"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Hussein Irbid Vs Al Seeb SC",
+      "eventInfo": {
+        "teamA": "Al-Hussein Irbid",
+        "teamB": "Al Seeb SC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/117204/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/71044/image",
+        "eventName": "AFC Champions League Two",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+        "startTime": "2026-12-08 10:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_7732f3148426"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Shorta Vs East Bengal FC",
+      "eventInfo": {
+        "teamA": "Al-Shorta",
+        "teamB": "East Bengal FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/61532/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/40655/image",
+        "eventName": "AFC Champions League Two",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+        "startTime": "2026-12-08 10:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_2eef372e9f69"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Viking FK Vs Feyenoord",
+      "eventInfo": {
+        "teamA": "Viking FK",
+        "teamB": "Feyenoord",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1164/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2959/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-08 11:45:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_8946225e9164"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Villarreal Vs Sabah FK",
+      "eventInfo": {
+        "teamA": "Villarreal",
+        "teamB": "Sabah FK",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2819/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/267828/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-08 11:45:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_284d97a23c11"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Ahli Vs Shabab Al-Ahli Dubai",
+      "eventInfo": {
+        "teamA": "Al-Ahli",
+        "teamB": "Shabab Al-Ahli Dubai",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264111/image",
+        "eventName": "AFC Champions League Elite",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "startTime": "2026-12-09 12:15:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_34e05e9a1d8d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Blackburn Rovers Vs Norwich City",
+      "eventInfo": {
+        "teamA": "Blackburn Rovers",
+        "teamB": "Norwich City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/46/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/263/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-09 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_3d86add1c758"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Millwall Vs Sheffield United",
+      "eventInfo": {
+        "teamA": "Millwall",
+        "teamB": "Sheffield United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-09 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_5ca17d6719ee"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Queens Park Rangers Vs Wolverhampton",
+      "eventInfo": {
+        "teamA": "Queens Park Rangers",
+        "teamB": "Wolverhampton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-09 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_955941485f3a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Swansea City Vs Bolton Wanderers",
+      "eventInfo": {
+        "teamA": "Swansea City",
+        "teamB": "Bolton Wanderers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-09 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_abc534bbaad9"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "West Bromwich Albion Vs Cardiff City",
+      "eventInfo": {
+        "teamA": "West Bromwich Albion",
+        "teamB": "Cardiff City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-09 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_2b37fde15561"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Wrexham Vs Charlton Athletic",
+      "eventInfo": {
+        "teamA": "Wrexham",
+        "teamB": "Charlton Athletic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-09 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_d98cfb6b791b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "AEK Athens Vs Galatasaray",
+      "eventInfo": {
+        "teamA": "AEK Athens",
+        "teamB": "Galatasaray",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3250/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3061/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-09 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_3923aa0412f0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "AS Roma Vs Sporting CP",
+      "eventInfo": {
+        "teamA": "AS Roma",
+        "teamB": "Sporting CP",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2702/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-09 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_edc671b1f679"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Aston Villa Vs Paris Saint-Germain",
+      "eventInfo": {
+        "teamA": "Aston Villa",
+        "teamB": "Paris Saint-Germain",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-09 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_06a47dae262d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Birmingham City Vs Watford",
+      "eventInfo": {
+        "teamA": "Birmingham City",
+        "teamB": "Watford",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-09 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_6eba1e088075"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "FC Barcelona Vs Manchester City",
+      "eventInfo": {
+        "teamA": "FC Barcelona",
+        "teamB": "Manchester City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-09 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_fa9d9f364408"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "FC Bayern München Vs SK Slavia Praha",
+      "eventInfo": {
+        "teamA": "FC Bayern München",
+        "teamB": "SK Slavia Praha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2216/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-09 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_8ca37042f950"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Manchester United Vs RB Leipzig",
+      "eventInfo": {
+        "teamA": "Manchester United",
+        "teamB": "RB Leipzig",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-09 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_5fa6e4e2c4d1"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "SSC Napoli Vs Club Brugge KV",
+      "eventInfo": {
+        "teamA": "SSC Napoli",
+        "teamB": "Club Brugge KV",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2888/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-09 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_b52269489bf3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "West Ham United Vs Middlesbrough",
+      "eventInfo": {
+        "teamA": "West Ham United",
+        "teamB": "Middlesbrough",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/37/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-09 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_c17eaa2e94de"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "West Indies Women Vs Pakistan Women",
+      "eventInfo": {
+        "teamA": "West Indies Women",
+        "teamB": "Pakistan Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+        "eventName": "Twenty20 International Women",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+        "startTime": "2026-12-09 04:30:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_32411481117f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Australia Vs New Zealand",
+      "eventInfo": {
+        "teamA": "Australia",
+        "teamB": "New Zealand",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "eventName": "Trans-Tasman Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+        "startTime": "2026-12-09 08:20:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_3cbd1b8727b9"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "South Africa Women Vs India Women",
+      "eventInfo": {
+        "teamA": "South Africa Women",
+        "teamB": "India Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+        "eventName": "Test International, Women",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+        "startTime": "2026-12-09 02:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_acf6ca92d6f7"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Real Betis Vs Como",
+      "eventInfo": {
+        "teamA": "Real Betis",
+        "teamB": "Como",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2816/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-09 11:45:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_3c8e76835a83"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "ŠK Slovan Bratislava Vs Shakhtar Donetsk",
+      "eventInfo": {
+        "teamA": "ŠK Slovan Bratislava",
+        "teamB": "Shakhtar Donetsk",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2404/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3313/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-09 11:45:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_95674c8bf563"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Arsenal Vs Real Madrid",
+      "eventInfo": {
+        "teamA": "Arsenal",
+        "teamB": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-10 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_bb2fcbbd21bb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Borussia Dortmund Vs Inter",
+      "eventInfo": {
+        "teamA": "Borussia Dortmund",
+        "teamB": "Inter",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-10 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_f7450276a78a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "LASK Vs Fenerbahçe",
+      "eventInfo": {
+        "teamA": "LASK",
+        "teamB": "Fenerbahçe",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2058/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-10 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_0e0a3f0cd917"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Liverpool FC Vs FC Porto",
+      "eventInfo": {
+        "teamA": "Liverpool FC",
+        "teamB": "FC Porto",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-10 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_f7c5aac7fd0a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "PSV Eindhoven Vs Atlético Madrid",
+      "eventInfo": {
+        "teamA": "PSV Eindhoven",
+        "teamB": "Atlético Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-10 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_fc8b627952ec"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "RC Lens Vs Bodø/Glimt",
+      "eventInfo": {
+        "teamA": "RC Lens",
+        "teamB": "Bodø/Glimt",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1648/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/656/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-10 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_1b4b0a3074b4"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "VfB Stuttgart Vs LOSC Lille",
+      "eventInfo": {
+        "teamA": "VfB Stuttgart",
+        "teamB": "LOSC Lille",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1643/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "2026-12-10 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_8d62f2c99257"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "New Zealand Women Vs Bangladesh Women",
+      "eventInfo": {
+        "teamA": "New Zealand Women",
+        "teamB": "Bangladesh Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+        "eventName": "Twenty20 International Women",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+        "startTime": "2026-12-10 09:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_b1c489d9289f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "South Africa Vs Bangladesh",
+      "eventInfo": {
+        "teamA": "South Africa",
+        "teamB": "Bangladesh",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
+        "eventName": "T20 International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18833/image/dark",
+        "startTime": "2026-12-10 10:00:53 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_145913b89abb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Melbourne Renegades Vs Perth Scorchers",
+      "eventInfo": {
+        "teamA": "Melbourne Renegades",
+        "teamB": "Perth Scorchers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "2026-12-12 03:10:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_9c102a7c50ed"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Boxing",
+      "event_name": "WWE RAW Vs WWE RAW",
+      "eventInfo": {
+        "teamA": "WWE RAW",
+        "teamB": "WWE RAW",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
+        "eventName": "Monday Night RAW",
+        "event_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
+        "startTime": "2026-12-15 06:00:05 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_0b979d3e355a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+      "eventInfo": {
+        "teamA": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+        "teamB": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "A thrilling Matchday 6 contest awaits as Napoli meet Club Brugge. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Live at 6:25 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_1d6c52d64621"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
+      "eventInfo": {
+        "teamA": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
+        "teamB": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "A thrilling Matchday 6 contest awaits as Bayern Munich meet Slavia Praha. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Live at 8:25 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_ed1f76cafdcb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Villarreal vs. Sabah",
+      "eventInfo": {
+        "teamA": "Villarreal vs. Sabah",
+        "teamB": "Villarreal vs. Sabah",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "eventName": "UEFA Champions League: Watch Villarreal and Sabah face off at Estadio de la Cerámica broadcasting live from Villarreal.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "startTime": "Live at 11:10 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_5547edb97eba"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Viking FK vs. Feyenoord",
+      "eventInfo": {
+        "teamA": "Viking FK vs. Feyenoord",
+        "teamB": "Viking FK vs. Feyenoord",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "eventName": "UEFA Champions League: Watch Viking FK and Feyenoord face off at Lyse Arena broadcasting live from Stavanger.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "startTime": "Live at 11:10 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_a2f166ad9cad"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Bayern München vs. Slavia Praha",
+      "eventInfo": {
+        "teamA": "Bayern München vs. Slavia Praha",
+        "teamB": "Bayern München vs. Slavia Praha",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1a3df489-096e-4e36-8f4a-624fb663cac2/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1a3df489-096e-4e36-8f4a-624fb663cac2/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "eventName": "UEFA Champions League: Watch Bayern München and Slavia Praha face off at Munich Football Arena broadcasting live from Munich.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1a3df489-096e-4e36-8f4a-624fb663cac2/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "startTime": "Tomorrow 1:25 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_7b000768133c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Manchester United vs. RB Leipzig",
+      "eventInfo": {
+        "teamA": "Manchester United vs. RB Leipzig",
+        "teamB": "Manchester United vs. RB Leipzig",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d41f8c3-b1e6-441d-ae67-53fa7820bd84/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d41f8c3-b1e6-441d-ae67-53fa7820bd84/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "eventName": "UEFA Champions League: Watch Manchester United and RB Leipzig face off at Old Trafford broadcasting live from Manchester.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d41f8c3-b1e6-441d-ae67-53fa7820bd84/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "startTime": "Tomorrow 1:25 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_4e02f0c215be"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Barcelona vs. Manchester City",
+      "eventInfo": {
+        "teamA": "Barcelona vs. Manchester City",
+        "teamB": "Barcelona vs. Manchester City",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.654db957-4bc1-4c1c-8ae1-6aab5c167f24/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.654db957-4bc1-4c1c-8ae1-6aab5c167f24/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "eventName": "UEFA Champions League: Watch Barcelona and Manchester City face off at Spotify Camp Nou broadcasting live from Barcelona.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.654db957-4bc1-4c1c-8ae1-6aab5c167f24/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "startTime": "Tomorrow 1:25 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_55e198b569dd"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Roma vs. Sporting CP",
+      "eventInfo": {
+        "teamA": "Roma vs. Sporting CP",
+        "teamB": "Roma vs. Sporting CP",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7b135120-832c-42b6-98cc-46e35d56e053/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7b135120-832c-42b6-98cc-46e35d56e053/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "eventName": "UEFA Champions League: Watch Roma and Sporting CP face off at Stadio Olimpico broadcasting live from Roma.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7b135120-832c-42b6-98cc-46e35d56e053/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "startTime": "Tomorrow 1:25 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_70a9e079583b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Aston Villa vs. PSG",
+      "eventInfo": {
+        "teamA": "Aston Villa vs. PSG",
+        "teamB": "Aston Villa vs. PSG",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a128ffe-e404-4727-8f38-583cd249dac3/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a128ffe-e404-4727-8f38-583cd249dac3/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "eventName": "UEFA Champions League: Watch Aston Villa and PSG face off at Villa Park broadcasting live from Birmingham.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a128ffe-e404-4727-8f38-583cd249dac3/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "startTime": "Tomorrow 1:25 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_d96376b4dff4"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Napoli vs. Club Brugge",
+      "eventInfo": {
+        "teamA": "Napoli vs. Club Brugge",
+        "teamB": "Napoli vs. Club Brugge",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1c5422e-3fa5-4122-bee1-f33355916be5/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1c5422e-3fa5-4122-bee1-f33355916be5/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "eventName": "UEFA Champions League: Watch Napoli and Club Brugge face off at Stadio Diego Armando Maradona broadcasting live from Napoli.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1c5422e-3fa5-4122-bee1-f33355916be5/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "startTime": "Tomorrow 1:25 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_77bc3f7b2bac"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "AEK Athens vs. Galatasaray",
+      "eventInfo": {
+        "teamA": "AEK Athens vs. Galatasaray",
+        "teamB": "AEK Athens vs. Galatasaray",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e9d7a5d7-127f-4d95-8083-f48acd6301a8/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e9d7a5d7-127f-4d95-8083-f48acd6301a8/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "eventName": "UEFA Champions League: Watch AEK Athens and Galatasaray face off at ALLWYN Arena broadcasting live from Athína (Athens).",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e9d7a5d7-127f-4d95-8083-f48acd6301a8/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "startTime": "Tomorrow 1:25 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_babfcb2c33bf"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Odisha FC vs FC Goa - 9 Dec 2026",
+      "eventInfo": {
+        "teamA": "Odisha FC vs FC Goa - 9 Dec 2026",
+        "teamB": "Odisha FC vs FC Goa - 9 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Odisha FC take on FC Goa in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Tomorrow 4:30 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_df6afdc62920"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Arsenal vs Real Madrid - 9 Dec 2026",
+      "eventInfo": {
+        "teamA": "Arsenal vs Real Madrid - 9 Dec 2026",
+        "teamB": "Arsenal vs Real Madrid - 9 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "A thrilling Matchday 6 contest awaits as Arsenal meet Real Madrid. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Tomorrow 6:25 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_76991a45e1fb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026",
+      "eventInfo": {
+        "teamA": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026",
+        "teamB": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Mohun Bagan Super Giant take on Bengaluru FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Tomorrow 7 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_75e020e22de8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026",
+      "eventInfo": {
+        "teamA": "PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026",
+        "teamB": "PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "A thrilling Matchday 6 contest awaits as PSV Eindhoven meet Atletico de Madrid. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Tomorrow 8:25 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_cdf48bed698c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026",
+      "eventInfo": {
+        "teamA": "Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026",
+        "teamB": "Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Slovan Bratislava take on FC Shakhtar Donetsk in a crucial UEFA Champions League 2026-27 league-phase clash.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Tomorrow 11:10 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_60c20030a390"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Real Betis vs Como - 9 Dec 2026",
+      "eventInfo": {
+        "teamA": "Real Betis vs Como - 9 Dec 2026",
+        "teamB": "Real Betis vs Como - 9 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Real Betis take on Como in the UEFA Champions League 2026-27 as two European contenders battle for crucial league-phase points.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Tomorrow 11:10 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_6528119ee7fc"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
+      "eventInfo": {
+        "teamA": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
+        "teamB": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.05a2d66d-5da9-4ad5-b616-f57d6e834e0c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.05a2d66d-5da9-4ad5-b616-f57d6e834e0c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Catch Borussia Dortmund and Inter Milan battle for supremacy as two European powerhouses meet in the UEFA Champions League 2026-27.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.05a2d66d-5da9-4ad5-b616-f57d6e834e0c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Thu, Dec 10 1:25 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_4b35159aeca5"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
       "event_name": "Dubai Capitals Vs Sharjah Warriorz",
       "eventInfo": {
         "teamA": "Dubai Capitals",
@@ -200,23 +1238,6 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
-      "event_name": "Australia Vs New Zealand",
-      "eventInfo": {
-        "teamA": "Australia",
-        "teamB": "New Zealand",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "eventName": "ICC Test Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
-        "startTime": "12/12/2026 08:20:00 AM"
-      },
-      "streams": [],
-      "id": "evt_4df9e53e5ffe",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
       "event_name": "United Arab Emirates Women U19 Vs Nepal Women U19",
       "eventInfo": {
         "teamA": "United Arab Emirates Women U19",
@@ -250,23 +1271,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Melbourne Renegades Vs Perth Scorchers",
-      "eventInfo": {
-        "teamA": "Melbourne Renegades",
-        "teamB": "Perth Scorchers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
-        "startTime": "12/12/2026 03:10:00 PM"
-      },
-      "streams": [],
-      "id": "evt_9c102a7c50ed",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Erzurumspor FK Vs Kasimpasa",
       "eventInfo": {
@@ -280,23 +1284,6 @@
       },
       "streams": [],
       "id": "evt_532aa308e3d0",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "South Africa Vs Bangladesh",
-      "eventInfo": {
-        "teamA": "South Africa",
-        "teamB": "Bangladesh",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
-        "eventName": "T20 International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
-        "startTime": "12/12/2026 06:30:00 PM"
-      },
-      "streams": [],
-      "id": "evt_145913b89abb",
       "isHot": false
     },
     {
@@ -2495,23 +3482,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Al Gharafa Vs Al-Nassr",
-      "eventInfo": {
-        "teamA": "Al Gharafa",
-        "teamB": "Al-Nassr",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34312/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v7/Competitions/light/623",
-        "startTime": "08/12/2026 10:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_daea2ceb6c56",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Al Hussein Vs Al Seeb SC",
       "eventInfo": {
         "teamA": "Al Hussein",
@@ -2711,40 +3681,6 @@
       },
       "streams": [],
       "id": "evt_07e20b4cd762",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Barcelona Vs Manchester City",
-      "eventInfo": {
-        "teamA": "FC Barcelona",
-        "teamB": "Manchester City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2817/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "eventName": "UEFA Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image",
-        "startTime": "09/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_fa9d9f364408",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Aston Villa Vs Paris Saint-Germain",
-      "eventInfo": {
-        "teamA": "Aston Villa",
-        "teamB": "Paris Saint-Germain",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1644/image",
-        "eventName": "UEFA Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image",
-        "startTime": "09/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_06a47dae262d",
       "isHot": false
     },
     {
@@ -3294,23 +4230,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Arsenal Vs Real Madrid",
-      "eventInfo": {
-        "teamA": "Arsenal",
-        "teamB": "Real Madrid",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
-        "eventName": "UEFA Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image",
-        "startTime": "10/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_bb2fcbbd21bb",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Dortmund Vs Inter",
       "eventInfo": {
         "teamA": "Dortmund",
@@ -3357,23 +4276,6 @@
       },
       "streams": [],
       "id": "evt_5297abe79743",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "LASK Vs Fenerbahçe",
-      "eventInfo": {
-        "teamA": "LASK",
-        "teamB": "Fenerbahçe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2058/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
-        "eventName": "UEFA Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image",
-        "startTime": "10/12/2026 02:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_0e0a3f0cd917",
       "isHot": false
     },
     {
@@ -5296,6 +6198,23 @@
       "streams": [],
       "id": "evt_2e212a98021f",
       "isHot": false
+    },
+    {
+      "status": "ENDED",
+      "Category": "Boxing",
+      "event_name": "SmackDown Vs SmackDown",
+      "eventInfo": {
+        "teamA": "SmackDown",
+        "teamB": "SmackDown",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "eventName": "Friday Night SmackDown",
+        "event_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
+        "startTime": "2026-12-12 06:00:22 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_a21b10ab40cc"
     }
   ]
 }
