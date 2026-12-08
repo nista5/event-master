@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:50:16 PM 08-12-2026",
+  "last_update_time": "09:00:32 PM 08-12-2026",
   "total_matches": 302,
-  "live_match": 5,
-  "upcoming_match": 297,
+  "live_match": 6,
+  "upcoming_match": 296,
   "ended_match": 0,
   "matches": [
     {
@@ -245,6 +245,42 @@
         }
       ],
       "id": "evt_f6088d03d1f1",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Bayern U19 Vs Slavia Praha U19",
+      "eventInfo": {
+        "teamA": "Bayern U19",
+        "teamB": "Slavia Praha U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2216/image",
+        "eventName": "UEFA Youth League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
+        "startTime": "08/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "hd quality",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796739626-0-0-3355b8e39e228893962bd918dcc4f059",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_d04f50db9f0e",
       "isHot": false
     },
     {
@@ -5078,23 +5114,6 @@
       },
       "streams": [],
       "id": "evt_791472f736d2",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bayern U19 Vs Slavia Praha U19",
-      "eventInfo": {
-        "teamA": "Bayern U19",
-        "teamB": "Slavia Praha U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2216/image",
-        "eventName": "UEFA Youth League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-        "startTime": "08/12/2026 09:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_d04f50db9f0e",
       "isHot": false
     },
     {
