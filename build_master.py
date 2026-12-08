@@ -855,16 +855,34 @@ def main():
     print("=" * 70)
 
     try:
-        # 1. Fetch
-        print("[FETCH] API1 ...")
-        api1_data = fetch_json(API1_URL)
-        api1_raw = api1_data.get("events", []) if isinstance(api1_data, dict) else []
-        print(f"  API1 events: {len(api1_raw)}")
+                # 0. Manual control আগে লোড (source toggle-এর জন্য)
+        manual = load_manual_control()
 
-        print("[FETCH] API2 ...")
-        api2_data = fetch_json(API2_URL)
-        api2_raw = api2_data.get("matches", []) if isinstance(api2_data, dict) else []
-        print(f"  API2 matches: {len(api2_raw)}")
+        enable_api1 = bool(manual.get("enable_api1", True))
+        enable_api2 = bool(manual.get("enable_api2", True))
+
+        if not enable_api1 and not enable_api2:
+            print("WARNING: Both API1 and API2 are disabled in manual_control.json")
+            print("         Building empty output...")
+            
+        # 1. Fetch (source toggle অনুযায়ী)
+        api1_raw = []
+        if enable_api1:
+            print("[FETCH] API1 ...")
+            api1_data = fetch_json(API1_URL)
+            api1_raw = api1_data.get("events", []) if isinstance(api1_data, dict) else []
+            print(f"  API1 events: {len(api1_raw)}")
+        else:
+            print("[FETCH] API1 DISABLED (manual_control)")
+
+        api2_raw = []
+        if enable_api2:
+            print("[FETCH] API2 ...")
+            api2_data = fetch_json(API2_URL)
+            api2_raw = api2_data.get("matches", []) if isinstance(api2_data, dict) else []
+            print(f"  API2 matches: {len(api2_raw)}")
+        else:
+            print("[FETCH] API2 DISABLED (manual_control)")
 
         # 2. Adapt
         api1_matches = []
