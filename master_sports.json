@@ -1,12 +1,29 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:27 AM 09-12-2026",
+  "last_update_time": "04:10:23 AM 09-12-2026",
   "total_matches": 366,
-  "live_match": 38,
-  "upcoming_match": 314,
-  "ended_match": 14,
+  "live_match": 36,
+  "upcoming_match": 313,
+  "ended_match": 17,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Talleres de Córdoba Reserve Vs Boca Juniors Reserve",
+      "eventInfo": {
+        "teamA": "Talleres de Córdoba Reserve",
+        "teamB": "Boca Juniors Reserve",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/251006/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/237358/image",
+        "eventName": "Campeonato de Reserva de Primera División",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18817/image/dark",
+        "startTime": "09/12/2026 04:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_df7b44b1a612"
+    },
     {
       "status": "LIVE",
       "Category": "Volleyball",
@@ -419,77 +436,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_02387a55d341"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Bradford City Vs Nottingham Forest U21",
-      "eventInfo": {
-        "teamA": "Bradford City",
-        "teamB": "Nottingham Forest U21",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/324738/image",
-        "eventName": "Football League Trophy",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
-        "startTime": "09/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/C666.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/C666.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4d8964222d79"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Le Mans Sarthe Basket Vs Bertram Derthona Tortona",
-      "eventInfo": {
-        "teamA": "Le Mans Sarthe Basket",
-        "teamB": "Bertram Derthona Tortona",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3537/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174558/image",
-        "eventName": "Eurocup",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
-        "startTime": "09/12/2026 01:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_51cc01538cc9"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Handball",
-      "event_name": "North Macedonia Vs Norway",
-      "eventInfo": {
-        "teamA": "North Macedonia",
-        "teamB": "Norway",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6886/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6889/image",
-        "eventName": "European Championship Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
-        "startTime": "09/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/K555AAAQQAAAQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7537716f2b29"
     },
     {
       "status": "LIVE",
@@ -1202,23 +1148,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Talleres de Córdoba Reserve Vs Boca Juniors Reserve",
-      "eventInfo": {
-        "teamA": "Talleres de Córdoba Reserve",
-        "teamB": "Boca Juniors Reserve",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/251006/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/237358/image",
-        "eventName": "Campeonato de Reserva de Primera División",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18817/image/dark",
-        "startTime": "09/12/2026 04:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_df7b44b1a612"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Millonarios Vs Deportivo Cali",
       "eventInfo": {
         "teamA": "Millonarios",
@@ -1317,6 +1246,23 @@
       ],
       "isHot": false,
       "id": "evt_f001bc3c68dc"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Universitario de Deportes Vs Alianza Lima",
+      "eventInfo": {
+        "teamA": "Universitario de Deportes",
+        "teamB": "Alianza Lima",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2305/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2311/image",
+        "eventName": "Liga 1 Te Apuesto",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/406/image/dark",
+        "startTime": "09/12/2026 05:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_8c879d45aa1a"
     },
     {
       "status": "LIVE",
@@ -1996,23 +1942,6 @@
       ],
       "isHot": false,
       "id": "evt_e489559c08c2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Universitario de Deportes Vs Alianza Lima",
-      "eventInfo": {
-        "teamA": "Universitario de Deportes",
-        "teamB": "Alianza Lima",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2305/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2311/image",
-        "eventName": "Liga 1 Te Apuesto",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/406/image/dark",
-        "startTime": "09/12/2026 05:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_8c879d45aa1a"
     },
     {
       "status": "UPCOMING",
@@ -7887,6 +7816,47 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Le Mans Sarthe Basket Vs Bertram Derthona Tortona",
+      "eventInfo": {
+        "teamA": "Le Mans Sarthe Basket",
+        "teamB": "Bertram Derthona Tortona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3537/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/174558/image",
+        "eventName": "Eurocup",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
+        "startTime": "09/12/2026 01:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_51cc01538cc9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Handball",
+      "event_name": "North Macedonia Vs Norway",
+      "eventInfo": {
+        "teamA": "North Macedonia",
+        "teamB": "Norway",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6886/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6889/image",
+        "eventName": "European Championship Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
+        "startTime": "09/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/K555AAAQQAAAQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7537716f2b29"
+    },
+    {
+      "status": "ENDED",
       "Category": "Football",
       "event_name": "Accrington Stanley Vs Tranmere Rovers",
       "eventInfo": {
@@ -8154,6 +8124,36 @@
       ],
       "isHot": false,
       "id": "evt_a9f1adb24117"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Bradford City Vs Nottingham Forest U21",
+      "eventInfo": {
+        "teamA": "Bradford City",
+        "teamB": "Nottingham Forest U21",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/324738/image",
+        "eventName": "Football League Trophy",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
+        "startTime": "09/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/C666.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/C666.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4d8964222d79"
     }
   ]
 }
