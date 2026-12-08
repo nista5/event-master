@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:50:16 AM 08-12-2026",
+  "last_update_time": "11:00:34 AM 08-12-2026",
   "total_matches": 478,
-  "live_match": 22,
-  "upcoming_match": 292,
+  "live_match": 21,
+  "upcoming_match": 293,
   "ended_match": 164,
   "matches": [
     {
@@ -702,28 +702,6 @@
       "id": "evt_b27a3dd0540b"
     },
     {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "Dubai Capitals Vs Sharjah Warriorz",
-      "eventInfo": {
-        "teamA": "Dubai Capitals",
-        "teamB": "Sharjah Warriorz",
-        "teamAFlag": "https://cricketvectors.akamaized.net/Teams/M4.png",
-        "teamBFlag": "https://cricketvectors.akamaized.net/Teams/M7.png",
-        "eventName": "ILT20 2026",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
-        "startTime": "08/12/2026 08:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Server 1",
-          "stream_url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
-        }
-      ],
-      "id": "evt_f6088d03d1f1",
-      "isHot": false
-    },
-    {
       "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "WWE NXT Vs WWE NXT",
@@ -904,6 +882,28 @@
       ],
       "isHot": false,
       "id": "evt_e489559c08c2"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Dubai Capitals Vs Sharjah Warriorz",
+      "eventInfo": {
+        "teamA": "Dubai Capitals",
+        "teamB": "Sharjah Warriorz",
+        "teamAFlag": "https://cricketvectors.akamaized.net/Teams/M4.png",
+        "teamBFlag": "https://cricketvectors.akamaized.net/Teams/M7.png",
+        "eventName": "ILT20 2026",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
+        "startTime": "08/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server 1",
+          "stream_url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
+        }
+      ],
+      "id": "evt_f6088d03d1f1",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
