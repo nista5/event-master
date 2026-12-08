@@ -905,7 +905,6 @@ def main():
         print(f"[MERGE] Extra streams merged from API1: {merged_streams}")
 
         # 4. Manual control
-        manual = load_manual_control()
         merged = apply_manual_events_and_streams(merged, manual)
         
         # ✅ 4.5 Rename: source_name -> LiveZoneTV
