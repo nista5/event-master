@@ -855,7 +855,7 @@ def main():
     print("=" * 70)
 
     try:
-                # 0. Manual control আগে লোড (source toggle-এর জন্য)
+        # 0. Manual control আগে লোড (source toggle-এর জন্য)
         manual = load_manual_control()
 
         enable_api1 = bool(manual.get("enable_api1", True))
