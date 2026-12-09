@@ -1,82 +1,12 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:31 AM 10-12-2026",
+  "last_update_time": "05:10:27 AM 10-12-2026",
   "total_matches": 399,
-  "live_match": 7,
-  "upcoming_match": 341,
-  "ended_match": 51,
+  "live_match": 14,
+  "upcoming_match": 333,
+  "ended_match": 52,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Saint Mary's Gaels Vs San Diego State Aztecs",
-      "eventInfo": {
-        "teamA": "Saint Mary's Gaels",
-        "teamB": "San Diego State Aztecs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/271165/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/271017/image",
-        "eventName": "NCAA Women's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
-        "startTime": "10/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f93a63d098f5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Sam Houston State Bearkats Vs Denver Pioneers",
-      "eventInfo": {
-        "teamA": "Sam Houston State Bearkats",
-        "teamB": "Denver Pioneers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/41205/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86602/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "10/12/2026 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ab23af640bc6"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Handball",
-      "event_name": "FC Barcelona HB Vs SC Magdeburg",
-      "eventInfo": {
-        "teamA": "FC Barcelona HB",
-        "teamB": "SC Magdeburg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3974/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3982/image",
-        "eventName": "EHF Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/30/image/dark",
-        "startTime": "10/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Caze TV FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7a6630c09bf1"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -125,6 +55,52 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
+      "event_name": "Saint Mary's Gaels Vs San Diego State Aztecs",
+      "eventInfo": {
+        "teamA": "Saint Mary's Gaels",
+        "teamB": "San Diego State Aztecs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/271165/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/271017/image",
+        "eventName": "NCAA Women's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
+        "startTime": "10/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f93a63d098f5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Sam Houston State Bearkats Vs Denver Pioneers",
+      "eventInfo": {
+        "teamA": "Sam Houston State Bearkats",
+        "teamB": "Denver Pioneers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41205/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86602/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "10/12/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ab23af640bc6"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
       "event_name": "Rutgers Scarlet Knights Vs Michigan Wolverines",
       "eventInfo": {
         "teamA": "Rutgers Scarlet Knights",
@@ -147,36 +123,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Peru Vs Panama",
-      "eventInfo": {
-        "teamA": "Peru",
-        "teamB": "Panama",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4790/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5164/image",
-        "eventName": "Friendly International",
-        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:54.png/v4/Competitions/light/570",
-        "startTime": "10/12/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796844269-0-0-e67707ddde77c061ed5611265b984a16",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_47669d710da6",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "AEW COLLISION Vs AEW COLLISION",
       "eventInfo": {
@@ -210,7 +156,7 @@
       "id": "evt_6ab53bf31a3e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "New Jersey Devils Vs Detroit Red Wings",
       "eventInfo": {
@@ -250,7 +196,7 @@
       "id": "evt_98e93dd859ca"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Boston Fleet Vs Ottawa Charge",
       "eventInfo": {
@@ -280,7 +226,7 @@
       "id": "evt_0753f3ce32e2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Georgia Tech Yellow Jackets Vs Citadel Bulldogs",
       "eventInfo": {
@@ -303,7 +249,7 @@
       "id": "evt_4df6dfada9d2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -326,7 +272,7 @@
       "id": "evt_e596371fbedc"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "East Carolina Pirates Vs Coastal Carolina Chanticleers",
       "eventInfo": {
@@ -349,7 +295,7 @@
       "id": "evt_3f5641124e9a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Notre Dame Fighting Irish Vs Connecticut Huskies",
       "eventInfo": {
@@ -372,7 +318,7 @@
       "id": "evt_8539246dbc18"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Oklahoma Sooners Vs SIU Edwardsville Cougars",
       "eventInfo": {
@@ -393,6 +339,36 @@
       ],
       "isHot": false,
       "id": "evt_e15afcf6a5bb"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Peru Vs Panama",
+      "eventInfo": {
+        "teamA": "Peru",
+        "teamB": "Panama",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4790/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5164/image",
+        "eventName": "Friendly International",
+        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:54.png/v4/Competitions/light/570",
+        "startTime": "10/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796844269-0-0-e67707ddde77c061ed5611265b984a16",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_47669d710da6",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -7224,6 +7200,30 @@
       ],
       "isHot": false,
       "id": "evt_be9482a5bb60"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Handball",
+      "event_name": "FC Barcelona HB Vs SC Magdeburg",
+      "eventInfo": {
+        "teamA": "FC Barcelona HB",
+        "teamB": "SC Magdeburg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3974/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3982/image",
+        "eventName": "EHF Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/30/image/dark",
+        "startTime": "10/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Caze TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7a6630c09bf1"
     },
     {
       "status": "ENDED",
