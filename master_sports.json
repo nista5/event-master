@@ -1,12 +1,52 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:21 AM 09-12-2026",
+  "last_update_time": "06:40:18 AM 09-12-2026",
   "total_matches": 357,
-  "live_match": 34,
-  "upcoming_match": 292,
-  "ended_match": 31,
+  "live_match": 33,
+  "upcoming_match": 291,
+  "ended_match": 33,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Pittsburgh Penguins Vs Chicago Blackhawks",
+      "eventInfo": {
+        "teamA": "Pittsburgh Penguins",
+        "teamB": "Chicago Blackhawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3681/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "09/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8fdf09d08598"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Texas Tech Red Raiders Vs Nebraska-Omaha Mavericks",
+      "eventInfo": {
+        "teamA": "Texas Tech Red Raiders",
+        "teamB": "Nebraska-Omaha Mavericks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86812/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86604/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "09/12/2026 06:30:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_8bcefa09487f"
+    },
     {
       "status": "LIVE",
       "Category": "Boxing",
@@ -444,47 +484,6 @@
       ],
       "isHot": false,
       "id": "evt_7d83261044e5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Talleres de Córdoba Reserve Vs Boca Juniors Reserve",
-      "eventInfo": {
-        "teamA": "Talleres de Córdoba Reserve",
-        "teamB": "Boca Juniors Reserve",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/251006/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/237358/image",
-        "eventName": "Campeonato de Reserva de Primera División",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18817/image/dark",
-        "startTime": "09/12/2026 04:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_df7b44b1a612"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Volleyball",
-      "event_name": "Suzano Vôlei Vs Montes Claros Vôlei",
-      "eventInfo": {
-        "teamA": "Suzano Vôlei",
-        "teamB": "Montes Claros Vôlei",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/399121/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/119338/image",
-        "eventName": "Superliga",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1452/image/dark",
-        "startTime": "09/12/2026 03:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTV BR+ FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fe74e80b26ee"
     },
     {
       "status": "LIVE",
@@ -972,46 +971,6 @@
     {
       "status": "LIVE",
       "Category": "Hockey",
-      "event_name": "Pittsburgh Penguins Vs Chicago Blackhawks",
-      "eventInfo": {
-        "teamA": "Pittsburgh Penguins",
-        "teamB": "Chicago Blackhawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3681/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "09/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8fdf09d08598"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Texas Tech Red Raiders Vs Nebraska-Omaha Mavericks",
-      "eventInfo": {
-        "teamA": "Texas Tech Red Raiders",
-        "teamB": "Nebraska-Omaha Mavericks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/86812/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86604/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "09/12/2026 06:30:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_8bcefa09487f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
       "event_name": "Calgary Flames Vs Nashville Predators",
       "eventInfo": {
         "teamA": "Calgary Flames",
@@ -1136,6 +1095,23 @@
       "id": "evt_c50401126e01"
     },
     {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "América de Cali Vs Atlético Bucaramanga",
+      "eventInfo": {
+        "teamA": "América de Cali",
+        "teamB": "Atlético Bucaramanga",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6102/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6103/image",
+        "eventName": "Primera A",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
+        "startTime": "09/12/2026 07:15:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_e214371b587b"
+    },
+    {
       "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "AEW Collision Vs AEW COLLISION",
@@ -1187,23 +1163,6 @@
       ],
       "isHot": false,
       "id": "evt_e489559c08c2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "América de Cali Vs Atlético Bucaramanga",
-      "eventInfo": {
-        "teamA": "América de Cali",
-        "teamB": "Atlético Bucaramanga",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6102/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6103/image",
-        "eventName": "Primera A",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
-        "startTime": "09/12/2026 07:15:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_e214371b587b"
     },
     {
       "status": "UPCOMING",
@@ -7301,6 +7260,47 @@
       "streams": [],
       "isHot": false,
       "id": "evt_fc12c94cbe8b"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Volleyball",
+      "event_name": "Suzano Vôlei Vs Montes Claros Vôlei",
+      "eventInfo": {
+        "teamA": "Suzano Vôlei",
+        "teamB": "Montes Claros Vôlei",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/399121/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/119338/image",
+        "eventName": "Superliga",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1452/image/dark",
+        "startTime": "09/12/2026 03:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTV BR+ FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fe74e80b26ee"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Talleres de Córdoba Reserve Vs Boca Juniors Reserve",
+      "eventInfo": {
+        "teamA": "Talleres de Córdoba Reserve",
+        "teamB": "Boca Juniors Reserve",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/251006/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/237358/image",
+        "eventName": "Campeonato de Reserva de Primera División",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18817/image/dark",
+        "startTime": "09/12/2026 04:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_df7b44b1a612"
     }
   ]
 }
