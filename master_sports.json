@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:23 PM 09-12-2026",
-  "total_matches": 384,
-  "live_match": 18,
-  "upcoming_match": 366,
-  "ended_match": 0,
+  "last_update_time": "09:40:18 PM 09-12-2026",
+  "total_matches": 386,
+  "live_match": 16,
+  "upcoming_match": 368,
+  "ended_match": 2,
   "matches": [
     {
       "status": "LIVE",
@@ -147,59 +147,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Arsenal U19 Vs Real Madrid U19",
-      "eventInfo": {
-        "teamA": "Arsenal U19",
-        "teamB": "Real Madrid U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/90120/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/120854/image",
-        "eventName": "UEFA Youth League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "startTime": "09/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/KTTTAAq.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6daa6bdc4582"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Borussia Dortmund U19 Vs Inter U20",
-      "eventInfo": {
-        "teamA": "Borussia Dortmund U19",
-        "teamB": "Inter U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43719/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/826804/image",
-        "eventName": "UEFA Youth League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "startTime": "09/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
-          "referer": "https://xlz.domainkqt.cc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7a2b779c5da9"
-    },
-    {
-      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "South Africa Women Vs India Women",
       "eventInfo": {
@@ -326,6 +273,33 @@
         {
           "channel_name": "STREAM TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796825983-0-0-b5c6477b79542db4f6d2c304373118a3",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://pull.niues.live/live/stream-621840_lhd.m3u8?auth_key=1796828470-0-0-509a038b86a0c0e3fe7a01a348b4649b",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1796822290-0-0-0ca615791bdc22713a62e7bfc12fc171",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -947,6 +921,29 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Openjobmetis Varese Vs Bamberg Baskets",
+      "eventInfo": {
+        "teamA": "Openjobmetis Varese",
+        "teamB": "Bamberg Baskets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3576/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7779/image",
+        "eventName": "Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
+        "startTime": "10/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d52fdac5303a"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Derby County Vs Bristol City",
       "eventInfo": {
@@ -1400,6 +1397,29 @@
       ],
       "isHot": false,
       "id": "evt_d8b82ec1be53"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Regatas Corrientes Vs Atenas de Córdoba",
+      "eventInfo": {
+        "teamA": "Regatas Corrientes",
+        "teamB": "Atenas de Córdoba",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/125894/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/125872/image",
+        "eventName": "Argentina Liga Nacional",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1680/image/dark",
+        "startTime": "10/12/2026 07:05:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_47c4b1eab737"
     },
     {
       "status": "UPCOMING",
@@ -7136,6 +7156,59 @@
       "streams": [],
       "id": "evt_c65793a115b6",
       "isHot": false
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Arsenal U19 Vs Real Madrid U19",
+      "eventInfo": {
+        "teamA": "Arsenal U19",
+        "teamB": "Real Madrid U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/90120/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/120854/image",
+        "eventName": "UEFA Youth League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
+        "startTime": "09/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM TV+ HD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/KTTTAAq.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6daa6bdc4582"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Borussia Dortmund U19 Vs Inter U20",
+      "eventInfo": {
+        "teamA": "Borussia Dortmund U19",
+        "teamB": "Inter U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43719/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/826804/image",
+        "eventName": "UEFA Youth League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
+        "startTime": "09/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
+          "referer": "https://xlz.domainkqt.cc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7a2b779c5da9"
     }
   ]
 }
