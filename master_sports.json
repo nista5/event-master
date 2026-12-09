@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:20:19 PM 09-12-2026",
+  "last_update_time": "06:30:23 PM 09-12-2026",
   "total_matches": 393,
-  "live_match": 12,
-  "upcoming_match": 375,
+  "live_match": 13,
+  "upcoming_match": 374,
   "ended_match": 6,
   "matches": [
     {
@@ -428,6 +428,30 @@
         }
       ],
       "id": "evt_ce68b4e15a79",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "LASK Linz U19 Vs Fenerbahçe U19",
+      "eventInfo": {
+        "teamA": "LASK Linz U19",
+        "teamB": "Fenerbahçe U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2058/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+        "eventName": "UEFA Youth League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
+        "startTime": "09/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=92bee07c2ecf701a361af3247a3bafd9&wsABSTime=1796858569",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_2918b0da660d",
       "isHot": false
     },
     {
@@ -5474,23 +5498,6 @@
       },
       "streams": [],
       "id": "evt_791472f736d2",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "LASK Linz U19 Vs Fenerbahçe U19",
-      "eventInfo": {
-        "teamA": "LASK Linz U19",
-        "teamB": "Fenerbahçe U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2058/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
-        "eventName": "UEFA Youth League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-        "startTime": "09/12/2026 06:30:00 PM"
-      },
-      "streams": [],
-      "id": "evt_2918b0da660d",
       "isHot": false
     },
     {
