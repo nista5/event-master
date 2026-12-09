@@ -1,12 +1,35 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:29 AM 10-12-2026",
+  "last_update_time": "04:10:26 AM 10-12-2026",
   "total_matches": 402,
   "live_match": 22,
-  "upcoming_match": 345,
-  "ended_match": 35,
+  "upcoming_match": 343,
+  "ended_match": 37,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Saint Mary's Gaels Vs San Diego State Aztecs",
+      "eventInfo": {
+        "teamA": "Saint Mary's Gaels",
+        "teamB": "San Diego State Aztecs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/271165/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/271017/image",
+        "eventName": "NCAA Women's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
+        "startTime": "10/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f93a63d098f5"
+    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -913,39 +936,38 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Openjobmetis Varese Vs Bamberg Baskets",
+      "Category": "Football",
+      "event_name": "Club Deportes Antofagasta Vs San Luis de Quillota",
       "eventInfo": {
-        "teamA": "Openjobmetis Varese",
-        "teamB": "Bamberg Baskets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3576/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7779/image",
-        "eventName": "Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
-        "startTime": "10/12/2026 01:00:00 AM"
+        "teamA": "Club Deportes Antofagasta",
+        "teamB": "San Luis de Quillota",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5601/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39220/image",
+        "eventName": "Liga de Ascenso",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1240/image/dark",
+        "startTime": "10/12/2026 05:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "NOVA1 SPORTS FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+          "channel_name": "STREAM TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_d52fdac5303a"
+      "id": "evt_2a26437ad94b"
     },
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Weber State Wildcats Vs Washington St Cougars",
+      "event_name": "Pittsburgh Panthers Vs West Virginia Mountaineers",
       "eventInfo": {
-        "teamA": "Weber State Wildcats",
-        "teamB": "Washington St Cougars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/86658/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86860/image",
+        "teamA": "Pittsburgh Panthers",
+        "teamB": "West Virginia Mountaineers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34638/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34642/image",
         "eventName": "NCAA Men's Division I",
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "10/12/2026 01:00:00 AM"
+        "startTime": "10/12/2026 05:00:00 AM"
       },
       "streams": [
         {
@@ -955,30 +977,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_42bd30d869d1"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Saint Mary's Gaels Vs San Diego State Aztecs",
-      "eventInfo": {
-        "teamA": "Saint Mary's Gaels",
-        "teamB": "San Diego State Aztecs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/271165/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/271017/image",
-        "eventName": "NCAA Women's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
-        "startTime": "10/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f93a63d098f5"
+      "id": "evt_de8660228657"
     },
     {
       "status": "LIVE",
@@ -1233,51 +1232,6 @@
       ],
       "id": "evt_5297abe79743",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Club Deportes Antofagasta Vs San Luis de Quillota",
-      "eventInfo": {
-        "teamA": "Club Deportes Antofagasta",
-        "teamB": "San Luis de Quillota",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5601/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39220/image",
-        "eventName": "Liga de Ascenso",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1240/image/dark",
-        "startTime": "10/12/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2a26437ad94b"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Pittsburgh Panthers Vs West Virginia Mountaineers",
-      "eventInfo": {
-        "teamA": "Pittsburgh Panthers",
-        "teamB": "West Virginia Mountaineers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34638/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34642/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "10/12/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_de8660228657"
     },
     {
       "status": "UPCOMING",
@@ -8269,6 +8223,52 @@
       ],
       "isHot": false,
       "id": "evt_3c51f17141a9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Openjobmetis Varese Vs Bamberg Baskets",
+      "eventInfo": {
+        "teamA": "Openjobmetis Varese",
+        "teamB": "Bamberg Baskets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3576/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7779/image",
+        "eventName": "Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
+        "startTime": "10/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NOVA1 SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d52fdac5303a"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Weber State Wildcats Vs Washington St Cougars",
+      "eventInfo": {
+        "teamA": "Weber State Wildcats",
+        "teamB": "Washington St Cougars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86658/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86860/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "10/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_42bd30d869d1"
     }
   ]
 }
