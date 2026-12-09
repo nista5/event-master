@@ -1,12 +1,35 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:30:23 AM 10-12-2026",
+  "last_update_time": "05:40:17 AM 10-12-2026",
   "total_matches": 399,
-  "live_match": 14,
-  "upcoming_match": 333,
+  "live_match": 15,
+  "upcoming_match": 332,
   "ended_match": 52,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Rutgers Scarlet Knights Vs Michigan Wolverines",
+      "eventInfo": {
+        "teamA": "Rutgers Scarlet Knights",
+        "teamB": "Michigan Wolverines",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86666/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34615/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "10/12/2026 05:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fdc7d79f649c"
+    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -97,29 +120,6 @@
       ],
       "isHot": false,
       "id": "evt_ab23af640bc6"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Rutgers Scarlet Knights Vs Michigan Wolverines",
-      "eventInfo": {
-        "teamA": "Rutgers Scarlet Knights",
-        "teamB": "Michigan Wolverines",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/86666/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34615/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "10/12/2026 05:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fdc7d79f649c"
     },
     {
       "status": "LIVE",
@@ -342,6 +342,29 @@
     },
     {
       "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Dallas Stars Vs Toronto Maple Leafs",
+      "eventInfo": {
+        "teamA": "Dallas Stars",
+        "teamB": "Toronto Maple Leafs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3684/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "10/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d8b82ec1be53"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Peru Vs Panama",
       "eventInfo": {
@@ -369,29 +392,6 @@
       ],
       "id": "evt_47669d710da6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Dallas Stars Vs Toronto Maple Leafs",
-      "eventInfo": {
-        "teamA": "Dallas Stars",
-        "teamB": "Toronto Maple Leafs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3684/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "10/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d8b82ec1be53"
     },
     {
       "status": "UPCOMING",
