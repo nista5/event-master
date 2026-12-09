@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:10:18 PM 09-12-2026",
+  "last_update_time": "05:20:22 PM 09-12-2026",
   "total_matches": 370,
-  "live_match": 5,
-  "upcoming_match": 360,
+  "live_match": 6,
+  "upcoming_match": 359,
   "ended_match": 5,
   "matches": [
     {
@@ -201,6 +201,54 @@
       "id": "evt_e62a5906a5a8"
     },
     {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Odisha Vs Goa",
+      "eventInfo": {
+        "teamA": "Odisha",
+        "teamB": "Goa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174592/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/174594/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "09/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "sonyliv - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "5dfe036d4c122a501b6313d09725774d:f898ea53cddbce2788b7856e1681c19a"
+        },
+        {
+          "channel_name": "sonyliv - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "5dfe036d4c122a501b6313d09725774d:f898ea53cddbce2788b7856e1681c19a"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel23.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796811911-0-0-898cfc5ff096c8a50686ee6f747ee172",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.41/hls/HYHYHYAAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_39f3d99d5ee5",
+      "isHot": false
+    },
+    {
       "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "ILT20 Vs ILT20",
@@ -276,23 +324,6 @@
         }
       ],
       "id": "evt_b255cc3b99ee",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Odisha Vs Goa",
-      "eventInfo": {
-        "teamA": "Odisha",
-        "teamB": "Goa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174592/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174594/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "09/12/2026 05:30:00 PM"
-      },
-      "streams": [],
-      "id": "evt_39f3d99d5ee5",
       "isHot": false
     },
     {
