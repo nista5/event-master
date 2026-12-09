@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:10:19 AM 10-12-2026",
+  "last_update_time": "02:20:20 AM 10-12-2026",
   "total_matches": 402,
   "live_match": 35,
   "upcoming_match": 346,
@@ -320,7 +320,8 @@
         {
           "channel_name": "PARAMOUNT+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62201/load-playlist-multi?.m3u8",
-          "referer": "https://gooz.aapmains.net"
+          "referer": "https://gooz.aapmains.net",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "HD",
@@ -346,7 +347,8 @@
         {
           "channel_name": "PARAMOUNT+ - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd",
-          "drm_key": "d5f59fe7d4e53de48e005dce40b5b231:9735e609490c81fb8dd309f6f1387b29"
+          "drm_key": "d5f59fe7d4e53de48e005dce40b5b231:9735e609490c81fb8dd309f6f1387b29",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "SONYLIV - AQ",
@@ -2119,6 +2121,36 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Peru Vs Panama",
+      "eventInfo": {
+        "teamA": "Peru",
+        "teamB": "Panama",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4790/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5164/image",
+        "eventName": "Friendly International",
+        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:54.png/v4/Competitions/light/570",
+        "startTime": "10/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796844269-0-0-e67707ddde77c061ed5611265b984a16",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_47669d710da6",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "Pakistan Women U19 Vs Thailand Women U19",
       "eventInfo": {
@@ -2137,23 +2169,6 @@
         }
       ],
       "id": "evt_b255cc3b99ee",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Peru Vs Panama",
-      "eventInfo": {
-        "teamA": "Peru",
-        "teamB": "Panama",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4790/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5164/image",
-        "eventName": "Friendly International",
-        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:54.png/v4/Competitions/light/570",
-        "startTime": "10/12/2026 05:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_47669d710da6",
       "isHot": false
     },
     {
