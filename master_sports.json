@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:24 AM 09-12-2026",
+  "last_update_time": "09:40:26 AM 09-12-2026",
   "total_matches": 367,
-  "live_match": 23,
+  "live_match": 20,
   "upcoming_match": 285,
-  "ended_match": 59,
+  "ended_match": 62,
   "matches": [
     {
       "status": "LIVE",
@@ -83,7 +83,17 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62183/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "QUALITY+ HD2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62180/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "QUALITY+ HD 3",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62182/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
@@ -473,79 +483,6 @@
       ],
       "isHot": false,
       "id": "evt_8b9fedd4e1b5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Pittsburgh Penguins Vs Chicago Blackhawks",
-      "eventInfo": {
-        "teamA": "Pittsburgh Penguins",
-        "teamB": "Chicago Blackhawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3681/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "09/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62169/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SPORTSCAST ",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/68257f46-9cf1-4166-8ab4-41d5eaacae4e/master.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8fdf09d08598"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Texas Tech Red Raiders Vs Nebraska-Omaha Mavericks",
-      "eventInfo": {
-        "teamA": "Texas Tech Red Raiders",
-        "teamB": "Nebraska-Omaha Mavericks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/86812/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86604/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "09/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "QUALITY+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62176/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8bcefa09487f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Kentucky Wildcats Vs Bryant Bulldogs",
-      "eventInfo": {
-        "teamA": "Kentucky Wildcats",
-        "teamB": "Bryant Bulldogs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/41210/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/101865/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "09/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62170/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f1a4f0c51715"
     },
     {
       "status": "LIVE",
@@ -7384,6 +7321,79 @@
       ],
       "isHot": false,
       "id": "evt_98d5f63365e2"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Hockey",
+      "event_name": "Pittsburgh Penguins Vs Chicago Blackhawks",
+      "eventInfo": {
+        "teamA": "Pittsburgh Penguins",
+        "teamB": "Chicago Blackhawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3681/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "09/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62169/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SPORTSCAST ",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/68257f46-9cf1-4166-8ab4-41d5eaacae4e/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8fdf09d08598"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Texas Tech Red Raiders Vs Nebraska-Omaha Mavericks",
+      "eventInfo": {
+        "teamA": "Texas Tech Red Raiders",
+        "teamB": "Nebraska-Omaha Mavericks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86812/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86604/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "09/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "QUALITY+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62176/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8bcefa09487f"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Kentucky Wildcats Vs Bryant Bulldogs",
+      "eventInfo": {
+        "teamA": "Kentucky Wildcats",
+        "teamB": "Bryant Bulldogs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41210/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/101865/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "09/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62170/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f1a4f0c51715"
     }
   ]
 }
