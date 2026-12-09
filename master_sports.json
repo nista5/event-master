@@ -1,12 +1,35 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:25 PM 09-12-2026",
+  "last_update_time": "11:40:25 PM 09-12-2026",
   "total_matches": 406,
-  "live_match": 27,
-  "upcoming_match": 374,
-  "ended_match": 5,
+  "live_match": 26,
+  "upcoming_match": 373,
+  "ended_match": 7,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Hapoel Netanel Holon Vs KK Spartak Office Shoes",
+      "eventInfo": {
+        "teamA": "Hapoel Netanel Holon",
+        "teamB": "KK Spartak Office Shoes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/75269/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/174744/image",
+        "eventName": "Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
+        "startTime": "09/12/2026 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "NOVA2 SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_171640374371"
+    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -481,54 +504,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Liverpool U19 Vs FC Porto U19",
-      "eventInfo": {
-        "teamA": "Liverpool U19",
-        "teamB": "FC Porto U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/90134/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/78117/image",
-        "eventName": "UEFA Youth League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "startTime": "09/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.50/hls/GTGTGT.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c15ffb28794b"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "PSV Eindhoven U19 Vs Atlético Madrid U19",
-      "eventInfo": {
-        "teamA": "PSV Eindhoven U19",
-        "teamB": "Atlético Madrid U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/90140/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/72022/image",
-        "eventName": "UEFA Youth League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "startTime": "09/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.50/hls/GTGTGTA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3dc1bb66aa5f"
-    },
-    {
-      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "ILT20 Vs ILT20",
       "eventInfo": {
@@ -630,29 +605,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Hapoel Netanel Holon Vs KK Spartak Office Shoes",
-      "eventInfo": {
-        "teamA": "Hapoel Netanel Holon",
-        "teamB": "KK Spartak Office Shoes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/75269/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174744/image",
-        "eventName": "Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
-        "startTime": "09/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "NOVA2 SPORTS FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_171640374371"
-    },
-    {
-      "status": "LIVE",
       "Category": "Football",
       "event_name": "ŠK Slovan Bratislava Vs Shakhtar Donetsk",
       "eventInfo": {
@@ -733,6 +685,18 @@
           "channel_name": "Server - 7",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/dxxlsk9med/out/v1/423b78f5b5064a23865a4b01299f08cf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "64ab1f35e3c82d1832c64606c99d1cbe:7098750516c1f25e87ac8bc2d3eb5145"
+        },
+        {
+          "channel_name": "sonyliv - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/dxxlsk9med/out/v1/423b78f5b5064a23865a4b01299f08cf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "64ab1f35e3c82d1832c64606c99d1cbe:7098750516c1f25e87ac8bc2d3eb5145"
         }
       ],
       "isHot": false,
@@ -955,6 +919,69 @@
         }
       ],
       "id": "evt_6bbccf5ba6c9",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Slovan Bratislava Vs Shakhtar",
+      "eventInfo": {
+        "teamA": "Slovan Bratislava",
+        "teamB": "Shakhtar",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2404/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3313/image",
+        "eventName": "UEFA Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image",
+        "startTime": "09/12/2026 11:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=4360b1f7c6a0f85899850f9dfe9d3ef1&wsABSTime=1796876776",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796833582-0-0-39048bd43077b2042f74f694a4cf61cf",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796833582-0-0-06c1546f993a49686e94445b42d0244d",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://pull.niur.live/live/stream-511367_lhd.m3u8?txSecret=ae23c0183b7aebfd84b38b2551fb9e37&txTime=6b19be4e",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1796831290-0-0-a6d7cd025e6624541c288a8f557ab016",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 6",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8nbl6o5nji/out/v1/95a5d5e8af4040d78bab2b54fac02c8d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "c45a757a21c86c608bcc01d40e1cfd07:8a1d22be171c5f839474887b17efdc3c"
+        },
+        {
+          "channel_name": "sonyliv - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8nbl6o5nji/out/v1/95a5d5e8af4040d78bab2b54fac02c8d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "c45a757a21c86c608bcc01d40e1cfd07:8a1d22be171c5f839474887b17efdc3c"
+        }
+      ],
+      "id": "evt_1a81f5003919",
       "isHot": false
     },
     {
@@ -2123,23 +2150,6 @@
         }
       ],
       "id": "evt_b255cc3b99ee",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Slovan Bratislava Vs Shakhtar",
-      "eventInfo": {
-        "teamA": "Slovan Bratislava",
-        "teamB": "Shakhtar",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2404/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3313/image",
-        "eventName": "UEFA Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image",
-        "startTime": "09/12/2026 11:45:00 PM"
-      },
-      "streams": [],
-      "id": "evt_1a81f5003919",
       "isHot": false
     },
     {
@@ -7801,6 +7811,54 @@
       ],
       "isHot": false,
       "id": "evt_b7b352468241"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Liverpool U19 Vs FC Porto U19",
+      "eventInfo": {
+        "teamA": "Liverpool U19",
+        "teamB": "FC Porto U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/90134/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/78117/image",
+        "eventName": "UEFA Youth League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
+        "startTime": "09/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.50/hls/GTGTGT.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c15ffb28794b"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "PSV Eindhoven U19 Vs Atlético Madrid U19",
+      "eventInfo": {
+        "teamA": "PSV Eindhoven U19",
+        "teamB": "Atlético Madrid U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/90140/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/72022/image",
+        "eventName": "UEFA Youth League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
+        "startTime": "09/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.50/hls/GTGTGTA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3dc1bb66aa5f"
     }
   ]
 }
