@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:21 AM 10-12-2026",
+  "last_update_time": "10:40:17 AM 10-12-2026",
   "total_matches": 426,
-  "live_match": 19,
+  "live_match": 17,
   "upcoming_match": 395,
-  "ended_match": 12,
+  "ended_match": 14,
   "matches": [
     {
       "status": "LIVE",
@@ -416,52 +416,6 @@
       ],
       "isHot": false,
       "id": "evt_5cdbf8368db8"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Maryland Terrapins Vs Michigan State Spartans",
-      "eventInfo": {
-        "teamA": "Maryland Terrapins",
-        "teamB": "Michigan State Spartans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34611/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34656/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "10/12/2026 07:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62255/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/LOLOLOA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_dc7cd357b954"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Regatas Corrientes Vs Atenas de Córdoba",
-      "eventInfo": {
-        "teamA": "Regatas Corrientes",
-        "teamB": "Atenas de Córdoba",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/125894/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/125872/image",
-        "eventName": "Argentina Liga Nacional",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1680/image/dark",
-        "startTime": "10/12/2026 07:05:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_47c4b1eab737"
     },
     {
       "status": "LIVE",
@@ -8328,6 +8282,52 @@
       ],
       "isHot": false,
       "id": "evt_d747588965c2"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Regatas Corrientes Vs Atenas de Córdoba",
+      "eventInfo": {
+        "teamA": "Regatas Corrientes",
+        "teamB": "Atenas de Córdoba",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/125894/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/125872/image",
+        "eventName": "Argentina Liga Nacional",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1680/image/dark",
+        "startTime": "10/12/2026 07:05:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_47c4b1eab737"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Maryland Terrapins Vs Michigan State Spartans",
+      "eventInfo": {
+        "teamA": "Maryland Terrapins",
+        "teamB": "Michigan State Spartans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34611/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34656/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "10/12/2026 07:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62255/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/LOLOLOA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_dc7cd357b954"
     }
   ]
 }
