@@ -1,12 +1,42 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:56 PM 10-12-2026",
+  "last_update_time": "06:10:17 PM 10-12-2026",
   "total_matches": 403,
-  "live_match": 11,
-  "upcoming_match": 389,
+  "live_match": 15,
+  "upcoming_match": 385,
   "ended_match": 3,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Johor Darul Ta'zim Vs Shan United",
+      "eventInfo": {
+        "teamA": "Johor Darul Ta'zim",
+        "teamB": "Shan United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3327/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/69658/image",
+        "eventName": "ASEAN Club Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+        "startTime": "10/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.55/hls/GOOOAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/GOOOAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4c7af1fb3e99"
+    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -350,36 +380,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Johor Darul Ta'zim Vs Shan United",
-      "eventInfo": {
-        "teamA": "Johor Darul Ta'zim",
-        "teamB": "Shan United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3327/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/69658/image",
-        "eventName": "ASEAN Club Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
-        "startTime": "10/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.55/hls/GOOOAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/GOOOAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4c7af1fb3e99"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Công An Hà Nội Vs Preah Khan Reach Svay Rieng FC",
       "eventInfo": {
         "teamA": "Công An Hà Nội",
@@ -438,7 +438,7 @@
       "id": "evt_b1a4643576b4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Spain U17 Vs Senegal U17",
       "eventInfo": {
@@ -468,7 +468,7 @@
       "id": "evt_0fbb55e22122"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Other",
       "event_name": "BIATHLON Vs BIATHLON",
       "eventInfo": {
@@ -492,7 +492,7 @@
       "id": "evt_ad10f700fe41"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Other",
       "event_name": "Snooker Vs Snooker",
       "eventInfo": {
@@ -528,7 +528,7 @@
       "id": "evt_8164e402a2e1"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Other",
       "event_name": "TENNIS | EVENTO Vs TENNIS | EVENTO",
       "eventInfo": {
