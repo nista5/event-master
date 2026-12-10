@@ -1,12 +1,40 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:32 PM 10-12-2026",
+  "last_update_time": "09:40:18 PM 10-12-2026",
   "total_matches": 452,
   "live_match": 15,
   "upcoming_match": 427,
   "ended_match": 10,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FC Kairat Almaty Vs Universitatea Craiova",
+      "eventInfo": {
+        "teamA": "FC Kairat Almaty",
+        "teamB": "Universitatea Craiova",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5172/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/116223/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "10/12/2026 09:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "NOVA2 SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "HD QUALITY ",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c3348c676f98"
+    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -350,34 +378,6 @@
       ],
       "isHot": false,
       "id": "evt_acf6ca92d6f7"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "FC Kairat Almaty Vs Universitatea Craiova",
-      "eventInfo": {
-        "teamA": "FC Kairat Almaty",
-        "teamB": "Universitatea Craiova",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5172/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/116223/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "10/12/2026 09:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "NOVA2 SPORTS FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "HD QUALITY ",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c3348c676f98"
     },
     {
       "status": "LIVE",
