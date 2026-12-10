@@ -1,12 +1,74 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:37 PM 10-12-2026",
-  "total_matches": 452,
+  "last_update_time": "08:10:19 PM 10-12-2026",
+  "total_matches": 453,
   "live_match": 14,
-  "upcoming_match": 433,
-  "ended_match": 5,
+  "upcoming_match": 432,
+  "ended_match": 7,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "ILT20 Vs ILT20",
+      "eventInfo": {
+        "teamA": "ILT20",
+        "teamB": "ILT20",
+        "teamAFlag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "teamBFlag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "eventName": "International League T20",
+        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "startTime": "10/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "channel_name": "FANCODE2 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "FANCODE1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "UNITE8 HIN HD",
+          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_69e5302e68e5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Chennaiyin FC Vs Churchill Brothers SC",
+      "eventInfo": {
+        "teamA": "Chennaiyin FC",
+        "teamB": "Churchill Brothers SC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174590/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/40078/image",
+        "eventName": "Indian Super League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+        "startTime": "10/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d5cfb1953e8a"
+    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -263,66 +325,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Lion City Sailors Vs Persib Bandung",
-      "eventInfo": {
-        "teamA": "Lion City Sailors",
-        "teamB": "Persib Bandung",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3041/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/64289/image",
-        "eventName": "ASEAN Club Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
-        "startTime": "10/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.55/hls/GOOOA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/GOOOA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5562695e0853"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Kerala Blasters Vs Sporting Delhi",
-      "eventInfo": {
-        "teamA": "Kerala Blasters",
-        "teamB": "Sporting Delhi",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174598/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/331840/image",
-        "eventName": "Indian Super League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-        "startTime": "10/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.55/hls/GOOOAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/GOOOAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_477de53ea04b"
-    },
-    {
-      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "South Africa Women Vs India Women",
       "eventInfo": {
@@ -380,65 +382,56 @@
     },
     {
       "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "ILT20 Vs ILT20",
-      "eventInfo": {
-        "teamA": "ILT20",
-        "teamB": "ILT20",
-        "teamAFlag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "teamBFlag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "eventName": "International League T20",
-        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "startTime": "10/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT2UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "channel_name": "FANCODE2 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "FANCODE1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "channel_name": "UNITE8 HIN HD",
-          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_69e5302e68e5"
-    },
-    {
-      "status": "LIVE",
       "Category": "Football",
-      "event_name": "Chennaiyin FC Vs Churchill Brothers SC",
+      "event_name": "Al Faisaly Vs Al-Khaleej",
       "eventInfo": {
-        "teamA": "Chennaiyin FC",
-        "teamB": "Churchill Brothers SC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174590/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/40078/image",
-        "eventName": "Indian Super League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-        "startTime": "10/12/2026 08:00:00 PM"
+        "teamA": "Al Faisaly",
+        "teamB": "Al-Khaleej",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56035/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/167228/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "10/12/2026 08:45:00 PM"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
         }
       ],
       "isHot": false,
-      "id": "evt_d5cfb1953e8a"
+      "id": "evt_78b5b49f519a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "France U17 Vs Italy U17",
+      "eventInfo": {
+        "teamA": "France U17",
+        "teamB": "Italy U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22474/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/22616/image",
+        "eventName": "U17 World Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "startTime": "10/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN3 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "FOX2 SPORTS FHD ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_798abcf40ed3"
     },
     {
       "status": "LIVE",
@@ -522,59 +515,6 @@
       ],
       "id": "evt_562256bc7c67",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al Faisaly Vs Al-Khaleej",
-      "eventInfo": {
-        "teamA": "Al Faisaly",
-        "teamB": "Al-Khaleej",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56035/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/167228/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "10/12/2026 08:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_78b5b49f519a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "France U17 Vs Italy U17",
-      "eventInfo": {
-        "teamA": "France U17",
-        "teamB": "Italy U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22474/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22616/image",
-        "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "startTime": "10/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN3 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "FOX2 SPORTS FHD ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_798abcf40ed3"
     },
     {
       "status": "UPCOMING",
@@ -694,13 +634,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_f6d2026fe8e6"
     },
@@ -717,13 +651,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_75d19b0aa7c9"
     },
@@ -740,13 +668,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_754971f75d13"
     },
@@ -763,13 +685,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_67fcb854d761"
     },
@@ -786,13 +702,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_29183600e718"
     },
@@ -832,13 +742,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_0579cd16b3ea"
     },
@@ -855,13 +759,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_0b6769650aba"
     },
@@ -878,13 +776,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_e258daab9288"
     },
@@ -901,13 +793,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_aa7fec857908"
     },
@@ -924,13 +810,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_8e014ca269ec"
     },
@@ -977,13 +857,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_210bb5ea136b"
     },
@@ -1000,13 +874,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_5fbcf9da35b9"
     },
@@ -1023,13 +891,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_be30eca612a4"
     },
@@ -1070,13 +932,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "10/12/2026 11:45:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_7557bd1eed67"
     },
@@ -1271,13 +1127,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_98f6e0b13f2a"
     },
@@ -1342,13 +1192,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_1dfa5dcfb203"
     },
@@ -1365,13 +1209,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_a392ca24818d"
     },
@@ -1388,13 +1226,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_99c1180d2418"
     },
@@ -1411,13 +1243,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_d5e7ec5e5c77"
     },
@@ -1434,13 +1260,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_40715f6b9fd2"
     },
@@ -1481,13 +1301,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_b8e24165f173"
     },
@@ -1504,13 +1318,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_5faa9bfdb414"
     },
@@ -1579,13 +1387,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_540e3af2b86a"
     },
@@ -1602,13 +1404,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_751a60af0ede"
     },
@@ -1625,13 +1421,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_373ca73147ec"
     },
@@ -1648,13 +1438,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "startTime": "11/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_26e6d36dde62"
     },
@@ -1726,6 +1510,30 @@
       ],
       "isHot": false,
       "id": "evt_7d0329e5d9eb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "São Paulo W Vs Palmeiras W",
+      "eventInfo": {
+        "teamA": "São Paulo W",
+        "teamB": "Palmeiras W",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1981/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1963/image",
+        "eventName": "Brasileirão Paulista Feminino",
+        "event_logo": "http://api.sofascore.com/api/v1/unique-tournament/325/image/dark",
+        "startTime": "11/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTV BR+ FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_19c7bdac3788"
     },
     {
       "status": "UPCOMING",
@@ -8718,6 +8526,66 @@
       ],
       "isHot": false,
       "id": "evt_49ebdc703502"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Lion City Sailors Vs Persib Bandung",
+      "eventInfo": {
+        "teamA": "Lion City Sailors",
+        "teamB": "Persib Bandung",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3041/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/64289/image",
+        "eventName": "ASEAN Club Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+        "startTime": "10/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.55/hls/GOOOA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/GOOOA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5562695e0853"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Kerala Blasters Vs Sporting Delhi",
+      "eventInfo": {
+        "teamA": "Kerala Blasters",
+        "teamB": "Sporting Delhi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174598/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/331840/image",
+        "eventName": "Indian Super League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+        "startTime": "10/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.55/hls/GOOOAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/GOOOAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_477de53ea04b"
     }
   ]
 }
