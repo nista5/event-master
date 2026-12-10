@@ -26,8 +26,7 @@ from zoneinfo import ZoneInfo
 # ============================================================
 
 API1_URL = (
-    "https://raw.githubusercontent.com/"
-    "LiveZoneTV321/api1event/refs/heads/main/events.json"
+    "https://api1event.pages.dev/events.json"
 )
 
 API2_URL = (
