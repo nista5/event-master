@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:22 PM 11-12-2026",
+  "last_update_time": "02:40:17 PM 11-12-2026",
   "total_matches": 433,
-  "live_match": 9,
+  "live_match": 8,
   "upcoming_match": 329,
-  "ended_match": 95,
+  "ended_match": 96,
   "matches": [
     {
       "status": "LIVE",
@@ -46,30 +46,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_e1693e48108e"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Adelaide United Vs Sydney FC",
-      "eventInfo": {
-        "teamA": "Adelaide United",
-        "teamB": "Sydney FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174076/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174106/image",
-        "eventName": "A-League Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
-        "startTime": "11/12/2026 11:50:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT2UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_44323531e0d3"
     },
     {
       "status": "LIVE",
@@ -395,7 +371,13 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
         "startTime": "11/12/2026 05:40:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "FOX DEPORTES FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+        }
+      ],
       "isHot": false,
       "id": "evt_b677da80869e"
     },
@@ -8205,6 +8187,30 @@
       ],
       "isHot": false,
       "id": "evt_9cb210fc1909"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Adelaide United Vs Sydney FC",
+      "eventInfo": {
+        "teamA": "Adelaide United",
+        "teamB": "Sydney FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174076/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/174106/image",
+        "eventName": "A-League Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
+        "startTime": "11/12/2026 11:50:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_44323531e0d3"
     }
   ]
 }
