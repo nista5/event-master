@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:50:19 PM 11-12-2026",
+  "last_update_time": "03:00:28 PM 11-12-2026",
   "total_matches": 433,
-  "live_match": 8,
-  "upcoming_match": 329,
+  "live_match": 9,
+  "upcoming_match": 328,
   "ended_match": 96,
   "matches": [
     {
@@ -340,6 +340,41 @@
       "isHot": false
     },
     {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "India Women U19 Vs Indonesia Women U19",
+      "eventInfo": {
+        "teamA": "India Women U19",
+        "teamB": "Indonesia Women U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4829/image",
+        "eventName": "ACC Women's U19 Asia Cup",
+        "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
+        "startTime": "11/12/2026 03:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "35544d33f4281d660fc6e1ba7fec2dc1:e77e078120a78136c0ad34ceb5a3235d"
+        },
+        {
+          "channel_name": "willow - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "35544d33f4281d660fc6e1ba7fec2dc1:e77e078120a78136c0ad34ceb5a3235d"
+        },
+        {
+          "channel_name": "sonyliv - (bd)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797027232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4a4605e272551880bec919a4fa0d3e4179bf5a6047836e1bbc4df94c362644b4",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_7c27ff71d644",
+      "isHot": false
+    },
+    {
       "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Perth Glory Vs Melbourne City",
@@ -385,23 +420,6 @@
       ],
       "isHot": false,
       "id": "evt_b677da80869e"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "India Women U19 Vs Indonesia Women U19",
-      "eventInfo": {
-        "teamA": "India Women U19",
-        "teamB": "Indonesia Women U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4829/image",
-        "eventName": "ACC Women's U19 Asia Cup",
-        "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-        "startTime": "11/12/2026 03:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_7c27ff71d644",
-      "isHot": false
     },
     {
       "status": "UPCOMING",
