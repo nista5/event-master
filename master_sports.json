@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:20:18 AM 11-12-2026",
+  "last_update_time": "10:30:22 AM 11-12-2026",
   "total_matches": 433,
-  "live_match": 17,
-  "upcoming_match": 333,
+  "live_match": 16,
+  "upcoming_match": 334,
   "ended_match": 83,
   "matches": [
     {
@@ -531,28 +531,6 @@
       "id": "evt_acf6ca92d6f7"
     },
     {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "Pakistan Women U19 Vs Thailand Women U19",
-      "eventInfo": {
-        "teamA": "Pakistan Women U19",
-        "teamB": "Thailand Women U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187754/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4730/image",
-        "eventName": "ACC Women's U19 Asia Cup",
-        "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-        "startTime": "11/12/2026 10:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Server 1",
-          "stream_url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8"
-        }
-      ],
-      "id": "evt_b255cc3b99ee",
-      "isHot": false
-    },
-    {
       "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Adelaide United Vs Sydney FC",
@@ -686,6 +664,28 @@
       ],
       "isHot": false,
       "id": "evt_b677da80869e"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Pakistan Women U19 Vs Thailand Women U19",
+      "eventInfo": {
+        "teamA": "Pakistan Women U19",
+        "teamB": "Thailand Women U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187754/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4730/image",
+        "eventName": "ACC Women's U19 Asia Cup",
+        "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
+        "startTime": "11/12/2026 11:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server 1",
+          "stream_url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8"
+        }
+      ],
+      "id": "evt_b255cc3b99ee",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
