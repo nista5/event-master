@@ -824,9 +824,6 @@ def is_valid_match(match):
     for t in (ident["team_a"], ident["team_b"]):
         if t in BLACKLIST_TEAMS:
             return False
-    # ✅ NEW: teamA == teamB হলে placeholder (Darts Vs Darts, SNOOKER Vs SNOOKER ইত্যাদি)
-    if ident["team_a"] and ident["team_a"] == ident["team_b"]:
-        return False
     return True
 
 
