@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:50:17 PM 12-12-2026",
+  "last_update_time": "08:00:27 PM 12-12-2026",
   "total_matches": 312,
-  "live_match": 14,
-  "upcoming_match": 298,
+  "live_match": 16,
+  "upcoming_match": 296,
   "ended_match": 0,
   "matches": [
     {
@@ -617,6 +617,92 @@
       "isHot": false
     },
     {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Inter Kashi Vs Northeast United",
+      "eventInfo": {
+        "teamA": "Inter Kashi",
+        "teamB": "Northeast United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/494686/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/174602/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "12/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "low quality",
+          "stream_url": "http://193.47.62.44/hls/FIIIAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv - (bd)",
+          "stream_url": "https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive1212/ENG/master.m3u8?hdnea=exp=1797131629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=34c24b9df0ee7fa4b020610ff8feccf4bb98018d570cdda66acfd8a3d7427f01",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_58824bfce752",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Cagliari Vs Venezia",
+      "eventInfo": {
+        "teamA": "Cagliari",
+        "teamB": "Venezia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
+        "startTime": "12/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORT 1 CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel16.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001797081628-0-0-a7c6422aa6215388e04518b9f1f0960f",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=853aa85c7b4d91faf5332d4a587b6592&txTime=6b1d6d32",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=015e142d3b45807c15eb45144616c276&txTime=6b1da2a2",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "fubo sports - aq",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+        }
+      ],
+      "id": "evt_339552a87ff4",
+      "isHot": false
+    },
+    {
       "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "Australia Vs New Zealand",
@@ -710,40 +796,6 @@
         }
       ],
       "id": "evt_3cbd1b8727b9",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Inter Kashi Vs Northeast United",
-      "eventInfo": {
-        "teamA": "Inter Kashi",
-        "teamB": "Northeast United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/494686/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174602/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "12/12/2026 08:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_58824bfce752",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Cagliari Vs Venezia",
-      "eventInfo": {
-        "teamA": "Cagliari",
-        "teamB": "Venezia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
-        "startTime": "12/12/2026 08:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_339552a87ff4",
       "isHot": false
     },
     {
