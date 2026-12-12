@@ -34,9 +34,7 @@ from zoneinfo import ZoneInfo
 API1_URL = "https://api1event.pages.dev/events.json"
 
 API2_URL = (
-    "https://raw.githubusercontent.com/"
-    "sm-monirulislam/Upcoming-and-Live-Sports-Data/"
-    "refs/heads/main/Sports_data.json"
+    "https://raw.githubusercontent.com/nista5/smiptv/refs/heads/main/output/Sports_data.json"
 )
 
 API3_URL = "https://xo-9xu.pages.dev/tonight-events.json"
