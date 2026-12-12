@@ -11,7 +11,8 @@ Output  : master_sports.json  (Sports_data.json format)
 Duplicate-free merge:
   - Same match থেকে আসা সব stream একই entry-তে merge হয়
   - Team name alias + date-based identity দিয়ে duplicate ধরা হয়
-  - Final safety net: dedup_final_pass()
+  - id-based dedup (safety net)
+  - placeholder (teamA == teamB) বাদ
 """
 
 import base64
@@ -823,6 +824,9 @@ def is_valid_match(match):
     for t in (ident["team_a"], ident["team_b"]):
         if t in BLACKLIST_TEAMS:
             return False
+    # ✅ NEW: teamA == teamB হলে placeholder (Darts Vs Darts, SNOOKER Vs SNOOKER ইত্যাদি)
+    if ident["team_a"] and ident["team_a"] == ident["team_b"]:
+        return False
     return True
 
 
@@ -940,38 +944,51 @@ def merge_matches(api2_matches, api1_matches):
 
 
 def dedup_final_pass(matches):
-    """Final safety net — identity-based dedup।
-    একই identity হলে streams merge করে একটা রেখে দেয়।
+    """Final safety net — id + identity ভিত্তিক dedup।
+
+    - প্রথমে id দিয়ে চেক (সবচেয়ে নির্ভরযোগ্য)
+    - তারপর identity (category + team_pair + date) দিয়ে চেক
 
     একই দিনে একই দুই টিমের দুইটা আলাদা ম্যাচ (double header) থাকলে
     সেটাও merge হয়ে যাবে — এটা rare, মেনে নেওয়া হয়েছে।
     """
     result = []
+    by_id = {}
     by_key = {}
 
+    status_rank = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
+
     for m in matches:
+        mid = str(m.get("id", "")).strip()
+
+        # ---------- ১. id দিয়ে চেক ----------
+        if mid and mid in by_id:
+            existing = by_id[mid]
+            merge_streams_into(existing["streams"], m.get("streams", []))
+            existing["isHot"] = bool(existing.get("isHot") or m.get("isHot"))
+            if status_rank.get(m.get("status"), 3) < status_rank.get(existing.get("status"), 3):
+                existing["status"] = m["status"]
+            continue
+
+        # ---------- ২. identity দিয়ে চেক ----------
         ident = _match_identity(m)
-        # order-independent team pair
         team_pair = tuple(sorted([ident["team_a"], ident["team_b"]]))
 
-        # key: category + team_pair + date
-        # eventName বাদ — কারণ API1/2/3-তে eventName ভিন্ন বানানে থাকতে পারে
         if team_pair[0] or team_pair[1]:
             key = (ident["category"], team_pair, ident["date"])
         else:
-            # team না থাকলে eventName + date
             key = (ident["category"], ("__no_team__",), ident["event_name"] + "|" + ident["date"])
 
         if key in by_key:
             existing = by_key[key]
             merge_streams_into(existing["streams"], m.get("streams", []))
             existing["isHot"] = bool(existing.get("isHot") or m.get("isHot"))
-            # status: prefer LIVE > UPCOMING > ENDED
-            status_rank = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
             if status_rank.get(m.get("status"), 3) < status_rank.get(existing.get("status"), 3):
                 existing["status"] = m["status"]
         else:
             by_key[key] = m
+            if mid:
+                by_id[mid] = m
             result.append(m)
 
     return result
