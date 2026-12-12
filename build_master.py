@@ -34,6 +34,7 @@ API2_URL = (
     "sm-monirulislam/Upcoming-and-Live-Sports-Data/"
     "refs/heads/main/Sports_data.json"
 )
+
 API3_URL = ( "https://xo-9xu.pages.dev/tonight-events.json" )
 
 MANUAL_CONTROL_FILE = "manual_control.json"
@@ -49,7 +50,6 @@ API1_START_OUT_FORMAT = "%d/%m/%Y %I:%M:%S %p"
 # API2 startTime format
 API2_START_FORMAT = "%d/%m/%Y %I:%M:%S %p"
 
-API3_START_FORMAT = "%d/%m/%Y %I:%M:%S %p"
 
 # ============================================================
 # STATUS SETS
@@ -439,34 +439,6 @@ def adapt_api1_event(event, now):
 # ============================================================
 
 def adapt_api2_match(match):
-    if not isinstance(match, dict):
-        return None
-    out = copy.deepcopy(match)
-    out.setdefault("Category", "Other")
-    out.setdefault("event_name", "Unknown Event")
-    out.setdefault("eventInfo", {})
-    out.setdefault("streams", [])
-    out.setdefault("status", "UPCOMING")
-    out.setdefault("isHot", False)
-    for s in out["streams"]:
-        if not isinstance(s, dict):
-            continue
-        if "drm_key" not in s:
-            dk = join_kid_key(s.get("kid"), s.get("key"))
-            if dk:
-                s["drm_key"] = dk
-        s.pop("kid", None)
-        s.pop("key", None)
-    if not str(out.get("id", "")).strip():
-        out["id"] = generate_event_id(out)
-    return out
-
-
-# ============================================================
-# API2  ->  MASTER FORMAT
-# ============================================================
-
-def adapt_api3_match(match):
     if not isinstance(match, dict):
         return None
     out = copy.deepcopy(match)
@@ -884,18 +856,18 @@ def main():
     print("=" * 70)
 
     try:
-        # 0. Manual control আগে লোড (source toggle-এর জন্য)
+        # 0. Manual control আগে লোড
         manual = load_manual_control()
 
         enable_api1 = bool(manual.get("enable_api1", True))
         enable_api2 = bool(manual.get("enable_api2", True))
         enable_api3 = bool(manual.get("enable_api3", True))
-        
-        if not enable_api1 and not enable_api2:
-            print("WARNING: Both API1 and API2 are disabled in manual_control.json")
+
+        if not enable_api1 and not enable_api2 and not enable_api3:
+            print("WARNING: All APIs (1, 2, 3) are disabled in manual_control.json")
             print("         Building empty output...")
-            
-        # 1. Fetch (source toggle অনুযায়ী)
+
+        # ---------- 1. FETCH ----------
         api1_raw = []
         if enable_api1:
             print("[FETCH] API1 ...")
@@ -914,21 +886,17 @@ def main():
         else:
             print("[FETCH] API2 DISABLED (manual_control)")
 
-api3_raw = []
-if enable_api3:
-    print("[FETCH] API3 ...")
-    api3_data = fetch_json(API3_URL)
-    api3_raw = api3_data.get("events", []) if isinstance(api3_data, dict) else []
-    print(f"  API3 events: {len(api3_raw)}")
+        api3_raw = []
+        if enable_api3:
+            print("[FETCH] API3 ...")
+            api3_data = fetch_json(API3_URL)
+            # ✅ API3 top-level key = "matches" (sample অনুযায়ী)
+            api3_raw = api3_data.get("matches", []) if isinstance(api3_data, dict) else []
+            print(f"  API3 matches: {len(api3_raw)}")
+        else:
+            print("[FETCH] API3 DISABLED (manual_control)")
 
-api3_matches = []
-for ev in api3_raw:
-    m = adapt_api3_event(ev, now)
-    if m:
-        api3_matches.append(m)
-print(f"[ADAPT] API3 -> master: {len(api3_matches)}")
-
-        # 2. Adapt
+        # ---------- 2. ADAPT ----------
         api1_matches = []
         for ev in api1_raw:
             m = adapt_api1_event(ev, now)
@@ -945,39 +913,49 @@ print(f"[ADAPT] API3 -> master: {len(api3_matches)}")
 
         api3_matches = []
         for ev in api3_raw:
+            # ✅ API3 structure == master format, তাই API2 adapter reuse
             m = adapt_api2_match(ev)
             if m:
                 api3_matches.append(m)
         print(f"[ADAPT] API3 -> master: {len(api3_matches)}")
 
-        # 3. Merge (API2 primary, streams merged from API1)
+        # ---------- 3. MERGE ----------
+        # API2 primary → API1 merge → API3 merge
         merged, added1, merged_streams = merge_matches(api2_matches, api1_matches)
-        print(f"[MERGE] Total: {len(merged)} (API2 {len(api2_matches)} + new API1 {added1})")
-        print(f"[MERGE] Extra streams merged from API1: {merged_streams}")
+        print(
+            f"[MERGE] After API1: {len(merged)} total "
+            f"(new from API1: {added1}, streams merged: {merged_streams})"
+        )
 
-        # 4. Manual control
+        merged, added3, merged_streams3 = merge_matches(merged, api3_matches)
+        print(
+            f"[MERGE] After API3: {len(merged)} total "
+            f"(new from API3: {added3}, streams merged: {merged_streams3})"
+        )
+
+        # ---------- 4. MANUAL CONTROL ----------
         merged = apply_manual_events_and_streams(merged, manual)
-        
-        # ✅ 4.5 Rename: source_name -> LiveZoneTV
+
+        # ✅ Rename: source_name -> LiveZoneTV
         apply_channel_rename(merged, manual)
 
-        # 5. Remove empty URLs
+        # ---------- 5. CLEAN ----------
         removed_empty = remove_empty_stream_urls(merged)
         print(f"[CLEAN] Empty streams removed: {removed_empty}")
 
-        # 6. Update Statuses
+        # ---------- 6. STATUS ----------
         live, upcoming, ended = update_all_match_statuses(merged, now, manual)
 
-        # 7. Sort
+        # ---------- 7. SORT ----------
         for m in merged:
             sort_streams_by_priority(m)
         sort_matches_by_status(merged)
 
-        # 8. Hot
+        # ---------- 8. HOT ----------
         hot_count = apply_hot_events(merged, manual)
         print(f"[HOT] Hot events: {hot_count}")
 
-        # 9. Output
+        # ---------- 9. OUTPUT ----------
         out = {
             "name": "Live and Upcoming Sports Data",
             "telegram_channel": "https://t.me/LiveZoneTV",
