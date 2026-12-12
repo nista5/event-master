@@ -34,6 +34,7 @@ API2_URL = (
     "sm-monirulislam/Upcoming-and-Live-Sports-Data/"
     "refs/heads/main/Sports_data.json"
 )
+API3_URL = ( "https://xo-9xu.pages.dev/tonight-events.json" )
 
 MANUAL_CONTROL_FILE = "manual_control.json"
 # ✅ target name (fixed) — manual_control.json-er source_name eita hobe
@@ -48,6 +49,7 @@ API1_START_OUT_FORMAT = "%d/%m/%Y %I:%M:%S %p"
 # API2 startTime format
 API2_START_FORMAT = "%d/%m/%Y %I:%M:%S %p"
 
+API3_START_FORMAT = "%d/%m/%Y %I:%M:%S %p"
 
 # ============================================================
 # STATUS SETS
@@ -437,6 +439,34 @@ def adapt_api1_event(event, now):
 # ============================================================
 
 def adapt_api2_match(match):
+    if not isinstance(match, dict):
+        return None
+    out = copy.deepcopy(match)
+    out.setdefault("Category", "Other")
+    out.setdefault("event_name", "Unknown Event")
+    out.setdefault("eventInfo", {})
+    out.setdefault("streams", [])
+    out.setdefault("status", "UPCOMING")
+    out.setdefault("isHot", False)
+    for s in out["streams"]:
+        if not isinstance(s, dict):
+            continue
+        if "drm_key" not in s:
+            dk = join_kid_key(s.get("kid"), s.get("key"))
+            if dk:
+                s["drm_key"] = dk
+        s.pop("kid", None)
+        s.pop("key", None)
+    if not str(out.get("id", "")).strip():
+        out["id"] = generate_event_id(out)
+    return out
+
+
+# ============================================================
+# API2  ->  MASTER FORMAT
+# ============================================================
+
+def adapt_api3_match(match):
     if not isinstance(match, dict):
         return None
     out = copy.deepcopy(match)
@@ -859,7 +889,8 @@ def main():
 
         enable_api1 = bool(manual.get("enable_api1", True))
         enable_api2 = bool(manual.get("enable_api2", True))
-
+        enable_api3 = bool(manual.get("enable_api3", True))
+        
         if not enable_api1 and not enable_api2:
             print("WARNING: Both API1 and API2 are disabled in manual_control.json")
             print("         Building empty output...")
@@ -882,6 +913,20 @@ def main():
             print(f"  API2 matches: {len(api2_raw)}")
         else:
             print("[FETCH] API2 DISABLED (manual_control)")
+
+        api3_raw = []
+if enable_api3:
+    print("[FETCH] API3 ...")
+    api3_data = fetch_json(API3_URL)
+    api3_raw = api3_data.get("events", []) if isinstance(api3_data, dict) else []
+    print(f"  API3 events: {len(api3_raw)}")
+
+api3_matches = []
+for ev in api3_raw:
+    m = adapt_api3_event(ev, now)
+    if m:
+        api3_matches.append(m)
+print(f"[ADAPT] API3 -> master: {len(api3_matches)}")
 
         # 2. Adapt
         api1_matches = []
