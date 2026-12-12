@@ -914,6 +914,20 @@ def main():
         else:
             print("[FETCH] API2 DISABLED (manual_control)")
 
+api3_raw = []
+if enable_api3:
+    print("[FETCH] API3 ...")
+    api3_data = fetch_json(API3_URL)
+    api3_raw = api3_data.get("events", []) if isinstance(api3_data, dict) else []
+    print(f"  API3 events: {len(api3_raw)}")
+
+api3_matches = []
+for ev in api3_raw:
+    m = adapt_api3_event(ev, now)
+    if m:
+        api3_matches.append(m)
+print(f"[ADAPT] API3 -> master: {len(api3_matches)}")
+
         # 2. Adapt
         api1_matches = []
         for ev in api1_raw:
@@ -928,6 +942,13 @@ def main():
             if m:
                 api2_matches.append(m)
         print(f"[ADAPT] API2 -> master: {len(api2_matches)}")
+
+        api3_matches = []
+        for ev in api3_raw:
+            m = adapt_api2_match(ev)
+            if m:
+                api3_matches.append(m)
+        print(f"[ADAPT] API3 -> master: {len(api3_matches)}")
 
         # 3. Merge (API2 primary, streams merged from API1)
         merged, added1, merged_streams = merge_matches(api2_matches, api1_matches)
