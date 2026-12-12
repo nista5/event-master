@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:21 PM 12-12-2026",
+  "last_update_time": "03:40:23 PM 12-12-2026",
   "total_matches": 315,
-  "live_match": 4,
-  "upcoming_match": 311,
+  "live_match": 5,
+  "upcoming_match": 310,
   "ended_match": 0,
   "matches": [
     {
@@ -255,7 +255,7 @@
       "isHot": false
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Melbourne Renegades Vs Perth Scorchers",
       "eventInfo": {
@@ -267,7 +267,14 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
         "startTime": "12/12/2026 03:50:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "Tapmad - (bd)",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
       "id": "evt_9c102a7c50ed",
       "isHot": false
     },
