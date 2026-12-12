@@ -3,9 +3,15 @@
 Master API builder
 ==================
 Source 1: LiveZoneTV321/event/events.json          (events[] flat)
-Source 2: sm-monirulislam/Sports_data.json    (matches[] with status)
+Source 2: sm-monirulislam/Sports_data.json         (matches[] with status)
+Source 3: xo-9xu/tonight-events.json               (matches[] master format)
 
 Output  : master_sports.json  (Sports_data.json format)
+
+Duplicate-free merge:
+  - Same match থেকে আসা সব stream একই entry-তে merge হয়
+  - Team name alias + date-based identity দিয়ে duplicate ধরা হয়
+  - Final safety net: dedup_final_pass()
 """
 
 import base64
@@ -25,9 +31,7 @@ from zoneinfo import ZoneInfo
 # CONFIG
 # ============================================================
 
-API1_URL = (
-    "https://api1event.pages.dev/events.json"
-)
+API1_URL = "https://api1event.pages.dev/events.json"
 
 API2_URL = (
     "https://raw.githubusercontent.com/"
@@ -35,10 +39,9 @@ API2_URL = (
     "refs/heads/main/Sports_data.json"
 )
 
-API3_URL = ( "https://xo-9xu.pages.dev/tonight-events.json" )
+API3_URL = "https://xo-9xu.pages.dev/tonight-events.json"
 
 MANUAL_CONTROL_FILE = "manual_control.json"
-# ✅ target name (fixed) — manual_control.json-er source_name eita hobe
 TARGET_APP_NAME = "LiveZoneTV"
 
 BD_TIMEZONE = ZoneInfo("Asia/Dhaka")
@@ -47,7 +50,7 @@ BD_TIMEZONE = ZoneInfo("Asia/Dhaka")
 API1_START_FORMAT = "%d/%m/%Y %I:%M %p"
 API1_START_OUT_FORMAT = "%d/%m/%Y %I:%M:%S %p"
 
-# API2 startTime format
+# API2 / API3 startTime format
 API2_START_FORMAT = "%d/%m/%Y %I:%M:%S %p"
 
 
@@ -97,9 +100,12 @@ STREAM_PRIORITY_KEYWORDS = [
 # ============================================================
 # TEAM NAME NORMALIZATION (fix duplicate)
 # ============================================================
-
-# একই টিমের ভিন্ন বানান একসাথে আনতে alias map
+#
+# alias key = normalize_team_name() এর output (lowercase, ascii,
+#             punctuation removed, women suffix removed)
+#
 TEAM_ALIASES = {
+    # ---------- দেশ ----------
     "turkey": "turkiye",
     "ivory coast": "cote divoire",
     "uae": "united arab emirates",
@@ -108,12 +114,339 @@ TEAM_ALIASES = {
     "south korea": "korea republic",
     "north korea": "korea dpr",
     "bosnia herzegovina": "bosnia and herzegovina",
-    "hb koge": "koge",
-    "hb køge": "koge",
-    "koge w": "koge",
-    "køge w": "koge",
-    "oudheverlee leuven w": "oudheverlee leuven",
+
+    # ---------- জার্মানি ----------
+    "borussia dortmund": "dortmund",
+    "bvb dortmund": "dortmund",
+    "dortmund": "dortmund",
+    "1 fc koln": "koln",
+    "fc koln": "koln",
+    "koln": "koln",
+    "vfb stuttgart": "stuttgart",
+    "stuttgart": "stuttgart",
+    "sc paderborn 07": "paderborn",
+    "sc paderborn": "paderborn",
+    "sv 07 elversberg": "elversberg",
+    "elversberg": "elversberg",
+    "1 fc union berlin": "union berlin",
+    "union berlin": "union berlin",
+    "borussia monchengladbach": "gladbach",
+    "borussia m gladbach": "gladbach",
+    "m gladbach": "gladbach",
+    "gladbach": "gladbach",
+    "eintracht frankfurt": "eintracht",
+    "eintracht": "eintracht",
+    "sg dynamo dresden": "dynamo dresden",
+    "dynamo dresden": "dynamo dresden",
+    "energie cottbus": "cottbus",
+    "cottbus": "cottbus",
+    "fc augsburg": "augsburg",
+    "augsburg": "augsburg",
+    "rb leipzig": "leipzig",
+    "leipzig": "leipzig",
+    "bayer leverkusen": "leverkusen",
+    "leverkusen": "leverkusen",
+
+    # ---------- ইংল্যান্ড ----------
+    "ipswich town": "ipswich",
+    "ipswich": "ipswich",
+    "newcastle united": "newcastle utd",
+    "newcastle utd": "newcastle utd",
+    "sheffield united": "sheff utd",
+    "sheff utd": "sheff utd",
+    "wolverhampton": "wolves",
+    "wolverhampton wanderers": "wolves",
+    "wolves": "wolves",
+    "west ham united": "west ham",
+    "west ham": "west ham",
+    "charlton athletic": "charlton",
+    "charlton": "charlton",
+    "blackburn rovers": "blackburn",
+    "blackburn": "blackburn",
+    "derby county": "derby",
+    "derby": "derby",
+    "cardiff city": "cardiff",
+    "cardiff": "cardiff",
+    "birmingham city": "birmingham",
+    "birmingham": "birmingham",
+    "swansea city": "swansea",
+    "swansea": "swansea",
+    "leeds united": "leeds utd",
+    "leeds utd": "leeds utd",
+    "leeds": "leeds utd",
+    "liverpool fc": "liverpool",
+    "liverpool": "liverpool",
+    "nottingham forest": "nottm forest",
+    "nottm forest": "nottm forest",
+    "manchester city": "man city",
+    "man city": "man city",
+    "manchester united": "man utd",
+    "man utd": "man utd",
+    "tottenham hotspur": "tottenham",
+    "tottenham": "tottenham",
+    "brighton hove albion": "brighton",
+    "brighton": "brighton",
+    "arsenal fc": "arsenal",
+    "arsenal": "arsenal",
+    "chelsea fc": "chelsea",
+    "chelsea": "chelsea",
+    "everton fc": "everton",
+    "everton": "everton",
+    "aston villa": "aston villa",
+    "coventry city": "coventry",
+    "coventry": "coventry",
+    "bournemouth": "bournemouth",
+    "sunderland afc": "sunderland",
+    "sunderland": "sunderland",
+    "lincoln city": "lincoln",
+    "lincoln": "lincoln",
+    "norwich city": "norwich",
+    "norwich": "norwich",
+    "portsmouth fc": "portsmouth",
+    "portsmouth": "portsmouth",
+    "oxford utd": "oxford utd",
+    "blackpool fc": "blackpool",
+    "blackpool": "blackpool",
+    "notts county": "notts county",
+    "plymouth argyle": "plymouth",
+    "plymouth": "plymouth",
+    "mk dons": "mk dons",
+    "cambridge utd": "cambridge",
+    "cambridge": "cambridge",
+    "mansfield town": "mansfield",
+    "mansfield": "mansfield",
+    "wycombe wanderers": "wycombe",
+    "wycombe": "wycombe",
+    "luton town": "luton",
+    "luton": "luton",
+    "wigan athletic": "wigan",
+    "wigan": "wigan",
+    "huddersfield town": "huddersfield",
+    "huddersfield": "huddersfield",
+    "leyton orient": "leyton orient",
+    "doncaster rovers": "doncaster",
+    "doncaster": "doncaster",
+    "bromley": "bromley",
+    "bradford city": "bradford",
+    "bradford": "bradford",
+    "afc wimbledon": "afc wimbledon",
+
+    # ---------- স্পেন ----------
+    "cadiz cf": "cadiz",
+    "cadiz": "cadiz",
+    "ce sabadell": "sabadell",
+    "sabadell": "sabadell",
+    "real betis": "betis",
+    "betis": "betis",
+    "real racing club": "racing santander",
+    "racing santander": "racing santander",
+    "real sociedad b": "sociedad b",
+    "sociedad b": "sociedad b",
+    "rayo vallecano": "rayo",
+    "rayo": "rayo",
+    "deportivo alaves": "alaves",
+    "alaves": "alaves",
+    "levante ud": "levante",
+    "levante": "levante",
+    "malaga cf": "malaga",
+    "malaga": "malaga",
+    "fc barcelona": "barcelona",
+    "barcelona": "barcelona",
+    "real oviedo": "oviedo",
+    "oviedo": "oviedo",
+    "ud las palmas": "las palmas",
+    "las palmas": "las palmas",
+    "celta fortuna": "celta b",
+    "celta b": "celta b",
+    "atletico madrid": "atletico",
+    "atletico": "atletico",
+    "athletic bilbao": "athletic club",
+    "athletic club": "athletic club",
+    "villarreal cf": "villarreal",
+    "villarreal": "villarreal",
+    "real madrid": "real madrid",
+    "sevilla fc": "sevilla",
+    "sevilla": "sevilla",
+
+    # ---------- ইতালি ----------
+    "paris saint germain": "psg",
+    "paris st germain": "psg",
+    "psg": "psg",
+    "ac milan": "milan",
+    "milan": "milan",
+    "inter milan": "inter",
+    "inter": "inter",
+    "as roma": "roma",
+    "roma": "roma",
+    "ssc napoli": "napoli",
+    "napoli": "napoli",
+    "juventus fc": "juventus",
+    "juventus": "juventus",
+    "como 1907": "como",
+    "como": "como",
+    "cagliari calcio": "cagliari",
+    "cagliari": "cagliari",
+    "venezia fc": "venezia",
+    "venezia": "venezia",
+    "us lecce": "lecce",
+    "lecce": "lecce",
+    "sassuolo": "sassuolo",
+    "bologna fc": "bologna",
+    "bologna": "bologna",
+
+    # ---------- ফ্রান্স ----------
+    "paris fc": "paris fc",
+    "olympique lyonnais": "lyon",
+    "lyon": "lyon",
+    "olympique marseille": "marseille",
+    "marseille": "marseille",
+    "ogc nice": "nice",
+    "nice": "nice",
+    "rc lens": "lens",
+    "lens": "lens",
+    "rc strasbourg": "strasbourg",
+    "strasbourg": "strasbourg",
+    "stade brestois": "brest",
+    "brest": "brest",
+    "le havre ac": "le havre",
+    "le havre": "le havre",
+    "as monaco": "monaco",
+    "monaco": "monaco",
+    "losc lille": "lille",
+    "lille": "lille",
+    "stade rennais": "rennes",
+    "rennes": "rennes",
+    "le mans fc": "le mans",
+    "le mans": "le mans",
+    "angers sco": "angers",
+    "angers": "angers",
+    "troyes ac": "troyes",
+    "troyes": "troyes",
+
+    # ---------- নেদারল্যান্ডস ----------
+    "fc utrecht": "utrecht",
+    "utrecht": "utrecht",
+    "fortuna sittard": "sittard",
+    "sittard": "sittard",
+    "sc heerenveen": "heerenveen",
+    "heerenveen": "heerenveen",
+    "go ahead eagles": "go ahead",
+    "go ahead": "go ahead",
+    "pec zwolle": "zwolle",
+    "zwolle": "zwolle",
+    "excelsior rotterdam": "excelsior",
+    "excelsior": "excelsior",
+    "ajax amsterdam": "ajax",
+    "ajax": "ajax",
+    "psv eindhoven": "psv",
+    "psv": "psv",
+    "feyenoord rotterdam": "feyenoord",
+    "feyenoord": "feyenoord",
+
+    # ---------- পর্তুগাল ----------
+    "sporting cp": "sporting",
+    "sporting": "sporting",
+    "sl benfica": "benfica",
+    "benfica": "benfica",
+    "fc porto": "porto",
+    "porto": "porto",
+    "cs maritimo": "maritimo",
+    "maritimo": "maritimo",
+    "rio ave fc": "rio ave",
+    "rio ave": "rio ave",
+    "gil vicente fc": "gil vicente",
+    "gil vicente": "gil vicente",
+    "estoril praia": "estoril",
+    "estoril": "estoril",
+    "santa clara": "santa clara",
+
+    # ---------- সৌদি আরব ----------
+    "al ettifaq": "al ettifaq",
+    "al ettifaq fc": "al ettifaq",
+    "al hazm": "al hazm",
+    "al hazem": "al hazm",
+    "al-hazm": "al hazm",
+    "al-hazem": "al hazm",
+    "al nassr": "al nassr",
+    "al-nassr": "al nassr",
+    "al shabab": "al shabab",
+    "al-shabab": "al shabab",
+    "al hilal": "al hilal",
+    "al-hilal": "al hilal",
+    "al ittihad": "al ittihad",
+    "al-ittihad": "al ittihad",
+
+    # ---------- তুরস্ক ----------
+    "eyupspor": "eyupspor",
+    "eyupspor sk": "eyupspor",
+    "galatasaray sk": "galatasaray",
+    "galatasaray": "galatasaray",
+
+    # ---------- ভারত ----------
+    "northeast united": "northeast utd",
+    "north east united": "northeast utd",
+    "northeast united fc": "northeast utd",
+    "northeast utd": "northeast utd",
+    "inter kashi fc": "inter kashi",
+    "inter kashi": "inter kashi",
+
+    # ---------- US / NBA / NFL ----------
+    "memphis grizzlies": "memphis grizzlies",
+    "milwaukee bucks": "milwaukee bucks",
+    "washington wizards": "washington wizards",
+    "charlotte hornets": "charlotte hornets",
+    "philadelphia 76ers": "philadelphia 76ers",
+    "orlando magic": "orlando magic",
+    "cleveland cavaliers": "cleveland cavaliers",
+    "golden state warriors": "golden state warriors",
+    "miami heat": "miami heat",
+    "new york knicks": "new york knicks",
+    "phoenix suns": "phoenix suns",
+    "minnesota timberwolves": "minnesota timberwolves",
+    "utah jazz": "utah jazz",
+    "denver nuggets": "denver nuggets",
+    "portland trail blazers": "portland trail blazers",
+    "atlanta hawks": "atlanta hawks",
+
+    "philadelphia eagles": "philadelphia eagles",
+    "indianapolis colts": "indianapolis colts",
+    "new york jets": "new york jets",
+    "denver broncos": "denver broncos",
+    "miami dolphins": "miami dolphins",
+    "chicago bears": "chicago bears",
+    "baltimore ravens": "baltimore ravens",
+    "tampa bay buccaneers": "tampa bay buccaneers",
+    "cincinnati bengals": "cincinnati bengals",
+    "kansas city chiefs": "kansas city chiefs",
+    "detroit lions": "detroit lions",
+    "tennessee titans": "tennessee titans",
+    "washington commanders": "washington commanders",
+    "houston texans": "houston texans",
+    "carolina panthers": "carolina panthers",
+    "new orleans saints": "new orleans saints",
+    "cleveland browns": "cleveland browns",
+    "atlanta falcons": "atlanta falcons",
+    "las vegas raiders": "las vegas raiders",
+    "los angeles chargers": "los angeles chargers",
+    "san francisco 49ers": "san francisco 49ers",
+    "los angeles rams": "los angeles rams",
+    "seattle seahawks": "seattle seahawks",
+    "new york giants": "new york giants",
+    "green bay packers": "green bay packers",
+    "buffalo bills": "buffalo bills",
+
+    # ---------- মেক্সিকো ----------
+    "cruz azul": "cruz azul",
+    "cd guadalajara": "guadalajara",
+    "guadalajara": "guadalajara",
+
+    # ---------- ক্রিকেট ----------
     "st johns red storm": "st johns red storm",
+
+    # ---------- মহিলা দল ----------
+    "hb koge": "koge",
+    "koge w": "koge",
+    "oudheverlee leuven w": "oudheverlee leuven",
 }
 
 # corrupt / placeholder টিম — এগুলো থাকলে ম্যাচ বাদ যাবে
@@ -196,11 +529,11 @@ def decode_drm_b64(drm_b64):
 
     raw = str(drm_b64).strip()
 
-    # ✅ plain KID:KEY হলে সরাসরি ফেরত (32 hex : 32 hex)
+    # plain KID:KEY হলে সরাসরি ফেরত (32 hex : 32 hex)
     if re.match(r"^[0-9a-fA-F]{32}:[0-9a-fA-F]{32}$", raw):
         return raw.lower()
 
-    # পুরনো base64 লজিক — অপরিবর্তিত
+    # পুরনো base64 লজিক
     try:
         decoded = base64.b64decode(raw).decode("utf-8").strip()
         if ":" in decoded:
@@ -283,13 +616,7 @@ def apply_channel_rename(matches, manual):
     - suffix (LIVE / HD / FHD / AQ / [IND] ...) as-is thake
     - case-insensitive
     - list-e joto name-i dei na keno, sob replace hobe
-    - lomba name age rakhle valo (e.g. "SM IPTV" age, "SM" pore)
-
-    Example manual_control.json:
-        "source_name": ["SM IPTV", "PlayZTV", "CriczTV", "SM"]
     """
-
-    # ---- 1. source_name ke list-e normalize ----
     raw = manual.get("source_name", "")
 
     if isinstance(raw, str):
@@ -303,15 +630,12 @@ def apply_channel_rename(matches, manual):
         print("[RENAME] source_name not set -> skipped")
         return 0
 
-    # ---- 2. proti source_name er jonno regex pattern banao ----
-    #     (build_source_pattern er kaj ekhanei inline kora holo)
     patterns = []
     for name in source_names:
         escaped = re.escape(name)
         pattern = re.compile(rf"\b{escaped}\b", re.IGNORECASE)
         patterns.append((name, pattern))
 
-    # ---- 3. protita stream er channel_name e apply koro ----
     changed = 0
     for m in matches:
         streams = m.get("streams", [])
@@ -334,12 +658,11 @@ def apply_channel_rename(matches, manual):
                 s["channel_name"] = new
                 changed += 1
 
-    # ---- 4. summary print ----
     print(
         f"[RENAME] {source_names} -> '{TARGET_APP_NAME}': "
         f"{changed} streams updated"
     )
-    return changed 
+    return changed
 
 
 # ============================================================
@@ -435,7 +758,7 @@ def adapt_api1_event(event, now):
 
 
 # ============================================================
-# API2  ->  MASTER FORMAT
+# API2 / API3  ->  MASTER FORMAT
 # ============================================================
 
 def adapt_api2_match(match):
@@ -475,8 +798,18 @@ def _match_identity(match):
     event_name = normalize_text(
         info.get("eventName", "") or match.get("event_name", "")
     )
+
+    # ---- date বের করা: DD/MM/YYYY ----
     start = str(info.get("startTime", "")).strip()
-    date_part = start.split(" ")[0] if start else ""
+    date_part = ""
+    if start:
+        # প্রথম token = date (space দিয়ে split)
+        first = start.split(" ")[0] if " " in start else start
+        if re.match(r"^\d{1,2}/\d{1,2}/\d{4}$", first):
+            date_part = first
+        else:
+            date_part = first[:10]
+
     return {
         "category": category,
         "team_a": team_a,
@@ -497,21 +830,27 @@ def is_valid_match(match):
 
 def _is_same_match(a_ident, b_ident):
     """দুই match একই কিনা (duplicate detection rules)।"""
+
+    # category আলাদা হলে কখনোই এক নয়
     if a_ident["category"] != b_ident["category"]:
         return False
 
     a_ta, a_tb = a_ident["team_a"], a_ident["team_b"]
     b_ta, b_tb = b_ident["team_a"], b_ident["team_b"]
 
-    # নিয়ম ১: teamA ও teamB দুটোই মিলছে → merge
+    # ---------- Rule 0: date enforce (দুইটারই date থাকলে) ----------
+    if a_ident["date"] and b_ident["date"] and a_ident["date"] != b_ident["date"]:
+        return False
+
+    # ---------- Rule 1: teamA ও teamB দুটোই মিলছে → merge ----------
     if a_ta and a_tb and a_ta == b_ta and a_tb == b_tb:
         return True
 
-    # নিয়ম ১বি: টিমের ক্রম উল্টে গেলেও merge
+    # ---------- Rule 1b: টিমের ক্রম উল্টে গেলেও merge ----------
     if a_ta and a_tb and a_ta == b_tb and a_tb == b_ta:
         return True
 
-    # নিয়ম ২: eventName মিলছে + date মিলছে + অন্তত একটা team মিলছে → merge
+    # ---------- Rule 2: eventName মিলছে + date মিলছে + অন্তত একটা team মিলছে ----------
     if (
         a_ident["event_name"]
         and a_ident["event_name"] == b_ident["event_name"]
@@ -523,6 +862,14 @@ def _is_same_match(a_ident, b_ident):
             or (a_tb and (a_tb == b_ta or a_tb == b_tb))
         )
         if teams_overlap:
+            return True
+
+    # ---------- Rule 3: date মিলছে + দুই team pair মিলছে (eventName ভিন্ন হলেও) ----------
+    # API3-তে eventName ভিন্ন বানানে থাকতে পারে (Saudi League vs Saudi Pro League)
+    if a_ident["date"] and a_ident["date"] == b_ident["date"]:
+        a_pair = {a_ta, a_tb} - {""}
+        b_pair = {b_ta, b_tb} - {""}
+        if len(a_pair) >= 1 and a_pair == b_pair:
             return True
 
     return False
@@ -594,6 +941,44 @@ def merge_matches(api2_matches, api1_matches):
     return master, added_from_api1, merged_streams
 
 
+def dedup_final_pass(matches):
+    """Final safety net — identity-based dedup।
+    একই identity হলে streams merge করে একটা রেখে দেয়।
+
+    একই দিনে একই দুই টিমের দুইটা আলাদা ম্যাচ (double header) থাকলে
+    সেটাও merge হয়ে যাবে — এটা rare, মেনে নেওয়া হয়েছে।
+    """
+    result = []
+    by_key = {}
+
+    for m in matches:
+        ident = _match_identity(m)
+        # order-independent team pair
+        team_pair = tuple(sorted([ident["team_a"], ident["team_b"]]))
+
+        # key: category + team_pair + date
+        # eventName বাদ — কারণ API1/2/3-তে eventName ভিন্ন বানানে থাকতে পারে
+        if team_pair[0] or team_pair[1]:
+            key = (ident["category"], team_pair, ident["date"])
+        else:
+            # team না থাকলে eventName + date
+            key = (ident["category"], ("__no_team__",), ident["event_name"] + "|" + ident["date"])
+
+        if key in by_key:
+            existing = by_key[key]
+            merge_streams_into(existing["streams"], m.get("streams", []))
+            existing["isHot"] = bool(existing.get("isHot") or m.get("isHot"))
+            # status: prefer LIVE > UPCOMING > ENDED
+            status_rank = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
+            if status_rank.get(m.get("status"), 3) < status_rank.get(existing.get("status"), 3):
+                existing["status"] = m["status"]
+        else:
+            by_key[key] = m
+            result.append(m)
+
+    return result
+
+
 # ============================================================
 # SORTING
 # ============================================================
@@ -641,8 +1026,9 @@ def apply_status_override(match, manual):
     print(f"[MANUAL STATUS] {eid} -> {new_status}")
     return True
 
+
 def apply_manual_events_and_streams(matches, manual):
-    # ✅ নতুন: merge_events — ২টা ID-র ম্যাচ merge করে এক করো
+    # merge_events — ২টা ID-র ম্যাচ merge করে এক করো
     merge_pairs = manual.get("merge_events", []) or []
     if isinstance(merge_pairs, list) and merge_pairs:
         by_id = {str(m.get("id", "")).strip(): m for m in matches}
@@ -773,7 +1159,7 @@ def remove_empty_stream_urls(matches):
 def update_match_status(match, now_bd, manual_control):
     source_status = get_source_status(match)
 
-    # ১. ম্যানুয়াল ওভাররাইড (সবচেয়ে বেশি প্রায়োরিটি)
+    # ১. ম্যানুয়াল ওভাররাইড
     if apply_status_override(match, manual_control):
         return match["status"]
 
@@ -856,7 +1242,7 @@ def main():
     print("=" * 70)
 
     try:
-        # 0. Manual control আগে লোড
+        # 0. Manual control
         manual = load_manual_control()
 
         enable_api1 = bool(manual.get("enable_api1", True))
@@ -890,7 +1276,6 @@ def main():
         if enable_api3:
             print("[FETCH] API3 ...")
             api3_data = fetch_json(API3_URL)
-            # ✅ API3 top-level key = "matches" (sample অনুযায়ী)
             api3_raw = api3_data.get("matches", []) if isinstance(api3_data, dict) else []
             print(f"  API3 matches: {len(api3_raw)}")
         else:
@@ -913,14 +1298,12 @@ def main():
 
         api3_matches = []
         for ev in api3_raw:
-            # ✅ API3 structure == master format, তাই API2 adapter reuse
             m = adapt_api2_match(ev)
             if m:
                 api3_matches.append(m)
         print(f"[ADAPT] API3 -> master: {len(api3_matches)}")
 
         # ---------- 3. MERGE ----------
-        # API2 primary → API1 merge → API3 merge
         merged, added1, merged_streams = merge_matches(api2_matches, api1_matches)
         print(
             f"[MERGE] After API1: {len(merged)} total "
@@ -933,10 +1316,15 @@ def main():
             f"(new from API3: {added3}, streams merged: {merged_streams3})"
         )
 
+        # ---------- 3.5 FINAL DEDUP (safety net) ----------
+        before_dedup = len(merged)
+        merged = dedup_final_pass(merged)
+        removed_dupes = before_dedup - len(merged)
+        print(f"[DEDUP] Final pass: {before_dedup} -> {len(merged)} (removed {removed_dupes})")
+
         # ---------- 4. MANUAL CONTROL ----------
         merged = apply_manual_events_and_streams(merged, manual)
 
-        # ✅ Rename: source_name -> LiveZoneTV
         apply_channel_rename(merged, manual)
 
         # ---------- 5. CLEAN ----------
