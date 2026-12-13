@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:27 PM 13-12-2026",
+  "last_update_time": "05:10:18 PM 13-12-2026",
   "total_matches": 321,
-  "live_match": 6,
-  "upcoming_match": 313,
+  "live_match": 7,
+  "upcoming_match": 312,
   "ended_match": 2,
   "matches": [
     {
@@ -229,6 +229,36 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "PSV Vs Telstar",
+      "eventInfo": {
+        "teamA": "PSV",
+        "teamB": "Telstar",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2972/image",
+        "eventName": "Eredivisie",
+        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
+        "startTime": "13/12/2026 05:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797153839-0-0-0cf483abcf4586d739ab14053ff2e188",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_fac325d418b4",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Kocaelispor Vs Genclerbirligi",
       "eventInfo": {
         "teamA": "Kocaelispor",
@@ -380,7 +410,49 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
         "startTime": "13/12/2026 05:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "channel_name": "SPORT 1 CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797153721-0-0-6293e68156ff5d6ed18a1f327cb42709",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=bfbac9f93b26c84ab814fb87e1a7431c&wsABSTime=1797196922",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797153722-0-0-6dfaeacc2642405d2748effcffac83e0",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
       "isHot": false,
       "id": "evt_66e0518d7888"
     },
@@ -1542,6 +1614,45 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Mumbai City Vs East Bengal",
+      "eventInfo": {
+        "teamA": "Mumbai City",
+        "teamB": "East Bengal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174600/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/40655/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "13/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "sonyliv (eng)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv (hin)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv (ben)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel27.flv?wsSecret=f98cddd2f85d02b21e6660903c3444b2&wsABSTime=1797196948",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel27/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_7b045ac4e4ec",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "Mainz Vs Freiburg",
       "eventInfo": {
         "teamA": "Mainz",
@@ -1627,23 +1738,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Mumbai City Vs East Bengal",
-      "eventInfo": {
-        "teamA": "Mumbai City",
-        "teamB": "East Bengal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174600/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/40655/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "13/12/2026 05:30:00 PM"
-      },
-      "streams": [],
-      "id": "evt_7b045ac4e4ec",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Churchill Brothers Vs Goa",
       "eventInfo": {
         "teamA": "Churchill Brothers",
@@ -1656,23 +1750,6 @@
       },
       "streams": [],
       "id": "evt_35303590711e",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "PSV Vs Telstar",
-      "eventInfo": {
-        "teamA": "PSV",
-        "teamB": "Telstar",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2972/image",
-        "eventName": "Eredivisie",
-        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
-        "startTime": "13/12/2026 05:15:00 PM"
-      },
-      "streams": [],
-      "id": "evt_fac325d418b4",
       "isHot": false
     },
     {
