@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:26 AM 14-12-2026",
+  "last_update_time": "05:10:18 AM 14-12-2026",
   "total_matches": 248,
-  "live_match": 11,
-  "upcoming_match": 230,
+  "live_match": 12,
+  "upcoming_match": 229,
   "ended_match": 7,
   "matches": [
     {
@@ -384,6 +384,30 @@
         }
       ],
       "id": "evt_22508",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Chicago Bulls vs Houston Rockets",
+      "eventInfo": {
+        "teamA": "Chicago Bulls",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "14/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NOVA SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "id": "evt_22551",
       "isHot": false
     },
     {
@@ -4287,23 +4311,6 @@
       },
       "streams": [],
       "id": "evt_f3296597e8e0",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Chicago Bulls vs Houston Rockets",
-      "eventInfo": {
-        "teamA": "Chicago Bulls",
-        "teamB": "Houston Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "14/12/2026 05:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22551",
       "isHot": false
     },
     {
