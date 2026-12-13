@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:50:17 PM 13-12-2026",
-  "total_matches": 315,
+  "last_update_time": "03:00:27 PM 13-12-2026",
+  "total_matches": 314,
   "live_match": 4,
-  "upcoming_match": 309,
+  "upcoming_match": 308,
   "ended_match": 2,
   "matches": [
     {
@@ -273,6 +273,12 @@
           "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
         },
         {
+          "channel_name": "WILLOW Sports - aq",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+        },
+        {
           "channel_name": "FANCODE (IND)",
           "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
@@ -284,15 +290,15 @@
     {
       "status": "LIVE",
       "Category": "Cricket",
-      "event_name": "Indonesia Women U19 Vs Thailand Women U19",
+      "event_name": "India Women U19 Vs Pakistan Women U19",
       "eventInfo": {
-        "teamA": "Indonesia Women U19",
-        "teamB": "Thailand Women U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4829/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4730/image",
+        "teamA": "India Women U19",
+        "teamB": "Pakistan Women U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187754/image",
         "eventName": "DP World Women's U19 Asia Cup",
         "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-        "startTime": "13/12/2026 10:30:00 AM"
+        "startTime": "13/12/2026 03:00:00 PM"
       },
       "streams": [
         {
@@ -309,17 +315,11 @@
         },
         {
           "channel_name": "sonyliv - (bd)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797187436~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b091b585673ff2759ecc678599d39e643e15959ce63b77dacb7ba4502d59a604",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "STARZPLAY - AQ",
-          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
         }
       ],
-      "id": "evt_a5a131da5d37",
+      "id": "evt_22f1e54b292e",
       "isHot": false
     },
     {
@@ -1748,23 +1748,6 @@
       },
       "streams": [],
       "id": "evt_c7334b435db4",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "India Women U19 Vs Pakistan Women U19",
-      "eventInfo": {
-        "teamA": "India Women U19",
-        "teamB": "Pakistan Women U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187754/image",
-        "eventName": "DP World Women's U19 Asia Cup",
-        "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-        "startTime": "13/12/2026 03:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_22f1e54b292e",
       "isHot": false
     },
     {
