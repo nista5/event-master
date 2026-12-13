@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:29 AM 13-12-2026",
+  "last_update_time": "07:10:16 AM 13-12-2026",
   "total_matches": 333,
-  "live_match": 15,
-  "upcoming_match": 316,
+  "live_match": 16,
+  "upcoming_match": 315,
   "ended_match": 2,
   "matches": [
     {
@@ -732,6 +732,29 @@
         }
       ],
       "id": "evt_22491",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Cleveland Cavaliers vs Golden State Warriors",
+      "eventInfo": {
+        "teamA": "Cleveland Cavaliers",
+        "teamB": "Golden State Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "13/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_22492",
       "isHot": false
     },
     {
@@ -5758,23 +5781,6 @@
       },
       "streams": [],
       "id": "evt_f3296597e8e0",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Cleveland Cavaliers vs Golden State Warriors",
-      "eventInfo": {
-        "teamA": "Cleveland Cavaliers",
-        "teamB": "Golden State Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "13/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22492",
       "isHot": false
     },
     {
