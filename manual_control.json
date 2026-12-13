@@ -2,7 +2,7 @@
   "enable_api1": true,
   "enable_api2": true,
   "enable_api3": true,
-  "source_name": ["SM IPTV", "PlayZTV","PlayZ TV", "CriczTV", "SM", "LiveXo"],
+  "source_name": ["SM IPTV", "PlayZTV","PlayZ TV", "CriczTV", "SM", "LiveXo","CRICFy"],
   "remove_events": [],
   
   "merge_events": [
@@ -13,7 +13,8 @@
   
   "status_override": {  "evt_cb92eaad2884": "ENDED",
      "evt_dfa6ba76db50": "ENDED",
-     "evt_a21b10ab40cc": "ENDED"
+     "evt_a21b10ab40cc": "ENDED",
+    "evt_fcd750f543fe": "ENDED"
   },
   
   "remove_streams": {},
@@ -83,5 +84,5 @@
   
   "add_events": [],
   
-  "hot_events": ["evt_145913b89abb"]
+  "hot_events": [""]
 }
