@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:26 AM 13-12-2026",
+  "last_update_time": "06:10:17 AM 13-12-2026",
   "total_matches": 333,
-  "live_match": 14,
-  "upcoming_match": 318,
+  "live_match": 15,
+  "upcoming_match": 317,
   "ended_match": 1,
   "matches": [
     {
@@ -702,6 +702,29 @@
         }
       ],
       "id": "evt_22489",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Washington Wizards vs Charlotte Hornets",
+      "eventInfo": {
+        "teamA": "Washington Wizards",
+        "teamB": "Charlotte Hornets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "13/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_22490",
       "isHot": false
     },
     {
@@ -5728,23 +5751,6 @@
       },
       "streams": [],
       "id": "evt_f3296597e8e0",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Washington Wizards vs Charlotte Hornets",
-      "eventInfo": {
-        "teamA": "Washington Wizards",
-        "teamB": "Charlotte Hornets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "13/12/2026 06:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22490",
       "isHot": false
     },
     {
