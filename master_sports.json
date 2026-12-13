@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:10:16 AM 13-12-2026",
-  "total_matches": 319,
-  "live_match": 4,
-  "upcoming_match": 311,
+  "last_update_time": "11:20:18 AM 13-12-2026",
+  "total_matches": 318,
+  "live_match": 5,
+  "upcoming_match": 309,
   "ended_match": 4,
   "matches": [
     {
@@ -243,38 +243,94 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Utah Jazz vs Denver Nuggets",
+      "Category": "Cricket",
+      "event_name": "Asia Cup Vs Asia Cup",
       "eventInfo": {
-        "teamA": "Utah Jazz",
-        "teamB": "Denver Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "13/12/2026 08:30:00 AM"
+        "teamA": "Asia Cup",
+        "teamB": "Asia Cup",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "eventName": "Women's U19 Asia Cup",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "startTime": "13/12/2026 11:00:40 AM"
       },
       "streams": [
         {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62498/load-playlist?",
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
+          "drm_key": "b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469"
         },
         {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1133cba8-e4b2-4aa6-8e7f-f9293203c9b4master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "channel_name": "TEN CRICKET HD",
+          "stream_url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.59/hls/J666AA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "channel_name": "T SPORTS HD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
+          "drm_key": "b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469"
+        },
+        {
+          "channel_name": "STARZPLAY - AQ",
+          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "drm_key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "WILLOW- ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
+          "drm_key": "b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "SonyLiv",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094589/criclive1312/ENG/master.m3u8",
+          "referer": "https://www.sonyliv.com/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
         }
       ],
-      "id": "evt_22495",
+      "isHot": false,
+      "id": "evt_1dbd29f0b57a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "Indonesia Women U19 Vs Thailand Women U19",
+      "eventInfo": {
+        "teamA": "Indonesia Women U19",
+        "teamB": "Thailand Women U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4829/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4730/image",
+        "eventName": "DP World Women's U19 Asia Cup",
+        "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
+        "startTime": "13/12/2026 10:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6"
+        },
+        {
+          "channel_name": "willow - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6"
+        },
+        {
+          "channel_name": "sonyliv - (bd)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797187436~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b091b585673ff2759ecc678599d39e643e15959ce63b77dacb7ba4502d59a604",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_a5a131da5d37",
       "isHot": false
     },
     {
@@ -312,23 +368,6 @@
       ],
       "id": "evt_22496",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Asia Cup Vs Asia Cup",
-      "eventInfo": {
-        "teamA": "Asia Cup",
-        "teamB": "Asia Cup",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "eventName": "Women's U19 Asia Cup",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "startTime": "13/12/2026 11:00:40 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_1dbd29f0b57a"
     },
     {
       "status": "UPCOMING",
@@ -1733,23 +1772,6 @@
       },
       "streams": [],
       "id": "evt_c7334b435db4",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Indonesia Women U19 Vs Thailand Women U19",
-      "eventInfo": {
-        "teamA": "Indonesia Women U19",
-        "teamB": "Thailand Women U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4829/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4730/image",
-        "eventName": "DP World Women's U19 Asia Cup",
-        "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-        "startTime": "13/12/2026 10:30:00 AM"
-      },
-      "streams": [],
-      "id": "evt_a5a131da5d37",
       "isHot": false
     },
     {
@@ -5648,6 +5670,23 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
+      "event_name": "Utah Jazz vs Denver Nuggets",
+      "eventInfo": {
+        "teamA": "Utah Jazz",
+        "teamB": "Denver Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "13/12/2026 08:30:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22495",
+      "isHot": false
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
       "event_name": "Phoenix Suns vs Minnesota Timberwolves",
       "eventInfo": {
         "teamA": "Phoenix Suns",
@@ -5660,23 +5699,6 @@
       },
       "streams": [],
       "id": "evt_22494",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Miami Heat vs New York Knicks",
-      "eventInfo": {
-        "teamA": "Miami Heat",
-        "teamB": "New York Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "13/12/2026 07:30:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22493",
       "isHot": false
     }
   ]
