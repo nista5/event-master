@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:30 PM 14-12-2026",
+  "last_update_time": "03:10:17 PM 14-12-2026",
   "total_matches": 228,
-  "live_match": 1,
-  "upcoming_match": 225,
+  "live_match": 2,
+  "upcoming_match": 224,
   "ended_match": 2,
   "matches": [
     {
@@ -63,6 +63,51 @@
       ],
       "isHot": false,
       "id": "evt_1dbd29f0b57a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "Bangladesh Women U19 Vs Nepal Women U19",
+      "eventInfo": {
+        "teamA": "Bangladesh Women U19",
+        "teamB": "Nepal Women U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187744/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187772/image",
+        "eventName": "DP World Women's U19 Asia Cup",
+        "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
+        "startTime": "14/12/2026 03:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "t sports hd",
+          "stream_url": "http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BD.T.SPORTS&sm=.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "885f78660110060c866e1e6eb8e431ba:f8857fe9780d80973d5a06ec816bf10a"
+        },
+        {
+          "channel_name": "willow - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "885f78660110060c866e1e6eb8e431ba:f8857fe9780d80973d5a06ec816bf10a"
+        },
+        {
+          "channel_name": "sonyliv - aq",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797280234~acl=/*~id=13400110516379576633351347229205~hmac=380490104befae9e334e6e3a89a9b69c4c074262ecd182a4346a632010ff41ca",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "TEN SPORTS - AQ",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_8aa072b05b54",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -830,23 +875,6 @@
       },
       "streams": [],
       "id": "evt_496773c7287a",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Bangladesh Women U19 Vs Nepal Women U19",
-      "eventInfo": {
-        "teamA": "Bangladesh Women U19",
-        "teamB": "Nepal Women U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187744/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187772/image",
-        "eventName": "DP World Women's U19 Asia Cup",
-        "event_logo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-        "startTime": "14/12/2026 03:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_8aa072b05b54",
       "isHot": false
     },
     {
