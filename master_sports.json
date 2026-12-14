@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:27 AM 14-12-2026",
+  "last_update_time": "08:10:16 AM 14-12-2026",
   "total_matches": 232,
-  "live_match": 2,
-  "upcoming_match": 227,
+  "live_match": 4,
+  "upcoming_match": 225,
   "ended_match": 3,
   "matches": [
     {
@@ -91,6 +91,59 @@
         }
       ],
       "id": "evt_22509",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings vs New Orleans Pelicans",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "New Orleans Pelicans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "14/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_22553",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Cruz Azul vs CD Guadalajara",
+      "eventInfo": {
+        "teamA": "Cruz Azul",
+        "teamB": "CD Guadalajara",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1947/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1938/image",
+        "eventName": "Liga MX, Apertura",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
+        "startTime": "14/12/2026 08:00:07 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TUDN MEXICO FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411"
+        },
+        {
+          "channel_name": "CANAL5 MX FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4"
+        }
+      ],
+      "id": "evt_22425",
       "isHot": false
     },
     {
@@ -3977,40 +4030,6 @@
       },
       "streams": [],
       "id": "evt_f3296597e8e0",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Sacramento Kings vs New Orleans Pelicans",
-      "eventInfo": {
-        "teamA": "Sacramento Kings",
-        "teamB": "New Orleans Pelicans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "14/12/2026 08:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22553",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Cruz Azul vs CD Guadalajara",
-      "eventInfo": {
-        "teamA": "Cruz Azul",
-        "teamB": "CD Guadalajara",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1947/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1938/image",
-        "eventName": "Liga MX, Apertura",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-        "startTime": "14/12/2026 08:00:07 AM"
-      },
-      "streams": [],
-      "id": "evt_22425",
       "isHot": false
     },
     {
