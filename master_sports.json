@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:40:17 AM 15-12-2026",
+  "last_update_time": "05:50:17 AM 15-12-2026",
   "total_matches": 260,
-  "live_match": 8,
-  "upcoming_match": 228,
+  "live_match": 11,
+  "upcoming_match": 225,
   "ended_match": 24,
   "matches": [
     {
@@ -91,6 +91,35 @@
       ],
       "isHot": false,
       "id": "evt_0b979d3e355a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Montréal Canadiens Vs Edmonton Oilers",
+      "eventInfo": {
+        "teamA": "Montréal Canadiens",
+        "teamB": "Edmonton Oilers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3690/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "15/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIERE2 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_98d406d9696f"
     },
     {
       "status": "LIVE",
@@ -195,6 +224,56 @@
       ],
       "isHot": false,
       "id": "evt_4c5fece5b27b"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Boston Celtics Vs Washington Wizards",
+      "eventInfo": {
+        "teamA": "Boston Celtics",
+        "teamB": "Washington Wizards",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "15/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f32ae576bd6d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "WWE RAW: The John Cena Classic Vs WWE RAW: The John Cena Classic",
+      "eventInfo": {
+        "teamA": "WWE RAW: The John Cena Classic",
+        "teamB": "WWE RAW: The John Cena Classic",
+        "teamAFlag": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "teamBFlag": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "eventName": "WWE Monday Night RAW",
+        "event_logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "startTime": "15/12/2026 06:25:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+        },
+        {
+          "channel_name": "TV SPORTS",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62619/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_dc94c436d5a1"
     },
     {
       "status": "LIVE",
@@ -891,35 +970,6 @@
     {
       "status": "UPCOMING",
       "Category": "Hockey",
-      "event_name": "Montréal Canadiens Vs Edmonton Oilers",
-      "eventInfo": {
-        "teamA": "Montréal Canadiens",
-        "teamB": "Edmonton Oilers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3690/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "15/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIERE2 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_98d406d9696f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
       "event_name": "San Jose Sharks Vs Vancouver Canucks",
       "eventInfo": {
         "teamA": "San Jose Sharks",
@@ -990,29 +1040,6 @@
       ],
       "isHot": false,
       "id": "evt_d87f6c1b9442"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Boston Celtics Vs Washington Wizards",
-      "eventInfo": {
-        "teamA": "Boston Celtics",
-        "teamB": "Washington Wizards",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "15/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f32ae576bd6d"
     },
     {
       "status": "UPCOMING",
@@ -1151,33 +1178,6 @@
       ],
       "isHot": false,
       "id": "evt_f8c59c91f53d"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Boxing",
-      "event_name": "WWE RAW: The John Cena Classic Vs WWE RAW: The John Cena Classic",
-      "eventInfo": {
-        "teamA": "WWE RAW: The John Cena Classic",
-        "teamB": "WWE RAW: The John Cena Classic",
-        "teamAFlag": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "teamBFlag": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "eventName": "WWE Monday Night RAW",
-        "event_logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "startTime": "15/12/2026 06:25:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://admin2.formaturamaxi.com.br/wwe.m3u8"
-        },
-        {
-          "channel_name": "TV SPORTS",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62619/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_dc94c436d5a1"
     },
     {
       "status": "UPCOMING",
