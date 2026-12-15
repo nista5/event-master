@@ -4,11 +4,7 @@ name: Build Master Sports API
 on:
   # Manual trigger
   workflow_dispatch:
-
-  # Automatically run every 20 minutes
-  schedule:
-    - cron: "*/20 * * * *"
-
+  
   # Run when workflow file changes
   push:
     branches:
