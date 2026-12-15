@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:40:17 AM 15-12-2026",
+  "last_update_time": "09:50:18 AM 15-12-2026",
   "total_matches": 266,
-  "live_match": 23,
-  "upcoming_match": 211,
-  "ended_match": 32,
+  "live_match": 20,
+  "upcoming_match": 212,
+  "ended_match": 34,
   "matches": [
     {
       "status": "LIVE",
@@ -241,14 +241,13 @@
         {
           "channel_name": "PRIME VIDEO FHD",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kpe3zqgw7e/out/v1/ee3513bea2ef4baabf6053107d424038/cenc.mpd",
-          "drm_key": "7335282ea3c0e0343582e1565184210f:27b657d143441f001d82454eab759708",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          "drm_key": "7335282ea3c0e0343582e1565184210f:27b657d143441f001d82454eab759708"
         },
         {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "channel_name": "PRIME VIDEO FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5z6mbr0iw/out/v1/f5089ec2922a40ebb3fe1fbdaf9c2799/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+          "drm_key": "b567a6934c88fa5420401edfa6a9d6af:5d7eff206e4b4d0dc5568659edf5e7a8"
         },
         {
           "channel_name": "HD SERVER",
@@ -267,7 +266,7 @@
         },
         {
           "channel_name": "SonyLiv (Asia)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1112/ENG/master.m3u8",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
           "referer": "https://www.sonyliv.com/"
         }
@@ -304,39 +303,6 @@
       ],
       "isHot": false,
       "id": "evt_6bc0c211d854"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Montréal Canadiens Vs Edmonton Oilers",
-      "eventInfo": {
-        "teamA": "Montréal Canadiens",
-        "teamB": "Edmonton Oilers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3690/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "15/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIERE2 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62647/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SPORTSCAST",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e028eea7-0c81-4b82-971c-6b4ebb427697/master.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_98d406d9696f"
     },
     {
       "status": "LIVE",
@@ -413,12 +379,6 @@
           "referer": "https://gooz.aapmains.net"
         },
         {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62648/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
           "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.44/hls/LLLLA.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
@@ -426,46 +386,11 @@
         },
         {
           "channel_name": "SPORTSCAST",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fad6c0f5-909b-4f94-befd-a87c9bee8e21/master.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fad6c0f5-909b-4f94-befd-a87c9bee8e21/master.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_d87f6c1b9442"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Boston Celtics Vs Washington Wizards",
-      "eventInfo": {
-        "teamA": "Boston Celtics",
-        "teamB": "Washington Wizards",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "15/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62645/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/JJJJA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "SPORTSCAST",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/10beca4d-88e9-48fd-bb87-e8eb3827f9c8/master.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f32ae576bd6d"
     },
     {
       "status": "LIVE",
@@ -485,11 +410,6 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62651/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "LOW QUALITY (USE VPN)",
@@ -557,12 +477,6 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62649/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62649/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "referer": "https://gooz.aapmains.net"
         },
         {
@@ -695,29 +609,6 @@
       ],
       "isHot": false,
       "id": "evt_f8c59c91f53d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Belmont Bruins Vs College of Charleston",
-      "eventInfo": {
-        "teamA": "Belmont Bruins",
-        "teamB": "College of Charleston",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/49858/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86748/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "15/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62646/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_31eeb7e106fb"
     },
     {
       "status": "LIVE",
@@ -4759,6 +4650,23 @@
     {
       "status": "UPCOMING",
       "Category": "Boxing",
+      "event_name": "WWE Raw",
+      "eventInfo": {
+        "teamA": "Raw",
+        "teamB": "Raw",
+        "teamAFlag": "https://iili.io/C3vwB0Q.png",
+        "teamBFlag": "https://iili.io/C3vwB0Q.png",
+        "eventName": "Monday Night Raw",
+        "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+        "startTime": "22/12/2026 06:00:14 AM"
+      },
+      "streams": [],
+      "id": "evt_14",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Boxing",
       "event_name": "Yair Rodriguez vs Steve Garcia",
       "eventInfo": {
         "teamA": "Yair Rodriguez",
@@ -5442,6 +5350,39 @@
     {
       "status": "ENDED",
       "Category": "Hockey",
+      "event_name": "Montréal Canadiens Vs Edmonton Oilers",
+      "eventInfo": {
+        "teamA": "Montréal Canadiens",
+        "teamB": "Edmonton Oilers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3690/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "15/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIERE2 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62647/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SPORTSCAST",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e028eea7-0c81-4b82-971c-6b4ebb427697/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_98d406d9696f"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Hockey",
       "event_name": "Ottawa Senators Vs Buffalo Sabres",
       "eventInfo": {
         "teamA": "Ottawa Senators",
@@ -5615,6 +5556,39 @@
       ],
       "isHot": false,
       "id": "evt_4c5fece5b27b"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Boston Celtics Vs Washington Wizards",
+      "eventInfo": {
+        "teamA": "Boston Celtics",
+        "teamB": "Washington Wizards",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "15/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62645/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/JJJJA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "SPORTSCAST",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/10beca4d-88e9-48fd-bb87-e8eb3827f9c8/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f32ae576bd6d"
     },
     {
       "status": "ENDED",
@@ -5806,6 +5780,29 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Belmont Bruins Vs College of Charleston",
+      "eventInfo": {
+        "teamA": "Belmont Bruins",
+        "teamB": "College of Charleston",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/49858/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86748/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "15/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62646/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_31eeb7e106fb"
+    },
+    {
+      "status": "ENDED",
       "Category": "Football",
       "event_name": "Universidad Católica Vs Everton de Viña del Mar",
       "eventInfo": {
@@ -5896,23 +5893,6 @@
       ],
       "isHot": false,
       "id": "evt_ce9f10a11ba9"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Boxing",
-      "event_name": "WWE Raw",
-      "eventInfo": {
-        "teamA": "Raw",
-        "teamB": "Raw",
-        "teamAFlag": "https://iili.io/C3vwB0Q.png",
-        "teamBFlag": "https://iili.io/C3vwB0Q.png",
-        "eventName": "Monday Night Raw",
-        "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
-        "startTime": "15/12/2026 06:00:46 AM"
-      },
-      "streams": [],
-      "id": "evt_14",
-      "isHot": false
     }
   ]
 }
