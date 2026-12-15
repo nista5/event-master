@@ -1,24 +1,27 @@
+
 name: Build Master Sports API
 
 on:
-  # 2. Manual trigger (Actions tab থেকে)
+  # Manual trigger
   workflow_dispatch:
 
-  # 3. build_master.py বা manual_control.json বদলালে
+  # Automatically run every 20 minutes
+  schedule:
+    - cron: "*/20 * * * *"
+
+  # Run when workflow file changes
   push:
-    branches: [ main ]
+    branches:
+      - main
     paths:
-      - "build_master.py"
-      - "manual_control.json"
       - ".github/workflows/build-master.yml"
 
-# একই সময়ে একাধিক run হলে আগেরটা বাতিল
 concurrency:
   group: build-master
   cancel-in-progress: true
 
 permissions:
-  contents: write          # commit/push করার জন্য
+  contents: write
 
 jobs:
   build:
@@ -26,63 +29,67 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      # --------------------------------------------------------
-      # 1. Checkout
-      # --------------------------------------------------------
-      - name: Checkout repository
+      # 1. Checkout Public Repository
+      - name: Checkout Public Repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
 
-      # --------------------------------------------------------
-      # 2. Python setup
-      # --------------------------------------------------------
+      # 2. Checkout Private Repository
+      - name: Checkout Private Repository
+        uses: actions/checkout@v4
+        with:
+          repository: nista5/event-master-private
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: private-source
+          persist-credentials: false
+
+      # 3. Check Private Files
+      - name: Check Private Files
+        run: |
+          test -f private-source/build_master.py
+          test -f private-source/manual_control.json
+          echo "Private files found successfully."
+
+      # 4. Setup Python
       - name: Setup Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      # --------------------------------------------------------
-      # 3. (Optional) dependency install
-      #    build_master.py শুধু stdlib ব্যবহার করে,
-      #    তাই কিছু install করার দরকার নেই।
-      #    ভবিষ্যতে লাগলে uncomment করুন।
-      # --------------------------------------------------------
-      # - name: Install dependencies
-      #   run: |
-      #     python -m pip install --upgrade pip
-      #     pip install requests
-
-      # --------------------------------------------------------
-      # 4. Run script
-      # --------------------------------------------------------
-      - name: Build master JSON
+      # 5. Prepare Configuration
+      - name: Prepare Configuration
         run: |
-          python build_master.py master_sports.json
+          cp private-source/manual_control.json manual_control.json
 
-      # --------------------------------------------------------
-      # 5. Validate output
-      # --------------------------------------------------------
-      - name: Validate output JSON
+      # 6. Run Private Python Script
+      - name: Build Master Sports JSON
+        run: |
+          python private-source/build_master.py master_sports.json
+
+      # 7. Validate JSON
+      - name: Validate Master JSON
         run: |
           python - <<'EOF'
-          import json, sys
+          import json
+
           with open("master_sports.json", "r", encoding="utf-8") as f:
               data = json.load(f)
+
           assert "matches" in data, "matches key missing"
-          assert isinstance(data["matches"], list), "matches must be list"
-          print(f"OK: {len(data['matches'])} matches, "
-                f"LIVE={data.get('live_match')}, "
-                f"UPCOMING={data.get('upcoming_match')}, "
-                f"ENDED={data.get('ended_match')}")
+          assert isinstance(data["matches"], list), "matches must be a list"
+
+          print("JSON validation successful")
+          print("Total matches:", len(data["matches"]))
+          print("LIVE:", data.get("live_match"))
+          print("UPCOMING:", data.get("upcoming_match"))
+          print("ENDED:", data.get("ended_match"))
           EOF
 
-      # --------------------------------------------------------
-      # 6. Commit & push (only if changed)
-      # --------------------------------------------------------
-      - name: Commit and push
+      # 8. Commit and Push Public JSON
+      - name: Commit and Push
         run: |
-          git config user.name  "github-actions[bot]"
+          git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add master_sports.json
