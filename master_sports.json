@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:10:16 PM 16-12-2026",
+  "last_update_time": "05:20:16 PM 16-12-2026",
   "total_matches": 261,
-  "live_match": 10,
-  "upcoming_match": 241,
+  "live_match": 11,
+  "upcoming_match": 240,
   "ended_match": 10,
   "matches": [
     {
@@ -249,6 +249,10 @@
           "referer": "https://xlz.domainkqt.cc/"
         },
         {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/PPPP.m3u8"
+        },
+        {
           "channel_name": "WILLOW ALT",
           "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
           "drm_key": "cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7"
@@ -450,6 +454,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Borneo vs Ratchaburi",
+      "eventInfo": {
+        "teamA": "Borneo",
+        "teamB": "Ratchaburi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/189945/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
+        "eventName": "ASEAN Club Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+        "startTime": "16/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/JRRRAAAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d3a70c6780df"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Công An HCMC vs Kuching",
       "eventInfo": {
         "teamA": "Công An HCMC",
@@ -462,8 +488,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/JRRRAA.m3u8"
         }
       ],
       "isHot": false,
@@ -485,19 +511,11 @@
       "streams": [
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8"
+          "stream_url": "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8"
         },
         {
           "channel_name": "SonyLiv (ENG)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/footlive1412/ENG/master.m3u8"
-        },
-        {
-          "channel_name": "SonyLiv (HIN)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/footlive1412/HIN/master.m3u8"
-        },
-        {
-          "channel_name": "SonyLiv (MAL)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/footlive1412/MAL/master.m3u8"
+          "stream_url": "ok"
         }
       ],
       "isHot": false,
@@ -518,8 +536,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/JRRRAAA.m3u8"
         }
       ],
       "isHot": false,
@@ -963,28 +981,6 @@
       ],
       "isHot": false,
       "id": "evt_b3033fb2bf3a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Borneo vs Ratchaburi",
-      "eventInfo": {
-        "teamA": "Borneo",
-        "teamB": "Ratchaburi",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/189945/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
-        "eventName": "ASEAN Club Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
-        "startTime": "16/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d3a70c6780df"
     },
     {
       "status": "UPCOMING",
