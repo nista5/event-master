@@ -1,35 +1,26 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:40:15 PM 16-12-2026",
+  "last_update_time": "01:50:15 PM 16-12-2026",
   "total_matches": 251,
-  "live_match": 6,
-  "upcoming_match": 232,
+  "live_match": 7,
+  "upcoming_match": 231,
   "ended_match": 13,
   "matches": [
     {
       "status": "LIVE",
       "Category": "Cricket",
-      "event_name": "SA-W vs IND-W",
+      "event_name": "IND vs SL",
       "eventInfo": {
-        "teamA": "SA-W",
-        "teamB": "IND-W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+        "teamA": "IND",
+        "teamB": "SL",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
         "eventName": "One Day International",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-        "startTime": "16/12/2026 02:00:00 PM"
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+        "startTime": "16/12/2026 02:30:00 PM"
       },
       "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/pvstcta2yq/out/v1/748a869c9c8b43ae8130059077fd3eae/cenc.mpd",
-          "drm_key": "7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d"
-        },
-        {
-          "channel_name": "SKY CRICKET FHD",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8"
-        },
         {
           "channel_name": "WILLOW FHD",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd",
@@ -45,14 +36,18 @@
           "drm_key": "ba1aa5b1269c8917f23e4bd6686f93ec:292335548370995d4a0644cbf0b8511b"
         },
         {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/pvstcta2yq/out/v1/748a869c9c8b43ae8130059077fd3eae/cenc.mpd",
+          "drm_key": "7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d"
+        },
+        {
+          "channel_name": "SKY CRICKET FHD",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8"
+        },
+        {
           "channel_name": "SS SPORTS HD [IND]",
           "stream_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd",
           "drm_key": "8e48435ba038548299ee73fef998535d:b89d18e54ad2b5576c27c3259db19a3e"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/pvstcta2yq/out/v1/748a869c9c8b43ae8130059077fd3eae/cenc.mpd",
-          "drm_key": "7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d"
         },
         {
           "channel_name": "TNT SPORTS 2",
@@ -77,10 +72,37 @@
         {
           "channel_name": "FANCODE (IND)",
           "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/pvstcta2yq/out/v1/748a869c9c8b43ae8130059077fd3eae/cenc.mpd",
+          "drm_key": "7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d"
         }
       ],
       "isHot": false,
-      "id": "evt_7c817289befc"
+      "id": "evt_69bdf4478446"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "THU vs STR",
+      "eventInfo": {
+        "teamA": "THU",
+        "teamB": "STR",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "16/12/2026 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e3bc358202f9"
     },
     {
       "status": "LIVE",
@@ -526,28 +548,6 @@
       ],
       "isHot": false,
       "id": "evt_264f386fe31a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "THU vs STR",
-      "eventInfo": {
-        "teamA": "THU",
-        "teamB": "STR",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "16/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e3bc358202f9"
     },
     {
       "status": "UPCOMING",
