@@ -1,34 +1,12 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:20:16 AM 16-12-2026",
-  "total_matches": 253,
-  "live_match": 8,
+  "last_update_time": "11:30:20 AM 16-12-2026",
+  "total_matches": 252,
+  "live_match": 7,
   "upcoming_match": 233,
   "ended_match": 12,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "IPL Auction 2027 vs IPL Auction 2027",
-      "eventInfo": {
-        "teamA": "IPL Auction 2027",
-        "teamB": "IPL Auction 2027",
-        "teamAFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "teamBFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "eventName": "IPL Auction 2027",
-        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/HERO-16X9/en-US._UR1920,1080_SX1080_FMjpg_.jpeg",
-        "startTime": "16/12/2026 11:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7161a67fa1ed"
-    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -160,6 +138,12 @@
       },
       "streams": [
         {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
+        },
+        {
           "channel_name": "STAR ENGLISH HD",
           "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp??",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
@@ -205,6 +189,16 @@
           "drm_key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065",
           "referer": "https://www.hotstar.com/",
           "user_agent": "Virat"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
+        },
+        {
+          "channel_name": "Link 1",
+          "stream_url": "ok"
         }
       ],
       "isHot": false,
