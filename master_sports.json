@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:50:25 PM 16-12-2026",
+  "last_update_time": "06:00:35 PM 16-12-2026",
   "total_matches": 261,
-  "live_match": 11,
-  "upcoming_match": 240,
+  "live_match": 12,
+  "upcoming_match": 239,
   "ended_match": 10,
   "matches": [
     {
@@ -661,6 +661,47 @@
       ],
       "isHot": false,
       "id": "evt_b7aff31798c6"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Chennaiyin Vs Inter Kashi",
+      "eventInfo": {
+        "teamA": "Chennaiyin",
+        "teamB": "Inter Kashi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174590/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/494686/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "16/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "sonyliv - aq",
+          "stream_url": "https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797469924~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d4208dc044b54906189a685c0c36483cf4390c882d93f2ca102805752b2ead28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797420062-0-0-e38fdcf6c74564af9b0d75c811215400",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.41/hls/JRRRAAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_4e601c051c5e",
+      "isHot": false
     },
     {
       "status": "LIVE",
@@ -2042,23 +2083,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_34f3c7f104fc"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Chennaiyin Vs Inter Kashi",
-      "eventInfo": {
-        "teamA": "Chennaiyin",
-        "teamB": "Inter Kashi",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174590/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/494686/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "16/12/2026 05:30:00 PM"
-      },
-      "streams": [],
-      "id": "evt_4e601c051c5e",
-      "isHot": false
     },
     {
       "status": "UPCOMING",
