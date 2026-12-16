@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:40:14 AM 17-12-2026",
+  "last_update_time": "03:50:15 AM 17-12-2026",
   "total_matches": 272,
-  "live_match": 30,
+  "live_match": 29,
   "upcoming_match": 221,
-  "ended_match": 21,
+  "ended_match": 22,
   "matches": [
     {
       "status": "LIVE",
@@ -261,28 +261,6 @@
       ],
       "isHot": false,
       "id": "evt_db3c8b1803aa"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Hoek vs AZ",
-      "eventInfo": {
-        "teamA": "Hoek",
-        "teamB": "AZ",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/35040/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-        "eventName": "Eurojackpot KNVB Beker",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",
-        "startTime": "17/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.43/hls/kkkkAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6050bfd3309f"
     },
     {
       "status": "LIVE",
@@ -6376,6 +6354,28 @@
       ],
       "isHot": false,
       "id": "evt_2e34bc4076b5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Hoek vs AZ",
+      "eventInfo": {
+        "teamA": "Hoek",
+        "teamB": "AZ",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/35040/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
+        "eventName": "Eurojackpot KNVB Beker",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",
+        "startTime": "17/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.43/hls/kkkkAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6050bfd3309f"
     },
     {
       "status": "ENDED",
