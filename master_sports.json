@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:50:16 PM 17-12-2026",
+  "last_update_time": "02:00:20 PM 17-12-2026",
   "total_matches": 231,
   "live_match": 4,
   "upcoming_match": 216,
@@ -142,8 +142,25 @@
       },
       "streams": [
         {
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
           "channel_name": "Link 1",
           "stream_url": "https://no_link.m3u8"
+        },
+        {
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb"
+        },
+        {
+          "channel_name": "willow - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb"
         }
       ],
       "isHot": false,
