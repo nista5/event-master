@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:10:16 AM 17-12-2026",
+  "last_update_time": "06:20:14 AM 17-12-2026",
   "total_matches": 262,
-  "live_match": 17,
-  "upcoming_match": 204,
+  "live_match": 21,
+  "upcoming_match": 200,
   "ended_match": 41,
   "matches": [
     {
@@ -105,6 +105,28 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
+      "event_name": "Bulls vs Jazz",
+      "eventInfo": {
+        "teamA": "Bulls",
+        "teamB": "Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_34454038cbe9"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
       "event_name": "Celtics vs Wizard",
       "eventInfo": {
         "teamA": "Celtics",
@@ -115,12 +137,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "17/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_d4a06093bf62"
     },
@@ -159,6 +176,28 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
+      "event_name": "Grizzlies vs Heat",
+      "eventInfo": {
+        "teamA": "Grizzlies",
+        "teamB": "Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6ac61816bb09"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
       "event_name": "Hornets vs Clipper",
       "eventInfo": {
         "teamA": "Hornets",
@@ -169,12 +208,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "17/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_0ea9564d5807"
     },
@@ -235,6 +269,23 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "17/12/2026 06:00:00 AM"
       },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_9ffee5d68e70"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Pelicans vs Knick",
+      "eventInfo": {
+        "teamA": "Pelicans",
+        "teamB": "Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 07:00:00 AM"
+      },
       "streams": [
         {
           "channel_name": "Link 1",
@@ -242,7 +293,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_9ffee5d68e70"
+      "id": "evt_518b27e7c2fc"
     },
     {
       "status": "LIVE",
@@ -257,12 +308,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "17/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_61fd3fc3b80e"
     },
@@ -287,6 +333,28 @@
       ],
       "isHot": false,
       "id": "evt_bca1e501353a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Thunder vs King",
+      "eventInfo": {
+        "teamA": "Thunder",
+        "teamB": "Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ea8e08ee1447"
     },
     {
       "status": "LIVE",
@@ -914,28 +982,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Bulls vs Jazz",
-      "eventInfo": {
-        "teamA": "Bulls",
-        "teamB": "Jazz",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_34454038cbe9"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Motorsport",
       "event_name": "Formula 1 vs Formula 1",
       "eventInfo": {
@@ -996,28 +1042,6 @@
       ],
       "isHot": false,
       "id": "evt_3732f052f625"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Grizzlies vs Heat",
-      "eventInfo": {
-        "teamA": "Grizzlies",
-        "teamB": "Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6ac61816bb09"
     },
     {
       "status": "UPCOMING",
@@ -1097,28 +1121,6 @@
     {
       "status": "UPCOMING",
       "Category": "Basketball",
-      "event_name": "Pelicans vs Knick",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_518b27e7c2fc"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
       "event_name": "Rockets vs Buck",
       "eventInfo": {
         "teamA": "Rockets",
@@ -1137,28 +1139,6 @@
       ],
       "isHot": false,
       "id": "evt_b4dd53ca3c33"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Thunder vs King",
-      "eventInfo": {
-        "teamA": "Thunder",
-        "teamB": "Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ea8e08ee1447"
     },
     {
       "status": "UPCOMING",
