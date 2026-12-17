@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:40:22 AM 17-12-2026",
+  "last_update_time": "09:50:14 AM 17-12-2026",
   "total_matches": 270,
-  "live_match": 12,
+  "live_match": 8,
   "upcoming_match": 204,
-  "ended_match": 54,
+  "ended_match": 58,
   "matches": [
     {
       "status": "LIVE",
@@ -139,23 +139,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Bulls vs Jazz",
-      "eventInfo": {
-        "teamA": "Bulls",
-        "teamB": "Jazz",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_34454038cbe9"
-    },
-    {
-      "status": "LIVE",
       "Category": "Others",
       "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
       "eventInfo": {
@@ -189,40 +172,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Grizzlies vs Heat",
-      "eventInfo": {
-        "teamA": "Grizzlies",
-        "teamB": "Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_6ac61816bb09"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Pelicans vs Knick",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_518b27e7c2fc"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "Rockets vs Buck",
       "eventInfo": {
         "teamA": "Rockets",
@@ -236,23 +185,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_b4dd53ca3c33"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Thunder vs King",
-      "eventInfo": {
-        "teamA": "Thunder",
-        "teamB": "Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_ea8e08ee1447"
     },
     {
       "status": "LIVE",
@@ -5595,6 +5527,23 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
+      "event_name": "Bulls vs Jazz",
+      "eventInfo": {
+        "teamA": "Bulls",
+        "teamB": "Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_34454038cbe9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
       "event_name": "Celtics vs Wizard",
       "eventInfo": {
         "teamA": "Celtics",
@@ -5649,6 +5598,23 @@
       ],
       "isHot": false,
       "id": "evt_bc2beb8eb4e5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Grizzlies vs Heat",
+      "eventInfo": {
+        "teamA": "Grizzlies",
+        "teamB": "Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_6ac61816bb09"
     },
     {
       "status": "ENDED",
@@ -5803,6 +5769,23 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
+      "event_name": "Pelicans vs Knick",
+      "eventInfo": {
+        "teamA": "Pelicans",
+        "teamB": "Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_518b27e7c2fc"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
       "event_name": "Pistons vs Sun",
       "eventInfo": {
         "teamA": "Pistons",
@@ -5858,6 +5841,23 @@
       ],
       "isHot": false,
       "id": "evt_bca1e501353a"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Thunder vs King",
+      "eventInfo": {
+        "teamA": "Thunder",
+        "teamB": "Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_ea8e08ee1447"
     },
     {
       "status": "ENDED",
