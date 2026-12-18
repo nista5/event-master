@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:10:20 AM 18-12-2026",
+  "last_update_time": "07:20:14 AM 18-12-2026",
   "total_matches": 249,
-  "live_match": 13,
-  "upcoming_match": 202,
+  "live_match": 15,
+  "upcoming_match": 200,
   "ended_match": 34,
   "matches": [
     {
@@ -23,9 +23,8 @@
       "streams": [
         {
           "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
-          "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+          "drm_key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94"
         },
         {
           "channel_name": "TNT SPORTS FHD",
@@ -75,8 +74,8 @@
         },
         {
           "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
-          "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+          "drm_key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94"
         },
         {
           "channel_name": "WILLOW - AQ",
@@ -94,6 +93,12 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e"
         },
         {
           "channel_name": "willow - alt",
@@ -198,8 +203,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62832/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NBA LIVE HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62839/load-playlist.m3u8"
         }
       ],
       "isHot": false,
@@ -278,6 +287,29 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
+      "event_name": "Nuggets vs Hawk",
+      "eventInfo": {
+        "teamA": "Nuggets",
+        "teamB": "Hawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "18/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0f7039624a4d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
       "event_name": "Pacers vs Trail Blazer",
       "eventInfo": {
         "teamA": "Pacers",
@@ -292,10 +324,52 @@
         {
           "channel_name": "5 STARS HD",
           "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62833/load-playlist.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_b04c7db051a0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Los Angeles Chargers Vs San Francisco 49ers",
+      "eventInfo": {
+        "teamA": "Los Angeles Chargers",
+        "teamB": "San Francisco 49ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "18/12/2026 07:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS 1 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 3 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "SKY TOP EVENT - AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dg9oi3org7/out/v1/e75b690762ba4c4ca72bf30703a4473e/cenc.mpd?",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "SporTV BR - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_adb05e57f748"
     },
     {
       "status": "LIVE",
@@ -1036,29 +1110,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Nuggets vs Hawk",
-      "eventInfo": {
-        "teamA": "Nuggets",
-        "teamB": "Hawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "18/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0f7039624a4d"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "One Friday Fights vs One Friday Fight",
       "eventInfo": {
@@ -1218,23 +1269,6 @@
       ],
       "isHot": false,
       "id": "evt_8f5061725661"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Los Angeles Chargers Vs San Francisco 49ers",
-      "eventInfo": {
-        "teamA": "Los Angeles Chargers",
-        "teamB": "San Francisco 49ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "18/12/2026 07:15:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_adb05e57f748"
     },
     {
       "status": "UPCOMING",
