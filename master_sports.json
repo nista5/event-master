@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:50:18 AM 18-12-2026",
+  "last_update_time": "11:00:34 AM 18-12-2026",
   "total_matches": 254,
   "live_match": 6,
   "upcoming_match": 206,
@@ -226,7 +226,14 @@
         {
           "channel_name": "STARZPLAY FHD",
           "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "drm_key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+          "drm_key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c"
         },
         {
           "channel_name": "T SPORTS HD",
@@ -258,6 +265,18 @@
         {
           "channel_name": "SonyLiv",
           "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c"
+        },
+        {
+          "channel_name": "SonyLiv (Asia)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/criclive1812/ENG/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+          "referer": "https://www.sonyliv.com/"
         }
       ],
       "isHot": false,
