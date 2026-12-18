@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:40:20 AM 18-12-2026",
+  "last_update_time": "09:50:16 AM 18-12-2026",
   "total_matches": 254,
-  "live_match": 8,
-  "upcoming_match": 209,
+  "live_match": 9,
+  "upcoming_match": 208,
   "ended_match": 37,
   "matches": [
     {
@@ -174,6 +174,33 @@
       ],
       "isHot": false,
       "id": "evt_2638a125f110"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "SL-W vs AUS-W",
+      "eventInfo": {
+        "teamA": "SL-W",
+        "teamB": "AUS-W",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
+        "eventName": "One Day International Women",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+        "startTime": "18/12/2026 10:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_264f386fe31a"
     },
     {
       "status": "LIVE",
@@ -572,33 +599,6 @@
       ],
       "isHot": false,
       "id": "evt_69bdf4478446"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "SL-W vs AUS-W",
-      "eventInfo": {
-        "teamA": "SL-W",
-        "teamB": "AUS-W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-        "eventName": "One Day International Women",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-        "startTime": "18/12/2026 10:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_264f386fe31a"
     },
     {
       "status": "UPCOMING",
