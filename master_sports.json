@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:35 AM 19-12-2026",
+  "last_update_time": "03:10:21 AM 19-12-2026",
   "total_matches": 346,
-  "live_match": 24,
+  "live_match": 23,
   "upcoming_match": 292,
-  "ended_match": 30,
+  "ended_match": 31,
   "matches": [
     {
       "status": "LIVE",
@@ -762,50 +762,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Darts",
-      "event_name": "Darts",
-      "eventInfo": {
-        "teamA": "Darts",
-        "teamB": "Darts",
-        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "eventName": "Darts Live - WM",
-        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "startTime": "19/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/ycccaaa.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "DAZN EN AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ouhjbuxs3s/out/v1/f135991602d64e6aa3fa76e3fb5315fc/cenc.mpd",
-          "drm_key": "067fd562df1456e23a089a5408c372e3:2fda16e5cb626c3e97ee4ff6fda582a9"
-        },
-        {
-          "channel_name": "DAZN DE AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fzljitmy6w/out/v1/619e5c093b8e4d3c877520939d1716b0/cenc.mpd",
-          "drm_key": "2522d5b4b85f27271c081356001c303c:0222c49524e43b57f0089a76de98f558"
-        },
-        {
-          "channel_name": "SPORT 1 DE AQ",
-          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_500ab12c39b6"
-    },
-    {
-      "status": "LIVE",
       "Category": "Snooker",
       "event_name": "SNOOKER",
       "eventInfo": {
@@ -1085,9 +1041,7 @@
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.55/hls/55GGG.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          "stream_url": "http://193.47.62.55/hls/55GGG.m3u8"
         },
         {
           "channel_name": "low quality",
@@ -1133,16 +1087,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94"
-        },
-        {
-          "channel_name": "FANCODE AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "WILLOW SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
         }
       ],
       "isHot": false,
@@ -2112,12 +2056,6 @@
       },
       "streams": [
         {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/KKKKA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
           "channel_name": "willow - aq",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
@@ -2162,37 +2100,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-        },
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd",
-          "drm_key": "395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "user_agent": "Mozilla"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd",
-          "drm_key": "395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e692856_1ta-di_h264/index.m3u8",
-          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-          "referer": "https://fancode.com/"
         }
       ],
       "isHot": false,
@@ -5504,14 +5411,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 06:30:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=8f946da5ed805bf71c3da10fc8cfc1d3&wsABSTime=1797662042",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false"
-        }
-      ],
+      "streams": [],
       "id": "evt_22680",
       "isHot": false
     },
@@ -5528,14 +5428,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 06:30:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=b500054e5a79afde7e73afbf01ab350e&wsABSTime=1797662004",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false"
-        }
-      ],
+      "streams": [],
       "id": "evt_22681",
       "isHot": false
     },
@@ -5552,14 +5445,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel29.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
-        }
-      ],
+      "streams": [],
       "id": "evt_22682",
       "isHot": false
     },
@@ -5576,14 +5462,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel47.flv?wsSecret=9a91127517ee7a98cb43f2efdeab6560&wsABSTime=1797662244",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel47/off-tvc?is_off_add=false"
-        }
-      ],
+      "streams": [],
       "id": "evt_22683",
       "isHot": false
     },
@@ -5617,14 +5496,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel49.flv?wsSecret=889fccaae8de9beb7a305179f968db1c&wsABSTime=1797662138",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel49/off-tvc?is_off_add=false"
-        }
-      ],
+      "streams": [],
       "id": "evt_22685",
       "isHot": false
     },
@@ -5641,14 +5513,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=26324b3da95828aabb03060d0c3c8229&wsABSTime=1797662165",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false"
-        }
-      ],
+      "streams": [],
       "id": "evt_22686",
       "isHot": false
     },
@@ -5881,13 +5746,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
         "startTime": "19/12/2026 06:30:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_45cce3ce4be2"
     },
@@ -5904,52 +5763,7 @@
         "event_logo": "https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "WWE LIVE FHD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
-        },
-        {
-          "channel_name": "NETFLIX FHD",
-          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
-        },
-        {
-          "channel_name": "SMACKDOWN HD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8"
-        },
-        {
-          "channel_name": "NETFLIX HD",
-          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8"
-        },
-        {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://pz.ekkktb.workers.dev?q=WWE vs wwe"
-        },
-        {
-          "channel_name": "SMACKDOWN SD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8"
-        },
-        {
-          "channel_name": "NETFLIX SD",
-          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/A555AAAAQQQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "USA AQ",
-          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=usahd.mpd",
-          "drm_key": "2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635"
-        },
-        {
-          "channel_name": "LiveZoneTV WWE",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/54963/load-playlist.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_0750aa76d8e5"
     },
@@ -6306,38 +6120,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
         "startTime": "19/12/2026 10:00:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62386/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pl.playlist6.space/playlist/62386/simplefuturetower92/caxi",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "DAZN AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/bhe5klu6y4/out/v1/837e60f0db4c41bdb0ddd4dc93b3018e/cenc.mpd",
-          "drm_key": "0060b35340b1dce78e405576258b3114:e9cd53cd371b21181cde8fe98bf89ffd"
-        },
-        {
-          "channel_name": "AD SPORTS EN/AR - AQ",
-          "stream_url": "https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd",
-          "drm_key": "117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13"
-        },
-        {
-          "channel_name": "STAN SPORTS AQ (AUS)",
-          "stream_url": "https://awslive.stan.video/out/v1/live/live-6347959B/CENCxALL/timeline.mpd",
-          "drm_key": "b5dbc1f1f66a37d9b0336056692dda6f:73c8daf406159d5ebc959a306f094ef7"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-          "referer": "https://tapmad.com/"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_44af6ff3102c"
     },
@@ -8011,6 +7794,50 @@
       ],
       "isHot": false,
       "id": "evt_4baa87576926"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Darts",
+      "event_name": "Darts",
+      "eventInfo": {
+        "teamA": "Darts",
+        "teamB": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "eventName": "Darts Live - WM",
+        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTime": "19/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/ycccaaa.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "DAZN EN AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ouhjbuxs3s/out/v1/f135991602d64e6aa3fa76e3fb5315fc/cenc.mpd",
+          "drm_key": "067fd562df1456e23a089a5408c372e3:2fda16e5cb626c3e97ee4ff6fda582a9"
+        },
+        {
+          "channel_name": "DAZN DE AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fzljitmy6w/out/v1/619e5c093b8e4d3c877520939d1716b0/cenc.mpd",
+          "drm_key": "2522d5b4b85f27271c081356001c303c:0222c49524e43b57f0089a76de98f558"
+        },
+        {
+          "channel_name": "SPORT 1 DE AQ",
+          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_500ab12c39b6"
     },
     {
       "status": "ENDED",
