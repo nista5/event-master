@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:40:20 PM 18-12-2026",
-  "total_matches": 318,
-  "live_match": 9,
-  "upcoming_match": 284,
+  "last_update_time": "06:50:20 PM 18-12-2026",
+  "total_matches": 326,
+  "live_match": 10,
+  "upcoming_match": 291,
   "ended_match": 25,
   "matches": [
     {
@@ -417,6 +417,45 @@
       ],
       "isHot": false,
       "id": "evt_efbb81e1f847"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Snooker",
+      "event_name": "SNOOKER",
+      "eventInfo": {
+        "teamA": "SNOOKER",
+        "teamB": "SNOOKER",
+        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "eventName": "Scottish Open 2026",
+        "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "startTime": "18/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS 1 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "TNT SPORTS 4 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+        },
+        {
+          "channel_name": "EUROSPORT EN - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd",
+          "drm_key": "8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae"
+        },
+        {
+          "channel_name": "EUROSPORT CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "user_agent": "Mozilla/5.0"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_34e033388f30"
     },
     {
       "status": "UPCOMING",
@@ -4755,45 +4794,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Snooker",
-      "event_name": "SNOOKER",
-      "eventInfo": {
-        "teamA": "SNOOKER",
-        "teamB": "SNOOKER",
-        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "eventName": "Scottish Open 2026",
-        "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "startTime": "18/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS 1 - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "TNT SPORTS 4 - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
-        },
-        {
-          "channel_name": "EUROSPORT EN - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd",
-          "drm_key": "8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae"
-        },
-        {
-          "channel_name": "EUROSPORT CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-          "user_agent": "Mozilla/5.0"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_34e033388f30"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Mixed Martial Arts",
       "event_name": "ONE",
       "eventInfo": {
@@ -4998,6 +4998,57 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "New York Rangers vs Nashville Predators",
+      "eventInfo": {
+        "teamA": "New York Rangers",
+        "teamB": "Nashville Predators",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3701/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3705/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 06:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_1b819646f9c7"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Pittsburgh Penguins vs Seattle Kraken",
+      "eventInfo": {
+        "teamA": "Pittsburgh Penguins",
+        "teamB": "Seattle Kraken",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/381707/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 06:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_79d4433d7da0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Philadelphia Flyers vs Detroit Red Wings",
+      "eventInfo": {
+        "teamA": "Philadelphia Flyers",
+        "teamB": "Detroit Red Wings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3699/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3685/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 06:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_3fed812145b3"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "FC St. Pauli vs Hertha BSC",
       "eventInfo": {
@@ -5049,6 +5100,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Buffalo Sabres vs Montréal Canadiens",
+      "eventInfo": {
+        "teamA": "Buffalo Sabres",
+        "teamB": "Montréal Canadiens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3678/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3690/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 06:30:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_45cce3ce4be2"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Brighton vs Chelsea FC",
       "eventInfo": {
@@ -5083,6 +5151,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Minnesota Wild vs Anaheim Ducks",
+      "eventInfo": {
+        "teamA": "Minnesota Wild",
+        "teamB": "Anaheim Ducks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3689/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3675/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_05543dfd5e39"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Başakşehir FK vs Erzurumspor FK",
       "eventInfo": {
@@ -5114,6 +5199,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_9e63512a88e3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Colorado Avalanche vs Carolina Hurricanes",
+      "eventInfo": {
+        "teamA": "Colorado Avalanche",
+        "teamB": "Carolina Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3682/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3680/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_add4c241555c"
     },
     {
       "status": "UPCOMING",
@@ -5199,6 +5301,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_6e655d274497"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Vegas Golden Knights vs New York Islanders",
+      "eventInfo": {
+        "teamA": "Vegas Golden Knights",
+        "teamB": "New York Islanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/257523/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3703/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 09:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_24678c0eb33e"
     },
     {
       "status": "UPCOMING",
@@ -5403,6 +5522,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_751aaf12a03d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Ottawa Senators vs Chicago Blackhawks",
+      "eventInfo": {
+        "teamA": "Ottawa Senators",
+        "teamB": "Chicago Blackhawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3700/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3681/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_51482b3ed322"
     },
     {
       "status": "UPCOMING",
