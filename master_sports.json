@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:50:17 AM 19-12-2026",
+  "last_update_time": "04:00:26 AM 19-12-2026",
   "total_matches": 346,
-  "live_match": 21,
+  "live_match": 20,
   "upcoming_match": 292,
-  "ended_match": 33,
+  "ended_match": 34,
   "matches": [
     {
       "status": "LIVE",
@@ -761,46 +761,6 @@
       ],
       "isHot": false,
       "id": "evt_87d0e1ac16ee"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Hellas Verona vs Cremonese",
-      "eventInfo": {
-        "teamA": "Hellas Verona",
-        "teamB": "Cremonese",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2701/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2761/image",
-        "eventName": "Serie B",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "19/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX SOCCER PLUS EN HD",
-          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=foxsoccer.mpd",
-          "drm_key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
-        },
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=874880a29cb7aff8d00f65c846169e0b&wsABSTime=1797662094",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/T666AA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "LAB IT AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ndety23spm/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd",
-          "drm_key": "1b40ce99adf58bb5ac41d193e23b5d89:662697bbcbb8236d2290b16b2567b8f4"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_842c5a8cd7d7"
     },
     {
       "status": "LIVE",
@@ -7842,6 +7802,46 @@
       ],
       "isHot": false,
       "id": "evt_500ab12c39b6"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Hellas Verona vs Cremonese",
+      "eventInfo": {
+        "teamA": "Hellas Verona",
+        "teamB": "Cremonese",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2701/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2761/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "19/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX SOCCER PLUS EN HD",
+          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=foxsoccer.mpd",
+          "drm_key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+        },
+        {
+          "channel_name": "FAST HD",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=874880a29cb7aff8d00f65c846169e0b&wsABSTime=1797662094",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/T666AA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LAB IT AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ndety23spm/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd",
+          "drm_key": "1b40ce99adf58bb5ac41d193e23b5d89:662697bbcbb8236d2290b16b2567b8f4"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_842c5a8cd7d7"
     },
     {
       "status": "ENDED",
