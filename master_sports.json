@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:26 AM 19-12-2026",
-  "total_matches": 346,
-  "live_match": 20,
+  "last_update_time": "04:10:18 AM 19-12-2026",
+  "total_matches": 345,
+  "live_match": 19,
   "upcoming_match": 292,
   "ended_match": 34,
   "matches": [
@@ -866,41 +866,6 @@
       ],
       "isHot": false,
       "id": "evt_d4d5c68a19d6"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Ottawa Senators vs Chicago Blackhawks",
-      "eventInfo": {
-        "teamA": "Ottawa Senators",
-        "teamB": "Chicago Blackhawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3700/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3681/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "19/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b9798543-0d54-46f9-babd-6959448218b1/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "Sky Sport Mix - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_51482b3ed322"
     },
     {
       "status": "UPCOMING",
@@ -5577,7 +5542,18 @@
         "event_logo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Misfits_Boxing_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
         "startTime": "19/12/2026 06:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62864/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "DAZN AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cvg6g4xzw3/out/v1/432703ab15534e4185cf069ae3a00427/cenc.mpd",
+          "drm_key": "4b1bd0a6a35c3cceb6b8cdbebf78c6d8:44b31d388a2d8480426cee0b17687ed7"
+        }
+      ],
       "isHot": false,
       "id": "evt_01193641cce9"
     },
