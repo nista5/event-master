@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:10:39 AM 19-12-2026",
+  "last_update_time": "07:20:17 AM 19-12-2026",
   "total_matches": 340,
-  "live_match": 34,
-  "upcoming_match": 259,
+  "live_match": 35,
+  "upcoming_match": 258,
   "ended_match": 47,
   "matches": [
     {
@@ -126,6 +126,34 @@
       ],
       "isHot": false,
       "id": "evt_251fbc7892be"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Vancouver vs New England",
+      "eventInfo": {
+        "teamA": "Vancouver",
+        "teamB": "New England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
+        "eventName": "MLS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "startTime": "19/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS 1",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 5",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_60deef10dfd6"
     },
     {
       "status": "LIVE",
@@ -1260,34 +1288,6 @@
       ],
       "isHot": false,
       "id": "evt_3d47a28f8510"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Vancouver vs New England",
-      "eventInfo": {
-        "teamA": "Vancouver",
-        "teamB": "New England",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
-        "eventName": "MLS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "19/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS 1",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 5",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_60deef10dfd6"
     },
     {
       "status": "UPCOMING",
