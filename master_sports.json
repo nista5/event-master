@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:23 AM 19-12-2026",
+  "last_update_time": "08:10:20 AM 19-12-2026",
   "total_matches": 340,
-  "live_match": 35,
-  "upcoming_match": 258,
+  "live_match": 37,
+  "upcoming_match": 256,
   "ended_match": 47,
   "matches": [
     {
@@ -956,6 +956,40 @@
       "streams": [],
       "isHot": false,
       "id": "evt_05543dfd5e39"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Vancouver Whitecaps vs New England Revolution",
+      "eventInfo": {
+        "teamA": "Vancouver Whitecaps",
+        "teamB": "New England Revolution",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
+        "eventName": "MLS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "startTime": "19/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_9e63512a88e3"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Colorado Avalanche vs Carolina Hurricanes",
+      "eventInfo": {
+        "teamA": "Colorado Avalanche",
+        "teamB": "Carolina Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3682/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3680/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_add4c241555c"
     },
     {
       "status": "UPCOMING",
@@ -5018,40 +5052,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_9d4d4b144542"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Vancouver Whitecaps vs New England Revolution",
-      "eventInfo": {
-        "teamA": "Vancouver Whitecaps",
-        "teamB": "New England Revolution",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
-        "eventName": "MLS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "19/12/2026 08:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_9e63512a88e3"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Colorado Avalanche vs Carolina Hurricanes",
-      "eventInfo": {
-        "teamA": "Colorado Avalanche",
-        "teamB": "Carolina Hurricanes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3682/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3680/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "19/12/2026 08:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_add4c241555c"
     },
     {
       "status": "UPCOMING",
