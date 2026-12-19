@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:50:21 PM 19-12-2026",
+  "last_update_time": "10:00:23 PM 19-12-2026",
   "total_matches": 304,
   "live_match": 51,
   "upcoming_match": 211,
@@ -699,7 +699,9 @@
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/LEEEQQQAAA.m3u8"
+          "stream_url": "http://193.47.62.59/hls/LEEEQQQAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "DAZN SPORTS - AQ",
@@ -733,6 +735,11 @@
           "channel_name": "Server - 5",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "SKY BUNDESALIGA DE AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
+          "drm_key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
         }
       ],
       "isHot": false,
