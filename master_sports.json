@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:31 PM 19-12-2026",
+  "last_update_time": "11:10:18 PM 19-12-2026",
   "total_matches": 303,
   "live_match": 56,
   "upcoming_match": 201,
@@ -7949,7 +7949,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 06:30:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_02dd7399cb19"
     },
@@ -8141,18 +8146,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
         "startTime": "19/12/2026 08:30:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=9d0445e4ee8e87f36dfd4d23beff0aab&wsABSTime=1797732528",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.59/hls/RLLLA.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_6e655d274497"
     },
