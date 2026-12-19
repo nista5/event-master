@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:23 PM 19-12-2026",
+  "last_update_time": "07:40:20 PM 19-12-2026",
   "total_matches": 312,
-  "live_match": 29,
-  "upcoming_match": 254,
+  "live_match": 30,
+  "upcoming_match": 253,
   "ended_match": 29,
   "matches": [
     {
@@ -400,10 +400,6 @@
         {
           "channel_name": "SKY SPORTS EPL",
           "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8"
-        },
-        {
-          "channel_name": "SKY SPORTS PL - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
         }
       ],
       "isHot": false,
@@ -812,7 +808,9 @@
       "streams": [
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/FMMMAAA.m3u8"
+          "stream_url": "http://193.47.62.59/hls/FMMMAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "Laliga Hipermotion",
@@ -847,6 +845,33 @@
         {
           "channel_name": "Link 1",
           "stream_url": "https://no_link.m3u8"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797686688-0-0-cbb8342e154d6e9971ddecc84fd3d730",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=dc688bdcd25b4ec71b966edce980e91a&txTime=6b26ae7f",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://pull.niues.live/live/stream-630172_lhd.m3u8?auth_key=1797679091-0-0-e016b9fd79722ccf14332bf306769431",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -1540,6 +1565,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_97c5bc1e2b0c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Rugby",
+      "event_name": "Zebre Rugby vs Benetton Treviso",
+      "eventInfo": {
+        "teamA": "Zebre Rugby",
+        "teamB": "Benetton Treviso",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/75331/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/21798/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "19/12/2026 07:30:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_9d4d4b144542"
     },
     {
       "status": "UPCOMING",
@@ -6061,23 +6103,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_939e5e06d1f4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Rugby",
-      "event_name": "Zebre Rugby vs Benetton Treviso",
-      "eventInfo": {
-        "teamA": "Zebre Rugby",
-        "teamB": "Benetton Treviso",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/75331/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/21798/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "19/12/2026 07:30:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_9d4d4b144542"
     },
     {
       "status": "UPCOMING",
