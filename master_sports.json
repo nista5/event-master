@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:40:22 PM 19-12-2026",
+  "last_update_time": "09:50:21 PM 19-12-2026",
   "total_matches": 304,
-  "live_match": 56,
+  "live_match": 51,
   "upcoming_match": 211,
-  "ended_match": 37,
+  "ended_match": 42,
   "matches": [
     {
       "status": "LIVE",
@@ -389,43 +389,23 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "FOX SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+        },
+        {
+          "channel_name": "FOX DEPORTES FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+        },
+        {
+          "channel_name": "SportDigital FussBall",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
         }
       ],
       "isHot": false,
       "id": "evt_2fab2745e6d9"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Aston Villa vs London City",
-      "eventInfo": {
-        "teamA": "Aston Villa",
-        "teamB": "London City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/266375/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/326573/image",
-        "eventName": "Women's Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "19/12/2026 06:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/reoev8m4cg/out/v1/82a35f78bcfd4419a61061be6a1b0121/cenc.mpd",
-          "drm_key": "3088b98eaebb53279264b334f207e90d:92cf88d7b1faabae7824cccfc25b3e99"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/GTTT.m3u8"
-        },
-        {
-          "channel_name": "SKY SPORTS EPL",
-          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_418a604c6102"
     },
     {
       "status": "LIVE",
@@ -490,28 +470,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Başakşehir vs Erzurumspor",
-      "eventInfo": {
-        "teamA": "Başakşehir",
-        "teamB": "Erzurumspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3086/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/55603/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "19/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/FMMMAAAQQQ.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fe41f58d5e93"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Bournemouth vs Coventry",
       "eventInfo": {
         "teamA": "Bournemouth",
@@ -530,7 +488,7 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "LIVE HD",
+          "channel_name": "PEACOCK HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62916/load-playlist-multi"
         },
         {
@@ -573,33 +531,6 @@
       ],
       "isHot": false,
       "id": "evt_16e32c333c98"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Brighton vs Chelsea",
-      "eventInfo": {
-        "teamA": "Brighton",
-        "teamB": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/266376/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/66768/image",
-        "eventName": "Women's Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "19/12/2026 06:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oqkp2wzmje/out/v1/fc3ff095cc514d3f80f44b96fe2af2ae/cenc.mpd",
-          "drm_key": "e4edcb94518ed1d32fd1fea196bcfb76:3ecf68f579724ac5b74defc723494527"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/GTTTA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7dc4c5a2b5e0"
     },
     {
       "status": "LIVE",
@@ -691,11 +622,7 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        },
-        {
-          "channel_name": "LiveZoneTV LIVE",
+          "channel_name": "Laliga Hipermotion",
           "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
           "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
@@ -826,8 +753,13 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "NOVA SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "h"
         }
       ],
       "isHot": false,
@@ -926,7 +858,7 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "LIVE HD",
+          "channel_name": "USA NETWORK HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62917/load-playlist-multi"
         },
         {
@@ -937,6 +869,11 @@
           "channel_name": "FUBO SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5th1wwohfv/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
           "drm_key": "0785d7e1b294ce5bb05674bf6ac65092:b6803ee18b8e4fee4b2a4325ae4c7a2d"
+        },
+        {
+          "channel_name": "SKY SPORT PL - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
         },
         {
           "channel_name": "Server - 1",
@@ -1134,7 +1071,7 @@
           "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
         },
         {
-          "channel_name": "LIVE HD",
+          "channel_name": "PEACOCK HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62915/load-playlist-multi"
         },
         {
@@ -1145,6 +1082,11 @@
           "channel_name": "FUBO SPORTS ALT",
           "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
           "drm_key": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
         },
         {
           "channel_name": "SKY SPORT PL - AQ",
@@ -1233,14 +1175,20 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oimjj7p8jc/out/v1/1a522715dfb8482d85e0c60c8a78b70a/cenc.mpd",
+          "drm_key": "e3926cbab436689e16a870fcd6ddb14a:282bf2d5a7229940bededffc3ab0f376"
+        },
+        {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.41/hls/POPOPOAAAQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "LiveZoneTV LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oimjj7p8jc/out/v1/1a522715dfb8482d85e0c60c8a78b70a/cenc.mpd",
+          "drm_key": "e3926cbab436689e16a870fcd6ddb14a:282bf2d5a7229940bededffc3ab0f376"
         },
         {
           "channel_name": "Server - 1",
@@ -1267,14 +1215,20 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6sctzuw6gp/out/v1/76a08776af29425bb26cc9054d8374b3/cenc.mpd",
+          "drm_key": "dbf0d3b1f068db6e2df896687cab862e:87526bc4e5ff670c7344159543a35956"
+        },
+        {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.44/hls/BFFFAAAQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "LiveZoneTV LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6sctzuw6gp/out/v1/76a08776af29425bb26cc9054d8374b3/cenc.mpd",
+          "drm_key": "dbf0d3b1f068db6e2df896687cab862e:87526bc4e5ff670c7344159543a35956"
         },
         {
           "channel_name": "Server - 1",
@@ -1320,33 +1274,6 @@
       ],
       "isHot": false,
       "id": "evt_1f209d6c668e"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Sabadell vs Las Palma",
-      "eventInfo": {
-        "teamA": "Sabadell",
-        "teamB": "Las Palmas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24335/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "19/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/FMMMAAA.m3u8"
-        },
-        {
-          "channel_name": "Laliga Hipermotion",
-          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4e0a9895b479"
     },
     {
       "status": "LIVE",
@@ -1456,66 +1383,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Sevilla vs Racing Club",
-      "eventInfo": {
-        "teamA": "Sevilla",
-        "teamB": "Racing Club",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "19/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0"
-        },
-        {
-          "channel_name": "D SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "ESPN DEPORTES FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        },
-        {
-          "channel_name": "Laliga HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/FMMMAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "DAZN Multi Commentary",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
-          "drm_key": "1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba"
-        },
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
-          "drm_key": "1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi?",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c2bdd891cd49"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Southampton vs Blackburn",
       "eventInfo": {
         "teamA": "Southampton",
@@ -1528,14 +1395,20 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ksbsogxs75/out/v1/c334855531db495391abb7b61e5ce48c/cenc.mpd",
+          "drm_key": "6c940ba49fafebae5bf3b20d3a05601d:c31267e8a49a1c84acdca429c29430a9"
+        },
+        {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.50/hls/IVVVAaaaa.m3u8",
           "referer": "http://www.fawanews.sc/",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "LiveZoneTV LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ksbsogxs75/out/v1/c334855531db495391abb7b61e5ce48c/cenc.mpd",
+          "drm_key": "6c940ba49fafebae5bf3b20d3a05601d:c31267e8a49a1c84acdca429c29430a9"
         },
         {
           "channel_name": "Server - 1",
@@ -1645,6 +1518,11 @@
         "startTime": "19/12/2026 09:00:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecitwvfxjf/out/v1/f54d9392fd4543b28aa60016e2b725aa/cenc.mpd",
+          "drm_key": "1bd76a1b3102d3f45ba63296a5cc2157:feaec7b9cf25831bf65bdfe83d593b57"
+        },
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.55/hls/BKKKAAAAQ.m3u8",
@@ -3585,7 +3463,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -3607,7 +3485,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -3629,7 +3507,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -3651,7 +3529,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -3802,7 +3680,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -3824,7 +3702,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -3943,7 +3821,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -3965,7 +3843,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -3987,7 +3865,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -4009,7 +3887,7 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
@@ -6941,6 +6819,59 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Aston Villa vs London City",
+      "eventInfo": {
+        "teamA": "Aston Villa",
+        "teamB": "London City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/266375/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/326573/image",
+        "eventName": "Women's Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+        "startTime": "19/12/2026 06:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/reoev8m4cg/out/v1/82a35f78bcfd4419a61061be6a1b0121/cenc.mpd",
+          "drm_key": "3088b98eaebb53279264b334f207e90d:92cf88d7b1faabae7824cccfc25b3e99"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/GTTT.m3u8"
+        },
+        {
+          "channel_name": "SKY SPORTS EPL",
+          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_418a604c6102"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Başakşehir vs Erzurumspor",
+      "eventInfo": {
+        "teamA": "Başakşehir",
+        "teamB": "Erzurumspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3086/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/55603/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "19/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/FMMMAAAQQQ.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fe41f58d5e93"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Birmingham vs West Ham",
       "eventInfo": {
         "teamA": "Birmingham",
@@ -7022,6 +6953,33 @@
       ],
       "isHot": false,
       "id": "evt_ff6fe9390f61"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Brighton vs Chelsea",
+      "eventInfo": {
+        "teamA": "Brighton",
+        "teamB": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/266376/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/66768/image",
+        "eventName": "Women's Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+        "startTime": "19/12/2026 06:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oqkp2wzmje/out/v1/fc3ff095cc514d3f80f44b96fe2af2ae/cenc.mpd",
+          "drm_key": "e4edcb94518ed1d32fd1fea196bcfb76:3ecf68f579724ac5b74defc723494527"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/GTTTA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7dc4c5a2b5e0"
     },
     {
       "status": "ENDED",
@@ -7162,6 +7120,93 @@
       ],
       "isHot": false,
       "id": "evt_9462f1c6c072"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Sabadell vs Las Palma",
+      "eventInfo": {
+        "teamA": "Sabadell",
+        "teamB": "Las Palmas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24335/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "19/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/FMMMAAA.m3u8"
+        },
+        {
+          "channel_name": "Laliga Hipermotion",
+          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4e0a9895b479"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Sevilla vs Racing Club",
+      "eventInfo": {
+        "teamA": "Sevilla",
+        "teamB": "Racing Club",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2833/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
+        "eventName": "LaLiga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "startTime": "19/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0"
+        },
+        {
+          "channel_name": "D SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "ESPN DEPORTES FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        },
+        {
+          "channel_name": "Laliga HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/FMMMAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "DAZN Multi Commentary",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
+          "drm_key": "1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba"
+        },
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
+          "drm_key": "1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi?",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c2bdd891cd49"
     },
     {
       "status": "ENDED",
