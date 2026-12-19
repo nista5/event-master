@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:20:17 AM 19-12-2026",
+  "last_update_time": "11:30:21 AM 19-12-2026",
   "total_matches": 294,
   "live_match": 9,
   "upcoming_match": 260,
@@ -5990,34 +5990,6 @@
     },
     {
       "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Vancouver Whitecaps vs New England Revolution",
-      "eventInfo": {
-        "teamA": "Vancouver Whitecaps",
-        "teamB": "New England Revolution",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
-        "eventName": "MLS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "19/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel12.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.41/hls/WAWAWAA.m3u8"
-        }
-      ],
-      "id": "evt_22741",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
       "Category": "Motorsport",
       "event_name": "MotoGP",
       "eventInfo": {
@@ -6606,6 +6578,34 @@
       ],
       "isHot": false,
       "id": "evt_0750aa76d8e5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Vancouver Whitecaps vs New England Revolution",
+      "eventInfo": {
+        "teamA": "Vancouver Whitecaps",
+        "teamB": "New England Revolution",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
+        "eventName": "MLS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "startTime": "19/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FAST HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel12.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.41/hls/WAWAWAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9e63512a88e3"
     },
     {
       "status": "ENDED",
