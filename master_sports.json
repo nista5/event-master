@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:24 AM 19-12-2026",
+  "last_update_time": "07:10:39 AM 19-12-2026",
   "total_matches": 340,
-  "live_match": 33,
-  "upcoming_match": 260,
+  "live_match": 34,
+  "upcoming_match": 259,
   "ended_match": 47,
   "matches": [
     {
@@ -911,6 +911,23 @@
       ],
       "isHot": false,
       "id": "evt_0750aa76d8e5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Minnesota Wild vs Anaheim Ducks",
+      "eventInfo": {
+        "teamA": "Minnesota Wild",
+        "teamB": "Anaheim Ducks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3689/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3675/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "19/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_05543dfd5e39"
     },
     {
       "status": "UPCOMING",
@@ -4967,23 +4984,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_939e5e06d1f4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Minnesota Wild vs Anaheim Ducks",
-      "eventInfo": {
-        "teamA": "Minnesota Wild",
-        "teamB": "Anaheim Ducks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3689/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3675/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "19/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_05543dfd5e39"
     },
     {
       "status": "UPCOMING",
