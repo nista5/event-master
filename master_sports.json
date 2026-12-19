@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:25 AM 19-12-2026",
+  "last_update_time": "10:10:29 AM 19-12-2026",
   "total_matches": 315,
-  "live_match": 14,
-  "upcoming_match": 256,
+  "live_match": 15,
+  "upcoming_match": 255,
   "ended_match": 45,
   "matches": [
     {
@@ -446,6 +446,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_24678c0eb33e"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Wellington Phoenix vs Auckland FC",
+      "eventInfo": {
+        "teamA": "Wellington Phoenix",
+        "teamB": "Auckland FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/800224/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "19/12/2026 10:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_d0a7f7bafb88"
     },
     {
       "status": "UPCOMING",
@@ -4758,23 +4775,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Wellington Phoenix vs Auckland FC",
-      "eventInfo": {
-        "teamA": "Wellington Phoenix",
-        "teamB": "Auckland FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/800224/image",
-        "eventName": "A-League Men",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "19/12/2026 10:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_d0a7f7bafb88"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Mixed Martial Arts",
       "event_name": "LAPILUS vs McKEE",
       "eventInfo": {
@@ -5984,14 +5984,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel47.flv?wsSecret=9a91127517ee7a98cb43f2efdeab6560&wsABSTime=1797662244",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel47/off-tvc?is_off_add=false"
-        }
-      ],
+      "streams": [],
       "id": "evt_22683",
       "isHot": false
     },
@@ -6025,14 +6018,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel49.flv?wsSecret=889fccaae8de9beb7a305179f968db1c&wsABSTime=1797662138",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel49/off-tvc?is_off_add=false"
-        }
-      ],
+      "streams": [],
       "id": "evt_22685",
       "isHot": false
     },
@@ -6049,14 +6035,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=26324b3da95828aabb03060d0c3c8229&wsABSTime=1797662165",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false"
-        }
-      ],
+      "streams": [],
       "id": "evt_22686",
       "isHot": false
     },
