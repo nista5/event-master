@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:23 PM 19-12-2026",
+  "last_update_time": "10:10:22 PM 19-12-2026",
   "total_matches": 304,
-  "live_match": 51,
-  "upcoming_match": 211,
+  "live_match": 52,
+  "upcoming_match": 210,
   "ended_match": 42,
   "matches": [
     {
@@ -1009,12 +1009,15 @@
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/LEEEQQQAAAQ.m3u8"
+          "stream_url": "http://193.47.62.59/hls/LEEEQQQAAAQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "DAZN SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uxyzviuyeo/out/v1/eb76af6e8df14ae69e0cc5998cfecafb/cenc.mpd",
-          "drm_key": "0efba3b021f95981931181d31e9d67e9:b29fcb86197e503605143ab8d495e1f5"
+          "drm_key": "0efba3b021f95981931181d31e9d67e9:b29fcb86197e503605143ab8d495e1f5",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "SKY SPORT DE - AQ",
@@ -1042,6 +1045,11 @@
           "channel_name": "Server - 4",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel12.m3u8",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "SKY BUNDESALIGA DE AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
+          "drm_key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
         }
       ],
       "isHot": false,
@@ -2313,6 +2321,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_184958ca13c2"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Mixed Martial Arts",
+      "event_name": "LAPILUS vs McKEE",
+      "eventInfo": {
+        "teamA": "LAPILUS",
+        "teamB": "McKEE",
+        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
+        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
+        "eventName": "PFL LYON",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
+        "startTime": "19/12/2026 10:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_44af6ff3102c"
     },
     {
       "status": "UPCOMING",
@@ -6256,23 +6281,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_939e5e06d1f4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Mixed Martial Arts",
-      "event_name": "LAPILUS vs McKEE",
-      "eventInfo": {
-        "teamA": "LAPILUS",
-        "teamB": "McKEE",
-        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
-        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
-        "eventName": "PFL LYON",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
-        "startTime": "19/12/2026 10:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_44af6ff3102c"
     },
     {
       "status": "UPCOMING",
