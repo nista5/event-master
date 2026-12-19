@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:50:21 AM 20-12-2026",
+  "last_update_time": "01:00:24 AM 20-12-2026",
   "total_matches": 296,
   "live_match": 29,
   "upcoming_match": 206,
@@ -439,12 +439,32 @@
           "drm_key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
         },
         {
+          "channel_name": "FHD STREAM",
+          "stream_url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8",
+          "referer": "https://live.chuoichien.tv/"
+        },
+        {
+          "channel_name": "STAN SPORTS 4K (AUS)",
+          "stream_url": "https://fastlylive.stan.video/out/v1/live/live-8572601B/CENCxHD/timeline.mpd",
+          "drm_key": "675c322a88c435b095140fbcdbee3cd1:a7e00785730aa3662c2ceff2916d671a"
+        },
+        {
           "channel_name": "PEACOCK HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/62930/load-playlist-multi"
         },
         {
+          "channel_name": "BeIN Arabic HD",
+          "stream_url": "https://cdn.ylpkooralive.online/cdn/live3/master.m3u8"
+        },
+        {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.55/hls/Q5555AAQQQ.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558677_gqzm.m3u8?auth_key=1797704562-0-0-1b5a06666ad2e984b6e6b4037df05c6d&token=b534e046424d079e&device=4&platform=rrty",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "FUBO SPORTS ALT",
@@ -547,6 +567,30 @@
           "channel_name": "Server - 15",
           "stream_url": "https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=a51fe7e954edae7c94ceb018ec19b8a8&txTime=6b2701ef",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "PEACOCK AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/obpqhhuv72/out/v1/4baf6c4a5839443088e2e9be68f72fbb/cenc.mpd",
+          "drm_key": "7365622ad0ba9f5cda07d62bcb3d57fe:8590f7960da71db18d08f9e1f8c0612b"
+        },
+        {
+          "channel_name": "NBC SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "drm_key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
+        },
+        {
+          "channel_name": "SKY SPORTS PL EN",
+          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
+        },
+        {
+          "channel_name": "STAN SPORTS AQ (AUS)",
+          "stream_url": "https://akalive.stan.video/out/v1/live/live-8572597C/CENCxHD/timeline.mpd",
+          "drm_key": "eccc7c49df42397eb2d738c2e325b18b:bac083d09a0be34265730d3dad3d04e3"
+        },
+        {
+          "channel_name": "MYCO - AQ",
+          "stream_url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO5/hls/index.m3u8",
+          "referer": "https://myco.io/"
         }
       ],
       "isHot": false,
@@ -1359,7 +1403,27 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
         "startTime": "19/12/2026 11:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "PREMIER SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "channel_name": "TNT SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.59/hls/J444QQQQQ.m3u8"
+        },
+        {
+          "channel_name": "STAN SPORTS AQ (AUS)",
+          "stream_url": "https://awslive.stan.video/out/v1/live/live-7472586B/CENCxALL/timeline.mpd",
+          "drm_key": "1e8a45cfc3e433d296d7ca6d7558e5f7:1709d59cf1dcc6a98b1f28223483beee"
+        }
+      ],
       "isHot": false,
       "id": "evt_fb7ca381c3ea"
     },
