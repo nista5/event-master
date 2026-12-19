@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:30:22 PM 19-12-2026",
+  "last_update_time": "05:40:18 PM 19-12-2026",
   "total_matches": 313,
-  "live_match": 9,
+  "live_match": 8,
   "upcoming_match": 278,
-  "ended_match": 26,
+  "ended_match": 27,
   "matches": [
     {
       "status": "LIVE",
@@ -630,29 +630,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Sri Lanka vs Hong Kong",
-      "eventInfo": {
-        "teamA": "Sri Lanka",
-        "teamB": "Hong Kong",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1087211/image",
-        "eventName": "ASIA RUGBY",
-        "event_logo": "https://r2.thesportsdb.com/images/media/league/badge/ojcb2d1773685766.png",
-        "startTime": "19/12/2026 03:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV",
-          "stream_url": "https://dice-live-ap.akamaized.net/hdntl=exp=1797757838~acl=*dash%2flive%2f2002000%2f322764-342326%2f*!*dash%2flive%2f2002000-b%2f322764-342326-b%2f*~id=5dca4d75-2bd1-411c-934d-67d827289a4a~data=hdntl,dWlkPUF4dWszZXw3ODZhMzg0ZS01YWQyLTQwMGItYTg3NS0wOWYxMzliMzM2OTEmc3JjPWRnZSZpcD0zNi4yNTUuNDEuMTEwJmV4cD0xNzk3NzU3ODY4JmVpZD0zMjI3NjQmY2lkPWRjZS53b3JsZHJ1Z2J5Jm9pZD0zNzgmdHlwZT1MSVZFJmRhcD0w~hmac=f142a03e490af2559c006dcd66b7ef68c8539b5398956d7ce2282646bc6fb7db/dash/live/2002000/322764-342326/manifest-d.mpd",
-          "drm_key": "5fdcfa712faf42f3859d7899810d30f4:b6542750bc5444a58996352007894849"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3c1820fc2507"
     },
     {
       "status": "UPCOMING",
@@ -5723,7 +5700,24 @@
         "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
         "startTime": "19/12/2026 07:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/ycccaaa.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SPORT 1 DE AQ",
+          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
       "isHot": false,
       "id": "evt_6f80af0dc4bb"
     },
@@ -7258,6 +7252,29 @@
       ],
       "isHot": false,
       "id": "evt_776142defea8"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Sri Lanka vs Hong Kong",
+      "eventInfo": {
+        "teamA": "Sri Lanka",
+        "teamB": "Hong Kong",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1087211/image",
+        "eventName": "ASIA RUGBY",
+        "event_logo": "https://r2.thesportsdb.com/images/media/league/badge/ojcb2d1773685766.png",
+        "startTime": "19/12/2026 03:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV",
+          "stream_url": "https://dice-live-ap.akamaized.net/hdntl=exp=1797757838~acl=*dash%2flive%2f2002000%2f322764-342326%2f*!*dash%2flive%2f2002000-b%2f322764-342326-b%2f*~id=5dca4d75-2bd1-411c-934d-67d827289a4a~data=hdntl,dWlkPUF4dWszZXw3ODZhMzg0ZS01YWQyLTQwMGItYTg3NS0wOWYxMzliMzM2OTEmc3JjPWRnZSZpcD0zNi4yNTUuNDEuMTEwJmV4cD0xNzk3NzU3ODY4JmVpZD0zMjI3NjQmY2lkPWRjZS53b3JsZHJ1Z2J5Jm9pZD0zNzgmdHlwZT1MSVZFJmRhcD0w~hmac=f142a03e490af2559c006dcd66b7ef68c8539b5398956d7ce2282646bc6fb7db/dash/live/2002000/322764-342326/manifest-d.mpd",
+          "drm_key": "5fdcfa712faf42f3859d7899810d30f4:b6542750bc5444a58996352007894849"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3c1820fc2507"
     },
     {
       "status": "ENDED",
