@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:10:20 PM 19-12-2026",
-  "total_matches": 312,
-  "live_match": 6,
+  "last_update_time": "04:20:18 PM 19-12-2026",
+  "total_matches": 313,
+  "live_match": 7,
   "upcoming_match": 281,
   "ended_match": 25,
   "matches": [
@@ -565,6 +565,29 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Rugby",
+      "event_name": "Sri Lanka vs Hong Kong",
+      "eventInfo": {
+        "teamA": "Sri Lanka",
+        "teamB": "Hong Kong",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1087211/image",
+        "eventName": "ASIA RUGBY",
+        "event_logo": "https://r2.thesportsdb.com/images/media/league/badge/ojcb2d1773685766.png",
+        "startTime": "19/12/2026 03:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV",
+          "stream_url": "https://dice-live-ap.akamaized.net/hdntl=exp=1797757838~acl=*dash%2flive%2f2002000%2f322764-342326%2f*!*dash%2flive%2f2002000-b%2f322764-342326-b%2f*~id=5dca4d75-2bd1-411c-934d-67d827289a4a~data=hdntl,dWlkPUF4dWszZXw3ODZhMzg0ZS01YWQyLTQwMGItYTg3NS0wOWYxMzliMzM2OTEmc3JjPWRnZSZpcD0zNi4yNTUuNDEuMTEwJmV4cD0xNzk3NzU3ODY4JmVpZD0zMjI3NjQmY2lkPWRjZS53b3JsZHJ1Z2J5Jm9pZD0zNzgmdHlwZT1MSVZFJmRhcD0w~hmac=f142a03e490af2559c006dcd66b7ef68c8539b5398956d7ce2282646bc6fb7db/dash/live/2002000/322764-342326/manifest-d.mpd",
+          "drm_key": "5fdcfa712faf42f3859d7899810d30f4:b6542750bc5444a58996352007894849"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3c1820fc2507"
     },
     {
       "status": "UPCOMING",
