@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:10:17 PM 19-12-2026",
+  "last_update_time": "07:20:28 PM 19-12-2026",
   "total_matches": 312,
-  "live_match": 30,
-  "upcoming_match": 255,
-  "ended_match": 27,
+  "live_match": 29,
+  "upcoming_match": 254,
+  "ended_match": 29,
   "matches": [
     {
       "status": "LIVE",
@@ -376,63 +376,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "THU vs SIX",
-      "eventInfo": {
-        "teamA": "THU",
-        "teamB": "SIX",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "19/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
-          "drm_key": "4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473"
-        },
-        {
-          "channel_name": "TAPMAD FHD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "SandBrix HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/OOOOAAAAAQ.m3u8"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
-          "drm_key": "4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473"
-        },
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd",
-          "drm_key": "cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_bdb056eee0f9"
-    },
-    {
-      "status": "LIVE",
       "Category": "Football",
       "event_name": "Aston Villa vs London City",
       "eventInfo": {
@@ -446,16 +389,17 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/reoev8m4cg/out/v1/82a35f78bcfd4419a61061be6a1b0121/cenc.mpd",
+          "drm_key": "3088b98eaebb53279264b334f207e90d:92cf88d7b1faabae7824cccfc25b3e99"
+        },
+        {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.44/hls/GTTT.m3u8"
         },
         {
           "channel_name": "SKY SPORTS EPL",
           "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8"
-        },
-        {
-          "channel_name": "SKY SPORTS PL - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
         }
       ],
       "isHot": false,
@@ -476,8 +420,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/FMMMAAAQQQ.m3u8"
         }
       ],
       "isHot": false,
@@ -498,20 +442,25 @@
       },
       "streams": [
         {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fhqpzqwz97/out/v1/b41e193854074486921bf0cce7c941f2/cenc.mpd",
+          "drm_key": "5f069e6eb5f58c9562b201e9ca4960eb:f9ddfb01f765fdb0cdcd55fbf8a79047"
+        },
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q6uh45n2rx/out/v1/c55ca4c9ba8b4719aeb63882a386a0f0/cenc.mpd",
+          "drm_key": "ce0b1bb1797ab852d1d801e91d796a14:997cbca32c901f497901b42b4d225d5d",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
           "channel_name": "CBS SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
           "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q6uh45n2rx/out/v1/c55ca4c9ba8b4719aeb63882a386a0f0/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "ce0b1bb1797ab852d1d801e91d796a14:997cbca32c901f497901b42b4d225d5d"
-        },
-        {
           "channel_name": "SD SERVER",
-          "stream_url": "u"
+          "stream_url": "http://193.47.62.59/hls/NNNN.m3u8"
         },
         {
           "channel_name": "DAZN SPORTS - AQ",
@@ -570,6 +519,12 @@
       },
       "streams": [
         {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "drm_key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
           "channel_name": "TNT SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
@@ -582,15 +537,13 @@
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
         },
         {
-          "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-        },
-        {
           "channel_name": "FHD STREAM",
           "stream_url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
           "referer": "https://live.chuoichien.tv/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://hdl5.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/JDn0Nh%2FeFMVDtX67Y9noyQlNS5n2jLutuKj5EvRwpvF%2F%2BFzm9gFFun6595jDx8V4U8JhoEWCPqb8pC0W5NYYtuJNSK1faAVqvKn58wBigFM%3D.m3u8"
         },
         {
           "channel_name": "TNT SPORTS HD",
@@ -694,6 +647,11 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oqkp2wzmje/out/v1/fc3ff095cc514d3f80f44b96fe2af2ae/cenc.mpd",
+          "drm_key": "e4edcb94518ed1d32fd1fea196bcfb76:3ecf68f579724ac5b74defc723494527"
+        },
+        {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.44/hls/GTTTA.m3u8"
         }
@@ -796,32 +754,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Konyaspor vs Eyüpspor",
-      "eventInfo": {
-        "teamA": "Konyaspor",
-        "teamB": "Eyüpspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3085/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7040/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "19/12/2026 04:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/FIIIAAQA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_54afaa35203e"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Millwall vs Charlton",
       "eventInfo": {
         "teamA": "Millwall",
@@ -875,6 +807,10 @@
       },
       "streams": [
         {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/FMMMAAA.m3u8"
+        },
+        {
           "channel_name": "Laliga Hipermotion",
           "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
           "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
@@ -893,6 +829,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Sassuolo vs Parma",
+      "eventInfo": {
+        "teamA": "Sassuolo",
+        "teamB": "Parma",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2793/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2690/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "19/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_72df23e5f372"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Sevilla vs Racing Club",
       "eventInfo": {
         "teamA": "Sevilla",
@@ -905,26 +863,30 @@
       },
       "streams": [
         {
+          "channel_name": "D SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "ESPN DEPORTES FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
           "channel_name": "CAZE TV FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
         },
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "Laliga HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi"
         },
         {
-          "channel_name": "D SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        {
-          "channel_name": "ESPN DEPORTES - AQ",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/FMMMAA.m3u8"
         },
         {
           "channel_name": "Server - 1",
@@ -958,6 +920,12 @@
         {
           "channel_name": "Server - 6",
           "stream_url": "https://live1.quickscoreboardz.com/live/channel19/playlist.m3u8?wsSecret=53f9846b6f65b87578eb7705274f8d03&wsABSTime=1797693970",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Tapmad - (bd)",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
@@ -1005,6 +973,11 @@
         "startTime": "19/12/2026 06:30:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kayyhpamdg/out/v1/76a3834081f14930aeb20b871b3fed36/cenc.mpd",
+          "drm_key": "2554a8fb71a7015a9adee1ca88ab91e5:4e817d476c113bcd5ab73a37cd4ea50b"
+        },
         {
           "channel_name": "LiveZoneTV HD",
           "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
@@ -2935,28 +2908,6 @@
       ],
       "isHot": false,
       "id": "evt_46354595f120"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Sassuolo vs Parma",
-      "eventInfo": {
-        "teamA": "Sassuolo",
-        "teamB": "Parma",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2793/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2690/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "19/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_72df23e5f372"
     },
     {
       "status": "UPCOMING",
@@ -6820,6 +6771,63 @@
     {
       "status": "ENDED",
       "Category": "Cricket",
+      "event_name": "THU vs SIX",
+      "eventInfo": {
+        "teamA": "THU",
+        "teamB": "SIX",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "19/12/2026 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
+          "drm_key": "4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473"
+        },
+        {
+          "channel_name": "TAPMAD FHD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SandBrix HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/OOOOAAAAAQ.m3u8"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
+          "drm_key": "4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473"
+        },
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd",
+          "drm_key": "cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bdb056eee0f9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
       "event_name": "WI-W vs PAK-W",
       "eventInfo": {
         "teamA": "WI-W",
@@ -6914,6 +6922,32 @@
       ],
       "isHot": false,
       "id": "evt_d1ca08249045"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Konyaspor vs Eyüpspor",
+      "eventInfo": {
+        "teamA": "Konyaspor",
+        "teamB": "Eyüpspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3085/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7040/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "19/12/2026 04:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/FIIIAAQA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_54afaa35203e"
     },
     {
       "status": "ENDED",
@@ -7649,7 +7683,7 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.55/hls/VFVFVF.m3u8"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -7739,7 +7773,7 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-ce806aa6f8ef7b8973ca.m3u8?cdn=1"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
