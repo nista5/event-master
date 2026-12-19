@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:20:18 AM 19-12-2026",
-  "total_matches": 340,
-  "live_match": 26,
-  "upcoming_match": 254,
-  "ended_match": 60,
+  "last_update_time": "09:30:24 AM 19-12-2026",
+  "total_matches": 341,
+  "live_match": 29,
+  "upcoming_match": 255,
+  "ended_match": 57,
   "matches": [
     {
       "status": "LIVE",
@@ -701,6 +701,71 @@
       ],
       "isHot": false,
       "id": "evt_3fed812145b3"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Boston Celtics vs Utah Jazz",
+      "eventInfo": {
+        "teamA": "Boston Celtics",
+        "teamB": "Utah Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "19/12/2026 06:30:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_02dd7399cb19"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Brooklyn Nets vs Orlando Magic",
+      "eventInfo": {
+        "teamA": "Brooklyn Nets",
+        "teamB": "Orlando Magic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "19/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FAST HD",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=b500054e5a79afde7e73afbf01ab350e&wsABSTime=1797662004",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1f2521865a4d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Detroit Pistons vs Cleveland Cavaliers",
+      "eventInfo": {
+        "teamA": "Detroit Pistons",
+        "teamB": "Cleveland Cavaliers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "19/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FAST HD",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=8f946da5ed805bf71c3da10fc8cfc1d3&wsABSTime=1797662042",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5f33d45b0f0b"
     },
     {
       "status": "LIVE",
@@ -4750,6 +4815,23 @@
     {
       "status": "UPCOMING",
       "Category": "Boxing",
+      "event_name": "SmackDown",
+      "eventInfo": {
+        "teamA": "Friday Night Smackdown",
+        "teamB": "Friday Night Smackdown",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPLYLFiiw6C2iTFgFhH-Re6zHHjI6qoUTSDptyjnCp7dNt1WMsPGYf2K93eDnUoyIOVFmVucOCMdgr-7ZRsKInRISwzhGM6ytreBRKcomiVS6_nvvy2YMpdsIFDJQjz6jfBgsgyKf87JozRQ3rPaQke5fu1bgKKqe3bOf1br0lnF9JWzi4jG47ZJ5BYmI/s1600/1000020273.png",
+        "eventName": "Friday Night Smackdown",
+        "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+        "startTime": "26/12/2026 06:00:24 AM"
+      },
+      "streams": [],
+      "id": "evt_5",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Boxing",
       "event_name": "Smaili vs Afakir",
       "eventInfo": {
         "teamA": "Smaili",
@@ -6941,71 +7023,6 @@
       ],
       "isHot": false,
       "id": "evt_32bdfead8465"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Boston Celtics vs Utah Jazz",
-      "eventInfo": {
-        "teamA": "Boston Celtics",
-        "teamB": "Utah Jazz",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:30:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22679",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Detroit Pistons vs Cleveland Cavaliers",
-      "eventInfo": {
-        "teamA": "Detroit Pistons",
-        "teamB": "Cleveland Cavaliers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=8f946da5ed805bf71c3da10fc8cfc1d3&wsABSTime=1797662042",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false"
-        }
-      ],
-      "id": "evt_22680",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Brooklyn Nets vs Orlando Magic",
-      "eventInfo": {
-        "teamA": "Brooklyn Nets",
-        "teamB": "Orlando Magic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FAST HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=b500054e5a79afde7e73afbf01ab350e&wsABSTime=1797662004",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false"
-        }
-      ],
-      "id": "evt_22681",
-      "isHot": false
     },
     {
       "status": "ENDED",
