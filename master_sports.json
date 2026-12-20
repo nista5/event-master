@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:39 PM 20-12-2026",
+  "last_update_time": "05:10:31 PM 20-12-2026",
   "total_matches": 227,
-  "live_match": 11,
-  "upcoming_match": 206,
+  "live_match": 13,
+  "upcoming_match": 204,
   "ended_match": 10,
   "matches": [
     {
@@ -292,6 +292,42 @@
         {
           "channel_name": "Link 1",
           "stream_url": "https://no_link.m3u8"
+        },
+        {
+          "channel_name": "Bein Sports - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=b0dbcacd7cbfceda0bcc85648915440d&wsABSTime=1797801739",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797758492-0-0-8ac45844eaa004447f46b152b117c395",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797758493-0-0-ba7e83c69166dd164e8cce982cc5d9ee",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -463,6 +499,66 @@
       ],
       "isHot": false,
       "id": "evt_1dbd29f0b57a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "NEC Nijmegen Vs ADO Den Haag",
+      "eventInfo": {
+        "teamA": "NEC Nijmegen",
+        "teamB": "ADO Den Haag",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2962/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
+        "eventName": "VriendenLoterij Eredivisie",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "startTime": "20/12/2026 05:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "http://193.47.62.50/hls/QNNNAAQQQQQAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bc187f407dc9"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "N.E.C. Vs ADO Den Haag",
+      "eventInfo": {
+        "teamA": "N.E.C.",
+        "teamB": "ADO Den Haag",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2962/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
+        "eventName": "Eredivisie",
+        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
+        "startTime": "20/12/2026 05:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel16.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797758600-0-0-c69c20415c81398da6381c6800a81ae7",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.50/hls/QNNNAAQQQQQAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_79df34a17f00",
+      "isHot": false
     },
     {
       "status": "LIVE",
@@ -2678,23 +2774,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "NEC Nijmegen Vs ADO Den Haag",
-      "eventInfo": {
-        "teamA": "NEC Nijmegen",
-        "teamB": "ADO Den Haag",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2962/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "20/12/2026 05:15:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_bc187f407dc9"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "1. FC Heidenheim Vs Eintracht Braunschweig",
       "eventInfo": {
         "teamA": "1. FC Heidenheim",
@@ -3366,37 +3445,47 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "N.E.C. Vs ADO Den Haag",
+      "event_name": "SC Delhi Vs Churchill Brothers",
       "eventInfo": {
-        "teamA": "N.E.C.",
-        "teamB": "ADO Den Haag",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2962/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
-        "eventName": "Eredivisie",
-        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
-        "startTime": "20/12/2026 05:15:00 PM"
+        "teamA": "SC Delhi",
+        "teamB": "Churchill Brothers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/331840/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/40078/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "20/12/2026 05:30:00 PM"
       },
       "streams": [
         {
+          "channel_name": "sonyliv - (eng)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv - (hin)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
           "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel16.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "Server - 2",
-          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797758600-0-0-c69c20415c81398da6381c6800a81ae7",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-20.flv?auth_key=3000001797758730-0-0-003231d33386e63f56345a88cf1f16e6",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "Server - 3",
-          "stream_url": "http://193.47.62.50/hls/QNNNAAQQQQQAA.m3u8",
+          "stream_url": "http://193.47.62.50/hls/QNNNAAQQQQQAAAA.m3u8",
           "referer": "http://www.fawanews.sc/",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
-      "id": "evt_79df34a17f00",
+      "id": "evt_51ea28209d71",
       "isHot": false
     },
     {
@@ -3448,23 +3537,6 @@
       },
       "streams": [],
       "id": "evt_52f36577334b",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "SC Delhi Vs Churchill Brothers",
-      "eventInfo": {
-        "teamA": "SC Delhi",
-        "teamB": "Churchill Brothers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/331840/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/40078/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "20/12/2026 05:30:00 PM"
-      },
-      "streams": [],
-      "id": "evt_51ea28209d71",
       "isHot": false
     },
     {
