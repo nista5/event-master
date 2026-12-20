@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:40:31 AM 21-12-2026",
+  "last_update_time": "02:50:18 AM 21-12-2026",
   "total_matches": 278,
-  "live_match": 42,
-  "upcoming_match": 182,
-  "ended_match": 54,
+  "live_match": 44,
+  "upcoming_match": 179,
+  "ended_match": 55,
   "matches": [
     {
       "status": "LIVE",
@@ -291,6 +291,12 @@
           "drm_key": "4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c"
         },
         {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
           "channel_name": "Server - 1",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
@@ -344,38 +350,10 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
-        },
-        {
-          "channel_name": "Tapmad - (bd)",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-          "referer": "https://www.tapmad.com/",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
       "id": "evt_a24546aafaf7"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Estrela Amadora vs Marítimo",
-      "eventInfo": {
-        "teamA": "Estrela Amadora",
-        "teamB": "Marítimo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3007/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "21/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.50/hls/I666Q.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c5583355c6fd"
     },
     {
       "status": "LIVE",
@@ -603,6 +581,28 @@
       ],
       "isHot": false,
       "id": "evt_3d6ed0d1d20c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Cardinals vs Jet",
+      "eventInfo": {
+        "teamA": "Cardinals",
+        "teamB": "Jets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 03:05:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ed149724d900"
     },
     {
       "status": "LIVE",
@@ -878,6 +878,52 @@
       ],
       "isHot": false,
       "id": "evt_edbd3fd23a20"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Raiders vs Bronco",
+      "eventInfo": {
+        "teamA": "Raiders",
+        "teamB": "Broncos",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4418/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 03:25:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN 1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_10e7b10445d0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Rams vs Cowboy",
+      "eventInfo": {
+        "teamA": "Rams",
+        "teamB": "Cowboys",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4387/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4392/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 03:25:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SporTV 2 BR",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d7a4a4efe1d0"
     },
     {
       "status": "LIVE",
@@ -2126,28 +2172,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Cardinals vs Jet",
-      "eventInfo": {
-        "teamA": "Cardinals",
-        "teamB": "Jets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 03:05:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ed149724d900"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Basketball",
       "event_name": "Cavaliers vs Jazz",
       "eventInfo": {
@@ -2415,52 +2439,6 @@
       ],
       "isHot": false,
       "id": "evt_b778dbfd6566"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Raiders vs Bronco",
-      "eventInfo": {
-        "teamA": "Raiders",
-        "teamB": "Broncos",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4418/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 03:25:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN 1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_10e7b10445d0"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Rams vs Cowboy",
-      "eventInfo": {
-        "teamA": "Rams",
-        "teamB": "Cowboys",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4387/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4392/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 03:25:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SporTV 2 BR",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
-          "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d7a4a4efe1d0"
     },
     {
       "status": "UPCOMING",
@@ -6085,6 +6063,28 @@
       ],
       "isHot": false,
       "id": "evt_d1ca08249045"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Estrela Amadora vs Marítimo",
+      "eventInfo": {
+        "teamA": "Estrela Amadora",
+        "teamB": "Marítimo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3035/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3007/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "21/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/I666Q.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c5583355c6fd"
     },
     {
       "status": "ENDED",
