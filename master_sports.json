@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:10:31 PM 20-12-2026",
+  "last_update_time": "05:20:21 PM 20-12-2026",
   "total_matches": 227,
-  "live_match": 13,
-  "upcoming_match": 204,
+  "live_match": 17,
+  "upcoming_match": 200,
   "ended_match": 10,
   "matches": [
     {
@@ -278,6 +278,50 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Aberdeen vs Celtic",
+      "eventInfo": {
+        "teamA": "Aberdeen",
+        "teamB": "Celtic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2355/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
+        "eventName": "Scottish Premiership",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "startTime": "20/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5e23086fe161"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Charlton vs Arsenal",
+      "eventInfo": {
+        "teamA": "Charlton",
+        "teamB": "Arsenal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/234203/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
+        "eventName": "Women's Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+        "startTime": "20/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_91a9399e2b4e"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Fiorentina vs Bologna",
       "eventInfo": {
         "teamA": "Fiorentina",
@@ -294,10 +338,10 @@
           "stream_url": "https://no_link.m3u8"
         },
         {
-          "channel_name": "Bein Sports - AQ",
+          "channel_name": "beIN ENGLISH - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "Server - 1",
@@ -384,6 +428,28 @@
       ],
       "isHot": false,
       "id": "evt_13d3cb1010ed"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Man City vs Everton",
+      "eventInfo": {
+        "teamA": "Man City",
+        "teamB": "Everton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/142658/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36704/image",
+        "eventName": "Women's Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+        "startTime": "20/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8947a1dfdd11"
     },
     {
       "status": "LIVE",
@@ -523,6 +589,52 @@
       ],
       "isHot": false,
       "id": "evt_bc187f407dc9"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "SC Delhi Vs Churchill Brothers",
+      "eventInfo": {
+        "teamA": "SC Delhi",
+        "teamB": "Churchill Brothers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/331840/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/40078/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "20/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "sonyliv - (eng)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv - (hin)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-20.flv?auth_key=3000001797758730-0-0-003231d33386e63f56345a88cf1f16e6",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.50/hls/QNNNAAQQQQQAAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_51ea28209d71",
+      "isHot": false
     },
     {
       "status": "LIVE",
@@ -885,28 +997,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Aberdeen vs Celtic",
-      "eventInfo": {
-        "teamA": "Aberdeen",
-        "teamB": "Celtic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2355/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
-        "eventName": "Scottish Premiership",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "20/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5e23086fe161"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Al-Nassr vs Al-Kholood",
       "eventInfo": {
         "teamA": "Al-Nassr",
@@ -1167,28 +1257,6 @@
       ],
       "isHot": false,
       "id": "evt_4537bf5fa00d"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Charlton vs Arsenal",
-      "eventInfo": {
-        "teamA": "Charlton",
-        "teamB": "Arsenal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/234203/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
-        "eventName": "Women's Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "20/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_91a9399e2b4e"
     },
     {
       "status": "UPCOMING",
@@ -1497,28 +1565,6 @@
       ],
       "isHot": false,
       "id": "evt_0a4dd51792ca"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Man City vs Everton",
-      "eventInfo": {
-        "teamA": "Man City",
-        "teamB": "Everton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/142658/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/36704/image",
-        "eventName": "Women's Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "20/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8947a1dfdd11"
     },
     {
       "status": "UPCOMING",
@@ -3441,52 +3487,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_34f3c7f104fc"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "SC Delhi Vs Churchill Brothers",
-      "eventInfo": {
-        "teamA": "SC Delhi",
-        "teamB": "Churchill Brothers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/331840/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/40078/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "20/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "sonyliv - (eng)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "sonyliv - (hin)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel20.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-20.flv?auth_key=3000001797758730-0-0-003231d33386e63f56345a88cf1f16e6",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 3",
-          "stream_url": "http://193.47.62.50/hls/QNNNAAQQQQQAAAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_51ea28209d71",
-      "isHot": false
     },
     {
       "status": "UPCOMING",
