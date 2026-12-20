@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:40:19 PM 20-12-2026",
+  "last_update_time": "01:50:17 PM 20-12-2026",
   "total_matches": 226,
-  "live_match": 4,
-  "upcoming_match": 214,
+  "live_match": 6,
+  "upcoming_match": 212,
   "ended_match": 8,
   "matches": [
     {
@@ -145,6 +145,51 @@
     {
       "status": "LIVE",
       "Category": "Cricket",
+      "event_name": "IND-U19 vs SL-U19",
+      "eventInfo": {
+        "teamA": "IND-U19",
+        "teamB": "SL-U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+        "eventName": "Women's U19 Asia Cup",
+        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "startTime": "20/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+          "drm_key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+        },
+        {
+          "channel_name": "STARZPLAY FHD",
+          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "drm_key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+        },
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://spchx.bondsplive.site/167590/logosp.webp"
+        },
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+          "drm_key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+        },
+        {
+          "channel_name": "SonyLiv (Asia)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_72d77d0aee7e"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
       "event_name": "SA vs ENG",
       "eventInfo": {
         "teamA": "SA",
@@ -251,10 +296,59 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985"
+        },
+        {
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7"
+        },
+        {
+          "channel_name": "willow - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7"
         }
       ],
       "isHot": false,
       "id": "evt_aba3c098b322"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "SCO vs HUR",
+      "eventInfo": {
+        "teamA": "SCO",
+        "teamB": "HUR",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "20/12/2026 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "ptv sports hd",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/720p.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        },
+        {
+          "channel_name": "PTV SPORTS - aq",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "TEN SPORTS - AQ",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ed72be2cd888"
     },
     {
       "status": "LIVE",
@@ -483,51 +577,6 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
-      "event_name": "IND-U19 vs SL-U19",
-      "eventInfo": {
-        "teamA": "IND-U19",
-        "teamB": "SL-U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-        "eventName": "Women's U19 Asia Cup",
-        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-        "startTime": "20/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
-          "drm_key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
-        },
-        {
-          "channel_name": "STARZPLAY FHD",
-          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "drm_key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-        },
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://spchx.bondsplive.site/167590/logosp.webp"
-        },
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
-          "drm_key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
-        },
-        {
-          "channel_name": "SonyLiv (Asia)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_72d77d0aee7e"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
       "event_name": "NZ-W vs BAN-W",
       "eventInfo": {
         "teamA": "NZ-W",
@@ -606,28 +655,6 @@
       ],
       "isHot": false,
       "id": "evt_7c817289befc"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "SCO vs HUR",
-      "eventInfo": {
-        "teamA": "SCO",
-        "teamB": "HUR",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "20/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ed72be2cd888"
     },
     {
       "status": "UPCOMING",
