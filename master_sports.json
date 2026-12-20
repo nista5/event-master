@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:25 AM 21-12-2026",
-  "total_matches": 278,
+  "last_update_time": "04:10:20 AM 21-12-2026",
+  "total_matches": 270,
   "live_match": 34,
   "upcoming_match": 170,
-  "ended_match": 74,
+  "ended_match": 66,
   "matches": [
     {
       "status": "LIVE",
@@ -1040,6 +1040,12 @@
         "startTime": "21/12/2026 04:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "low quality",
+          "stream_url": "http://193.47.62.50/hls/cacaca.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
         {
           "channel_name": "Server - 2",
           "stream_url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
@@ -6883,142 +6889,6 @@
       ],
       "isHot": false,
       "id": "evt_d79eb5dc07d1"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "New York Giants vs Cleveland Browns",
-      "eventInfo": {
-        "teamA": "New York Giants",
-        "teamB": "Cleveland Browns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4417/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22791",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Tennessee Titans vs Indianapolis Colts",
-      "eventInfo": {
-        "teamA": "Tennessee Titans",
-        "teamB": "Indianapolis Colts",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4421/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22795",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Tampa Bay Buccaneers vs New Orleans Saints",
-      "eventInfo": {
-        "teamA": "Tampa Bay Buccaneers",
-        "teamB": "New Orleans Saints",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4425/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22792",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Houston Texans vs Jacksonville Jaguars",
-      "eventInfo": {
-        "teamA": "Houston Texans",
-        "teamB": "Jacksonville Jaguars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22793",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Washington Commanders vs Atlanta Falcons",
-      "eventInfo": {
-        "teamA": "Washington Commanders",
-        "teamB": "Atlanta Falcons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4432/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22794",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Pittsburgh Steelers vs Baltimore Ravens",
-      "eventInfo": {
-        "teamA": "Pittsburgh Steelers",
-        "teamB": "Baltimore Ravens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22788",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Green Bay Packers vs Miami Dolphins",
-      "eventInfo": {
-        "teamA": "Green Bay Packers",
-        "teamB": "Miami Dolphins",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4420/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22789",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Carolina Panthers vs Cincinnati Bengals",
-      "eventInfo": {
-        "teamA": "Carolina Panthers",
-        "teamB": "Cincinnati Bengals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22790",
-      "isHot": false
     }
   ]
 }
