@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:50:37 AM 20-12-2026",
+  "last_update_time": "07:00:27 AM 20-12-2026",
   "total_matches": 242,
-  "live_match": 15,
-  "upcoming_match": 160,
+  "live_match": 16,
+  "upcoming_match": 159,
   "ended_match": 67,
   "matches": [
     {
@@ -501,6 +501,29 @@
         }
       ],
       "id": "evt_22743",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Dallas Mavericks vs Chicago Bulls",
+      "eventInfo": {
+        "teamA": "Dallas Mavericks",
+        "teamB": "Chicago Bulls",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "20/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_22744",
       "isHot": false
     },
     {
@@ -3812,23 +3835,6 @@
       },
       "streams": [],
       "id": "evt_fc28dba5dd1f",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Dallas Mavericks vs Chicago Bulls",
-      "eventInfo": {
-        "teamA": "Dallas Mavericks",
-        "teamB": "Chicago Bulls",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "20/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22744",
       "isHot": false
     },
     {
