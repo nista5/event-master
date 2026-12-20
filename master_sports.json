@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:20:29 AM 21-12-2026",
+  "last_update_time": "02:30:21 AM 21-12-2026",
   "total_matches": 278,
-  "live_match": 40,
-  "upcoming_match": 184,
+  "live_match": 42,
+  "upcoming_match": 182,
   "ended_match": 54,
   "matches": [
     {
@@ -271,7 +271,9 @@
         },
         {
           "channel_name": "HD QUALITY",
-          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565676_gqzm.m3u8"
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565676_gqzm.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "LOW QUALITY",
@@ -280,7 +282,8 @@
         {
           "channel_name": "DAZN Multi Commentary",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/so0cjrak5o/out/v1/be81f8641b4f4d32bc5479c48b29d963/cenc.mpd",
-          "drm_key": "4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c"
+          "drm_key": "4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "DAZN SPORTS - AQ",
@@ -1184,6 +1187,42 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Santa Clara Vs Vitória Guimarães",
+      "eventInfo": {
+        "teamA": "Santa Clara",
+        "teamB": "Vitória Guimarães",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3009/image",
+        "eventName": "Liga Portugal",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
+        "startTime": "21/12/2026 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live200.kravonstreamdelivery.com/live/channel23.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-23.flv?auth_key=3000001797794661-0-0-80617bcfa50db785e643fe6086992ef3",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.48/hls/UYYYAAAQQAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_3ed3dae978f4",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "NFL Redzone",
       "eventInfo": {
         "teamA": "NFL Redzone",
@@ -1623,6 +1662,23 @@
         }
       ],
       "id": "evt_22800",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Toronto Raptors vs Houston Rockets",
+      "eventInfo": {
+        "teamA": "Toronto Raptors",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 02:30:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22801",
       "isHot": false
     },
     {
@@ -3099,23 +3155,6 @@
       },
       "streams": [],
       "id": "evt_c80f9aed1183",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Santa Clara Vs Vitória Guimarães",
-      "eventInfo": {
-        "teamA": "Santa Clara",
-        "teamB": "Vitória Guimarães",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3009/image",
-        "eventName": "Liga Portugal",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
-        "startTime": "21/12/2026 02:30:00 AM"
-      },
-      "streams": [],
-      "id": "evt_3ed3dae978f4",
       "isHot": false
     },
     {
@@ -5139,23 +5178,6 @@
       },
       "streams": [],
       "id": "evt_7e06ff1bc2dd",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Toronto Raptors vs Houston Rockets",
-      "eventInfo": {
-        "teamA": "Toronto Raptors",
-        "teamB": "Houston Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 02:30:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22801",
       "isHot": false
     },
     {
