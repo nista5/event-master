@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:10:18 AM 20-12-2026",
+  "last_update_time": "07:20:35 AM 20-12-2026",
   "total_matches": 242,
-  "live_match": 15,
-  "upcoming_match": 159,
-  "ended_match": 68,
+  "live_match": 16,
+  "upcoming_match": 156,
+  "ended_match": 70,
   "matches": [
     {
       "status": "LIVE",
@@ -24,8 +24,7 @@
         {
           "channel_name": "WILLOW FHD",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "drm_key": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          "drm_key": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "channel_name": "TNT SPORTS FHD",
@@ -44,6 +43,12 @@
           "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "referer": "https://www.tapmad.com/",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
         },
         {
           "channel_name": "PTV SPORTS HD",
@@ -70,8 +75,7 @@
         {
           "channel_name": "WILLOW ALT",
           "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "drm_key": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          "drm_key": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "channel_name": "WILLOW - AQ",
@@ -125,6 +129,12 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9esanr5aqi/out/v1/b6a5828a55834fca832998562a619810/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "6b360918eed29645389669cf6ffc5605:5deeaa7960d3eb6f47f7d798ffdd0a52"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
         }
       ],
       "isHot": false,
@@ -200,28 +210,6 @@
       ],
       "isHot": false,
       "id": "evt_760de934a3c6"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Ferris State Bulldogs vs Harding Bison",
-      "eventInfo": {
-        "teamA": "Ferris State Bulldogs",
-        "teamB": "Harding Bisons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/453697/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/453649/image",
-        "eventName": "NCAA Division II National Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19690/image/dark",
-        "startTime": "20/12/2026 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6803927b3f44"
     },
     {
       "status": "LIVE",
@@ -368,25 +356,25 @@
     },
     {
       "status": "LIVE",
-      "Category": "American football",
-      "event_name": "South Dakota State vs South Dakota",
+      "Category": "Basketball",
+      "event_name": "Nuggets vs Laker",
       "eventInfo": {
-        "teamA": "South Dakota State",
-        "teamB": "South Dakota",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/85213/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/296519/image",
-        "eventName": "NCAA Division FCS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32200/image/dark",
-        "startTime": "20/12/2026 03:00:00 AM"
+        "teamA": "Nuggets",
+        "teamB": "Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "20/12/2026 08:00:00 AM"
       },
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "stream_url": "https://no_link.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_e9e6024f4e59"
+      "id": "evt_69596efc4fdb"
     },
     {
       "status": "LIVE",
@@ -423,6 +411,44 @@
     },
     {
       "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Buffalo Bills Vs Chicago Bears",
+      "eventInfo": {
+        "teamA": "Buffalo Bills",
+        "teamB": "Chicago Bears",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "20/12/2026 07:20:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS 1 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 3 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "SKY SPORTS MIX - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f6ae22efe930"
+    },
+    {
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Charlotte Hornets vs Portland Trail Blazers",
       "eventInfo": {
@@ -437,8 +463,21 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62971/load-playlist?&.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/62971?ad=111"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.55/hls/ssss.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LiveZoneTV NBA",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/81ec3b12-25e6-4e20-97bd-5d8bcf3e9747/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "id": "evt_22742",
@@ -460,8 +499,21 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62992/load-playlist?&.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/62992?ad=111"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/ssssAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LiveZoneTV NBA",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a053ea66-3e26-4112-87b1-01ec282810cf/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "id": "evt_22743",
@@ -483,11 +535,60 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/300c5933-229e-4506-9935-677d7ae4c1c1/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.55/hls/ssssA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "id": "evt_22744",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Buffalo Bills vs Chicago Bears",
+      "eventInfo": {
+        "teamA": "Buffalo Bills",
+        "teamB": "Chicago Bears",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "20/12/2026 07:20:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS 1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 3 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "SKY SPORTS MIX FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        }
+      ],
+      "id": "evt_22675",
       "isHot": false
     },
     {
@@ -1522,28 +1623,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Nuggets vs Laker",
-      "eventInfo": {
-        "teamA": "Nuggets",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "20/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_69596efc4fdb"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "One Friday Fights vs One Friday Fight",
       "eventInfo": {
@@ -1703,23 +1782,6 @@
       ],
       "isHot": false,
       "id": "evt_8f5061725661"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Buffalo Bills Vs Chicago Bears",
-      "eventInfo": {
-        "teamA": "Buffalo Bills",
-        "teamB": "Chicago Bears",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "20/12/2026 07:20:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_f6ae22efe930"
     },
     {
       "status": "UPCOMING",
@@ -3799,23 +3861,6 @@
       },
       "streams": [],
       "id": "evt_fc28dba5dd1f",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Buffalo Bills vs Chicago Bears",
-      "eventInfo": {
-        "teamA": "Buffalo Bills",
-        "teamB": "Chicago Bears",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "20/12/2026 07:20:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22675",
       "isHot": false
     },
     {
@@ -6060,6 +6105,28 @@
     {
       "status": "ENDED",
       "Category": "American football",
+      "event_name": "Ferris State Bulldogs vs Harding Bison",
+      "eventInfo": {
+        "teamA": "Ferris State Bulldogs",
+        "teamB": "Harding Bisons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/453697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/453649/image",
+        "eventName": "NCAA Division II National Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19690/image/dark",
+        "startTime": "20/12/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6803927b3f44"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
       "event_name": "NFL vs NFL",
       "eventInfo": {
         "teamA": "NFL",
@@ -6118,6 +6185,28 @@
       ],
       "isHot": false,
       "id": "evt_fee377b267c9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "South Dakota State vs South Dakota",
+      "eventInfo": {
+        "teamA": "South Dakota State",
+        "teamB": "South Dakota",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/85213/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/296519/image",
+        "eventName": "NCAA Division FCS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32200/image/dark",
+        "startTime": "20/12/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e9e6024f4e59"
     },
     {
       "status": "ENDED",
