@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:10:20 AM 21-12-2026",
-  "total_matches": 258,
-  "live_match": 21,
-  "upcoming_match": 156,
-  "ended_match": 81,
+  "last_update_time": "07:20:19 AM 21-12-2026",
+  "total_matches": 253,
+  "live_match": 22,
+  "upcoming_match": 154,
+  "ended_match": 77,
   "matches": [
     {
       "status": "LIVE",
@@ -259,40 +259,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Cardinals vs Jet",
-      "eventInfo": {
-        "teamA": "Cardinals",
-        "teamB": "Jets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 03:05:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NFL FHD",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
-        },
-        {
-          "channel_name": "NFL HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63097/load-playlist"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
-        },
-        {
-          "channel_name": "NFL (S-2)",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63098/load-playlist"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ed149724d900"
-    },
-    {
-      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Cavaliers vs Jazz",
       "eventInfo": {
@@ -532,6 +498,54 @@
       ],
       "isHot": false,
       "id": "evt_a6622e1b190c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Minnesota Vikings Vs Detroit Lions",
+      "eventInfo": {
+        "teamA": "Minnesota Vikings",
+        "teamB": "Detroit Lions",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 07:20:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS 1 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 3 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN SPORTS 4 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "SporTV BR - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
+        },
+        {
+          "channel_name": "SKY TOP EVENT - AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9a4b2d8f75ea"
     },
     {
       "status": "LIVE",
@@ -806,6 +820,60 @@
         }
       ],
       "id": "evt_22808",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Minnesota Vikings vs Detroit Lions",
+      "eventInfo": {
+        "teamA": "Minnesota Vikings",
+        "teamB": "Detroit Lions",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 07:20:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS 1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 3 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN SPORTS 4 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "SporTV BR FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
+        },
+        {
+          "channel_name": "SKY TOP EVENT FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        }
+      ],
+      "id": "evt_22799",
       "isHot": false
     },
     {
@@ -1359,23 +1427,6 @@
       ],
       "isHot": false,
       "id": "evt_8f5061725661"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Minnesota Vikings Vs Detroit Lions",
-      "eventInfo": {
-        "teamA": "Minnesota Vikings",
-        "teamB": "Detroit Lions",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 07:20:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_9a4b2d8f75ea"
     },
     {
       "status": "UPCOMING",
@@ -3825,23 +3876,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Minnesota Vikings vs Detroit Lions",
-      "eventInfo": {
-        "teamA": "Minnesota Vikings",
-        "teamB": "Detroit Lions",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 07:20:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22799",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Basketball",
       "event_name": "Los Angeles Clippers vs Indiana Pacers",
       "eventInfo": {
@@ -5853,6 +5887,40 @@
     {
       "status": "ENDED",
       "Category": "American football",
+      "event_name": "Cardinals vs Jet",
+      "eventInfo": {
+        "teamA": "Cardinals",
+        "teamB": "Jets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 03:05:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NFL FHD",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
+        },
+        {
+          "channel_name": "NFL HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63097/load-playlist"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
+        },
+        {
+          "channel_name": "NFL (S-2)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63098/load-playlist"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ed149724d900"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
       "event_name": "Commanders vs Falcon",
       "eventInfo": {
         "teamA": "Commanders",
@@ -6294,69 +6362,6 @@
     },
     {
       "status": "ENDED",
-      "Category": "American football",
-      "event_name": "Arizona Cardinals Vs New York Jets",
-      "eventInfo": {
-        "teamA": "Arizona Cardinals",
-        "teamB": "New York Jets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 03:05:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_ab788b22d7d0"
-    },
-    {
-      "status": "ENDED",
-      "Category": "American football",
-      "event_name": "Las Vegas Raiders Vs Denver Broncos",
-      "eventInfo": {
-        "teamA": "Las Vegas Raiders",
-        "teamB": "Denver Broncos",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4418/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 03:25:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1b264f695639"
-    },
-    {
-      "status": "ENDED",
-      "Category": "American football",
-      "event_name": "Los Angeles Rams Vs Dallas Cowboys",
-      "eventInfo": {
-        "teamA": "Los Angeles Rams",
-        "teamB": "Dallas Cowboys",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4387/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4392/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 03:25:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SporTV BR - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
-          "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5a29e991c3db"
-    },
-    {
-      "status": "ENDED",
       "Category": "Football",
       "event_name": "Los Angeles Rams vs Dallas Cowboys",
       "eventInfo": {
@@ -6387,40 +6392,6 @@
       },
       "streams": [],
       "id": "evt_22798",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Arizona Cardinals vs New York Jets",
-      "eventInfo": {
-        "teamA": "Arizona Cardinals",
-        "teamB": "New York Jets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 03:05:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22796",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "NFL Redzone",
-      "eventInfo": {
-        "teamA": "NFL Redzone",
-        "teamB": "NFL Redzone",
-        "teamAFlag": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-        "teamBFlag": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-        "eventName": "NFL Redzone",
-        "event_logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-        "startTime": "20/12/2026 11:55:41 PM"
-      },
-      "streams": [],
-      "id": "evt_4195",
       "isHot": false
     }
   ]
