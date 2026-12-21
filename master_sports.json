@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:10:20 AM 21-12-2026",
+  "last_update_time": "09:20:19 AM 21-12-2026",
   "total_matches": 245,
-  "live_match": 14,
+  "live_match": 12,
   "upcoming_match": 152,
-  "ended_match": 79,
+  "ended_match": 81,
   "matches": [
     {
       "status": "LIVE",
@@ -285,58 +285,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Hawks vs Thunder",
-      "eventInfo": {
-        "teamA": "Hawks",
-        "teamB": "Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63124/load-playlist"
-        },
-        {
-          "channel_name": "NBA (S-2)",
-          "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qEHt6jTQS7p.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ca2370e63e56"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Pelicans vs Spur",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Spurs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63123/load-playlist"
-        },
-        {
-          "channel_name": "NBA (S-2)",
-          "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qDoJrRDfX8A.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b778dbfd6566"
     },
     {
       "status": "LIVE",
@@ -5761,6 +5709,32 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
+      "event_name": "Hawks vs Thunder",
+      "eventInfo": {
+        "teamA": "Hawks",
+        "teamB": "Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63124/load-playlist"
+        },
+        {
+          "channel_name": "NBA (S-2)",
+          "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qEHt6jTQS7p.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ca2370e63e56"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
       "event_name": "Heat vs King",
       "eventInfo": {
         "teamA": "Heat",
@@ -5939,6 +5913,32 @@
       ],
       "isHot": false,
       "id": "evt_edbd3fd23a20"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Pelicans vs Spur",
+      "eventInfo": {
+        "teamA": "Pelicans",
+        "teamB": "Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63123/load-playlist"
+        },
+        {
+          "channel_name": "NBA (S-2)",
+          "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qDoJrRDfX8A.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b778dbfd6566"
     },
     {
       "status": "ENDED",
