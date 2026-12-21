@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:50:19 PM 21-12-2026",
+  "last_update_time": "08:00:29 PM 21-12-2026",
   "total_matches": 185,
-  "live_match": 2,
-  "upcoming_match": 172,
+  "live_match": 3,
+  "upcoming_match": 171,
   "ended_match": 11,
   "matches": [
     {
@@ -26,6 +26,12 @@
           "stream_url": "http://193.47.62.50/hls/YFFFAAAQQQA.m3u8"
         },
         {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
           "channel_name": "SonyLiv (ENG)",
           "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8"
         },
@@ -36,6 +42,18 @@
         {
           "channel_name": "SonyLiv (MAL)",
           "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8"
+        },
+        {
+          "channel_name": "SonyLiv (ENG)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive2112/ENG/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+          "referer": "https://www.sonyliv.com/"
+        },
+        {
+          "channel_name": "SonyLiv (HIN)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/footlive2112/HIN/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+          "referer": "https://www.sonyliv.com/"
         }
       ],
       "isHot": false,
@@ -72,6 +90,52 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Mumbai City Vs Inter Kashi",
+      "eventInfo": {
+        "teamA": "Mumbai City",
+        "teamB": "Inter Kashi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174600/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/494686/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "21/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "sonyliv - (eng)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797903022~acl=/*~id=23653039103982245952703516200402~hmac=31e6a0e6bdc5cf1d767dec6f1e667fed7ad3b7a7f9bc0a02efc82a6fbb02b90c",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv - (hin)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797903022~acl=/*~id=23653039103982245952703516200402~hmac=31e6a0e6bdc5cf1d767dec6f1e667fed7ad3b7a7f9bc0a02efc82a6fbb02b90c",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797859400-0-0-3b117a4481b31059dd922e4ee77907e9",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_c80f9aed1183",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -1155,23 +1219,6 @@
       },
       "streams": [],
       "id": "evt_34030d8a6146",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Mumbai City Vs Inter Kashi",
-      "eventInfo": {
-        "teamA": "Mumbai City",
-        "teamB": "Inter Kashi",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174600/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/494686/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "21/12/2026 08:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_c80f9aed1183",
       "isHot": false
     },
     {
