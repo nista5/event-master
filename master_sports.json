@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:10:19 AM 21-12-2026",
+  "last_update_time": "06:20:38 AM 21-12-2026",
   "total_matches": 259,
-  "live_match": 24,
-  "upcoming_match": 161,
-  "ended_match": 74,
+  "live_match": 23,
+  "upcoming_match": 159,
+  "ended_match": 77,
   "matches": [
     {
       "status": "LIVE",
@@ -214,6 +214,23 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Bucks vs Warrior",
+      "eventInfo": {
+        "teamA": "Bucks",
+        "teamB": "Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_10b360b51a14"
+    },
+    {
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Cardinals vs Jet",
       "eventInfo": {
@@ -270,6 +287,23 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Celtics vs Piston",
+      "eventInfo": {
+        "teamA": "Celtics",
+        "teamB": "Pistons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_d59204b9e140"
+    },
+    {
+      "status": "LIVE",
       "Category": "Others",
       "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
       "eventInfo": {
@@ -299,36 +333,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Grizzlies vs Sun",
-      "eventInfo": {
-        "teamA": "Grizzlies",
-        "teamB": "Suns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
-        },
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63100/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.48/hls/UYYYAAAQQA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8d8c5942aa40"
     },
     {
       "status": "LIVE",
@@ -579,96 +583,6 @@
         }
       ],
       "id": "evt_9fff448f3471",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "NFL Redzone",
-      "eventInfo": {
-        "teamA": "NFL Redzone",
-        "teamB": "NFL Redzone",
-        "teamAFlag": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-        "teamBFlag": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-        "eventName": "NFL Redzone",
-        "event_logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
-        "startTime": "20/12/2026 11:55:41 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "REDZONE FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
-        },
-        {
-          "channel_name": "NFL RedZone HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63031/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63033/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63067/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/HH888AAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "RedZone - Week 15",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3vcrspaelo/out/v1/4b0ab5d8d6574e47b578f1d4e97ec096/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "1e12b6e197572af405ba509abcb5d8c2:35010e0ac1e09b1dccbd343820e84079"
-        },
-        {
-          "channel_name": "LiveZoneTV NFL",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63032/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "id": "evt_4195",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Arizona Cardinals vs New York Jets",
-      "eventInfo": {
-        "teamA": "Arizona Cardinals",
-        "teamB": "New York Jets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "21/12/2026 03:05:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63097/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LiveZoneTV NFL",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63098/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "id": "evt_22796",
       "isHot": false
     },
     {
@@ -1093,40 +1007,6 @@
       ],
       "isHot": false,
       "id": "evt_7f6b9e2ee244"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Bucks vs Warrior",
-      "eventInfo": {
-        "teamA": "Bucks",
-        "teamB": "Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_10b360b51a14"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Celtics vs Piston",
-      "eventInfo": {
-        "teamA": "Celtics",
-        "teamB": "Pistons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_d59204b9e140"
     },
     {
       "status": "UPCOMING",
@@ -6095,6 +5975,36 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
+      "event_name": "Grizzlies vs Sun",
+      "eventInfo": {
+        "teamA": "Grizzlies",
+        "teamB": "Suns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63100/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.48/hls/UYYYAAAQQA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8d8c5942aa40"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
       "event_name": "Nets vs Wizard",
       "eventInfo": {
         "teamA": "Nets",
@@ -6405,6 +6315,40 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Arizona Cardinals vs New York Jets",
+      "eventInfo": {
+        "teamA": "Arizona Cardinals",
+        "teamB": "New York Jets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 03:05:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22796",
+      "isHot": false
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "NFL Redzone",
+      "eventInfo": {
+        "teamA": "NFL Redzone",
+        "teamB": "NFL Redzone",
+        "teamAFlag": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+        "teamBFlag": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+        "eventName": "NFL Redzone",
+        "event_logo": "https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png",
+        "startTime": "20/12/2026 11:55:41 PM"
+      },
+      "streams": [],
+      "id": "evt_4195",
+      "isHot": false
     },
     {
       "status": "ENDED",
