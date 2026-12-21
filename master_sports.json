@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:10:18 AM 21-12-2026",
-  "total_matches": 250,
-  "live_match": 17,
-  "upcoming_match": 154,
-  "ended_match": 79,
+  "last_update_time": "08:20:18 AM 21-12-2026",
+  "total_matches": 249,
+  "live_match": 15,
+  "upcoming_match": 153,
+  "ended_match": 81,
   "matches": [
     {
       "status": "LIVE",
@@ -172,7 +172,7 @@
           "channel_name": "TNT SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
           "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "SonyLiv (Asia)",
@@ -206,31 +206,14 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "21/12/2026 07:00:00 AM"
       },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_10b360b51a14"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Cavaliers vs Jazz",
-      "eventInfo": {
-        "teamA": "Cavaliers",
-        "teamB": "Jazz",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 05:00:00 AM"
-      },
       "streams": [
         {
           "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63119/load-playlist"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63128/load-playlist"
         }
       ],
       "isHot": false,
-      "id": "evt_36e4e9a1af67"
+      "id": "evt_10b360b51a14"
     },
     {
       "status": "LIVE",
@@ -245,9 +228,31 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "21/12/2026 07:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63127/load-playlist"
+        }
+      ],
       "isHot": false,
       "id": "evt_d59204b9e140"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Clippers vs Pacer",
+      "eventInfo": {
+        "teamA": "Clippers",
+        "teamB": "Pacers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 09:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_468a1d4703fc"
     },
     {
       "status": "LIVE",
@@ -294,36 +299,18 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "21/12/2026 06:00:00 AM"
       },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_ca2370e63e56"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Heat vs King",
-      "eventInfo": {
-        "teamA": "Heat",
-        "teamB": "Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 05:00:00 AM"
-      },
       "streams": [
         {
-          "channel_name": "NOVA SPORTS FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63124/load-playlist"
         },
         {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63115/load-playlist.m3u8"
+          "channel_name": "NBA (S-2)",
+          "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qEHt6jTQS7p.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_d43ab1143537"
+      "id": "evt_ca2370e63e56"
     },
     {
       "status": "LIVE",
@@ -338,7 +325,16 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "21/12/2026 06:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63123/load-playlist"
+        },
+        {
+          "channel_name": "NBA (S-2)",
+          "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qDoJrRDfX8A.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_b778dbfd6566"
     },
@@ -437,71 +433,6 @@
       ],
       "isHot": false,
       "id": "evt_9a4b2d8f75ea"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Boca Juniors Legends Vs Tevez's Friends",
-      "eventInfo": {
-        "teamA": "Boca Juniors Legends",
-        "teamB": "Tevez's Friends",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3202/image",
-        "teamBFlag": "https://sportshype.xyz/sportshype/uploads/20261220_150454_f95ee99c.jpg",
-        "eventName": "Carlos Tevez Farewell Match",
-        "event_logo": "",
-        "startTime": "21/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "BD Server - hd",
-          "stream_url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797801596-0-0-4f144ce989230652bc64466fc9ce485f",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "BD Server - hd",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "BD Server - hd 2",
-          "stream_url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797808805-0-0-7b219202a8b0133edb3e708be166120b",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 3",
-          "stream_url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797798039-0-0-84fa190b62c2dfd89c058804074e5776",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://scontent.fdac24-2.fna.fbcdn.net/hvideo-prn-ldc/_nc_cat-109/_nc_sr_t-4/v/rAbZDPlLa7SXC2WWmHqZtD5GxSfs9Zqg5OIVhBgpAss874A/_nc_ohc-B6OzWxnoxo4Q7kNvwH82zAz/live-dash/dash-abr-ibr-audio/1610805007751549.mpd?_nc_eui2=AeFoIeOo8A2DPzc7QxCGFGWhRtjPEoK3BhpG2M8SgrcGGkNYPlh1DViSbVVF8yoZ-xaHIvqGHdS5L2ysO8Me9IO0&_nc_map=urlgen_bucketless&_nc_zt=28&ccb=2-4&ms=m_CTPA&sc_t=1&oh=00_AQXCGibkMO473_rp50_mpl1GpBq4dIYmx5k1o4NmLMS0iw&oe=6B2A323D",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "http://193.47.62.50/hls/cacaca.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "ESPN DEPORTES - AQ",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "id": "evt_9fff448f3471",
-      "isHot": false
     },
     {
       "status": "LIVE",
@@ -946,23 +877,6 @@
       ],
       "isHot": false,
       "id": "evt_7f6b9e2ee244"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Clippers vs Pacer",
-      "eventInfo": {
-        "teamA": "Clippers",
-        "teamB": "Pacers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 09:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_468a1d4703fc"
     },
     {
       "status": "UPCOMING",
@@ -5733,6 +5647,32 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Cavaliers vs Jazz",
+      "eventInfo": {
+        "teamA": "Cavaliers",
+        "teamB": "Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/24907e9d-f943-42d2-a5a5-c26cee2b0cea/master.m3u8"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63119/load-playlist"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_36e4e9a1af67"
+    },
+    {
+      "status": "ENDED",
       "Category": "American football",
       "event_name": "Commanders vs Falcon",
       "eventInfo": {
@@ -5858,6 +5798,33 @@
       ],
       "isHot": false,
       "id": "evt_8d8c5942aa40"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Heat vs King",
+      "eventInfo": {
+        "teamA": "Heat",
+        "teamB": "Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NOVA SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63115/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d43ab1143537"
     },
     {
       "status": "ENDED",
