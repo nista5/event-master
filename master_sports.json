@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:25 AM 21-12-2026",
-  "total_matches": 247,
+  "last_update_time": "09:10:20 AM 21-12-2026",
+  "total_matches": 245,
   "live_match": 14,
   "upcoming_match": 152,
-  "ended_match": 81,
+  "ended_match": 79,
   "matches": [
     {
       "status": "LIVE",
@@ -459,6 +459,12 @@
           "stream_url": "http://193.47.62.44/hls/ILLLA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LiveZoneTV NBA",
+          "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2q4QDgaEnF5p.m3u8?auth_key=1798159938-0-0-c6c77f6a19f5a0e1c5a97007c65011bb",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "id": "evt_22807",
@@ -487,6 +493,12 @@
         {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.44/hls/ILLL.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LiveZoneTV NBA",
+          "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qDm7NYjqbyG.m3u8?auth_key=1798159938-0-0-e76cabed14eef2a609936796c90d8f4a",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
@@ -563,8 +575,20 @@
       },
       "streams": [
         {
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63141/load-playlist?",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.41/hls/ILLLAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LiveZoneTV NBA",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/731eb3e9-ef69-4eae-93ef-321f23f36b06/master.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
@@ -6136,40 +6160,6 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "New Orleans Pelicans vs San Antonio Spurs",
-      "eventInfo": {
-        "teamA": "New Orleans Pelicans",
-        "teamB": "San Antonio Spurs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 06:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22805",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Atlanta Hawks vs Oklahoma City Thunder",
-      "eventInfo": {
-        "teamA": "Atlanta Hawks",
-        "teamB": "Oklahoma City Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 06:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22806",
-      "isHot": false
     }
   ]
 }
