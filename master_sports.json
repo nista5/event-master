@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:50:20 AM 21-12-2026",
+  "last_update_time": "09:00:25 AM 21-12-2026",
   "total_matches": 247,
-  "live_match": 13,
-  "upcoming_match": 153,
+  "live_match": 14,
+  "upcoming_match": 152,
   "ended_match": 81,
   "matches": [
     {
@@ -546,6 +546,30 @@
         }
       ],
       "id": "evt_22799",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Clippers vs Indiana Pacers",
+      "eventInfo": {
+        "teamA": "Los Angeles Clippers",
+        "teamB": "Indiana Pacers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/ILLLAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "id": "evt_22809",
       "isHot": false
     },
     {
@@ -3527,23 +3551,6 @@
       },
       "streams": [],
       "id": "evt_7e06ff1bc2dd",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Los Angeles Clippers vs Indiana Pacers",
-      "eventInfo": {
-        "teamA": "Los Angeles Clippers",
-        "teamB": "Indiana Pacers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 09:00:00 AM"
-      },
-      "streams": [],
-      "id": "evt_22809",
       "isHot": false
     },
     {
