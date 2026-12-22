@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:40:20 PM 22-12-2026",
-  "total_matches": 250,
-  "live_match": 19,
+  "last_update_time": "11:50:19 PM 22-12-2026",
+  "total_matches": 251,
+  "live_match": 17,
   "upcoming_match": 206,
-  "ended_match": 25,
+  "ended_match": 28,
   "matches": [
     {
       "status": "LIVE",
@@ -38,10 +38,6 @@
           "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         },
         {
-          "channel_name": "SERVER+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        },
-        {
           "channel_name": "A SPORTS HD",
           "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
         },
@@ -64,7 +60,6 @@
           "channel_name": "HOTSTAR (IND)",
           "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
           "referer": "https://www.hotstar.com/",
-          "drm_key": "b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
@@ -147,10 +142,6 @@
           "channel_name": "WILLOW2 FHD",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd",
           "drm_key": "3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436"
-        },
-        {
-          "channel_name": "SERVER+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
         },
         {
           "channel_name": "SD SERVER",
@@ -299,83 +290,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Adana 01 FK Vs Amedspor",
-      "eventInfo": {
-        "teamA": "Adana 01 FK",
-        "teamB": "Amedspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/485451/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/207011/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "22/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/CRRRAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "SportDigital FussBall",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_86196f6a0540"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Abu Qir Fertilizers SC Vs Wadi Degla",
-      "eventInfo": {
-        "teamA": "Abu Qir Fertilizers SC",
-        "teamB": "Wadi Degla",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/276648/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43568/image",
-        "eventName": "Egyptian Premier League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-        "startTime": "22/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM+ HD",
-          "stream_url": "http://193.47.62.55/hls/CRRRA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_26e15b117ddb"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Asyut Petroleum Vs El-Sharkia Enppi FC",
-      "eventInfo": {
-        "teamA": "Asyut Petroleum",
-        "teamB": "El-Sharkia Enppi FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/270807/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43564/image",
-        "eventName": "Egyptian Premier League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-        "startTime": "22/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM+ HD",
-          "stream_url": "http://193.47.62.55/hls/CRRRAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a9a4c9fd6a7f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Başakşehir FK Vs Bursaspor",
       "eventInfo": {
         "teamA": "Başakşehir FK",
@@ -446,6 +360,35 @@
       ],
       "isHot": false,
       "id": "evt_cea2711d4873"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Miami (Oh) Red Hawks Vs Delaware Blue Hens",
+      "eventInfo": {
+        "teamA": "Miami (Oh) Red Hawks",
+        "teamB": "Delaware Blue Hens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4311/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/46643/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "23/12/2026 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "ESPN DEPORTES+ FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_59238e020352"
     },
     {
       "status": "LIVE",
@@ -706,35 +649,6 @@
       ],
       "isHot": false,
       "id": "evt_1675810a6696"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Miami (Oh) Red Hawks Vs Delaware Blue Hens",
-      "eventInfo": {
-        "teamA": "Miami (Oh) Red Hawks",
-        "teamB": "Delaware Blue Hens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4311/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46643/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "23/12/2026 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "ESPN DEPORTES+ FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_59238e020352"
     },
     {
       "status": "UPCOMING",
@@ -1722,6 +1636,34 @@
       ],
       "isHot": false,
       "id": "evt_26e8afc62059"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "India Vs Sri Lanka",
+      "eventInfo": {
+        "teamA": "India",
+        "teamB": "Sri Lanka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "eventName": "T20 International",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+        "startTime": "24/12/2026 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.41/hls/WWWWWAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d2d0b434da41"
     },
     {
       "status": "UPCOMING",
@@ -2847,6 +2789,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "South Africa Women Vs India Women",
+      "eventInfo": {
+        "teamA": "South Africa Women",
+        "teamB": "India Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+        "eventName": "Twenty20 International Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+        "startTime": "26/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4860112723de"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "US Avellino 1912 Vs Juve Stabia",
       "eventInfo": {
@@ -3741,30 +3705,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "India Vs Sri Lanka",
-      "eventInfo": {
-        "teamA": "India",
-        "teamB": "Sri Lanka",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "eventName": "T20 International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
-        "startTime": "24/12/2026 07:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.41/hls/WWWWWAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "id": "evt_d2d0b434da41",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Burton Vs Sheffield Wed",
       "eventInfo": {
@@ -3778,23 +3718,6 @@
       },
       "streams": [],
       "id": "evt_20df24af2647",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "South Africa Women Vs India Women",
-      "eventInfo": {
-        "teamA": "South Africa Women",
-        "teamB": "India Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "eventName": "Women's T20 International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
-        "startTime": "26/12/2026 10:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_fc28dba5dd1f",
       "isHot": false
     },
     {
@@ -4118,6 +4041,23 @@
       },
       "streams": [],
       "id": "evt_67ecfb038483",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "South Africa Women Vs India Women",
+      "eventInfo": {
+        "teamA": "South Africa Women",
+        "teamB": "India Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "eventName": "Women's T20 International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
+        "startTime": "29/12/2026 10:00:00 PM"
+      },
+      "streams": [],
+      "id": "evt_fc28dba5dd1f",
       "isHot": false
     },
     {
@@ -5887,6 +5827,83 @@
       ],
       "isHot": false,
       "id": "evt_8b8e774bdacf"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Adana 01 FK Vs Amedspor",
+      "eventInfo": {
+        "teamA": "Adana 01 FK",
+        "teamB": "Amedspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/485451/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/207011/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "22/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/CRRRAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "SportDigital FussBall",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_86196f6a0540"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Abu Qir Fertilizers SC Vs Wadi Degla",
+      "eventInfo": {
+        "teamA": "Abu Qir Fertilizers SC",
+        "teamB": "Wadi Degla",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/276648/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43568/image",
+        "eventName": "Egyptian Premier League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
+        "startTime": "22/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM+ HD",
+          "stream_url": "http://193.47.62.55/hls/CRRRA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_26e15b117ddb"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Asyut Petroleum Vs El-Sharkia Enppi FC",
+      "eventInfo": {
+        "teamA": "Asyut Petroleum",
+        "teamB": "El-Sharkia Enppi FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/270807/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43564/image",
+        "eventName": "Egyptian Premier League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
+        "startTime": "22/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM+ HD",
+          "stream_url": "http://193.47.62.55/hls/CRRRAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a9a4c9fd6a7f"
     },
     {
       "status": "ENDED",
