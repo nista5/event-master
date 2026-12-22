@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:10:18 AM 23-12-2026",
+  "last_update_time": "04:20:18 AM 23-12-2026",
   "total_matches": 249,
-  "live_match": 18,
+  "live_match": 16,
   "upcoming_match": 188,
-  "ended_match": 43,
+  "ended_match": 45,
   "matches": [
     {
       "status": "LIVE",
@@ -250,35 +250,6 @@
       ],
       "isHot": false,
       "id": "evt_bc2beb8eb4e5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Miami (Oh) Red Hawks Vs Delaware Blue Hens",
-      "eventInfo": {
-        "teamA": "Miami (Oh) Red Hawks",
-        "teamB": "Delaware Blue Hens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4311/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46643/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "23/12/2026 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "ESPN DEPORTES+ FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_59238e020352"
     },
     {
       "status": "LIVE",
@@ -691,35 +662,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Mansfield Town Vs Leyton Orient",
-      "eventInfo": {
-        "teamA": "Mansfield Town",
-        "teamB": "Leyton Orient",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/70/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/83/image",
-        "eventName": "League One",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "startTime": "22/12/2026 07:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/AJJJAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://live.vivo155.com/live/sd-1-4562465.m3u8?txSecret=5d3d6f255544c2cc17c79218f3321daf&txTime=6B2AE348",
-          "referer": "https://player.on7z.com/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3e5eff13a3c9"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Inter Vs Lazio",
       "eventInfo": {
         "teamA": "Inter",
@@ -837,9 +779,18 @@
       },
       "streams": [
         {
+          "channel_name": "SONYLIV PPV - AQ",
+          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd",
+          "drm_key": "728e8be7d3992774a0e9a750ebdc8d25:d9e0147519e69f5c2f6f2c95c9a692f8"
+        },
+        {
           "channel_name": "TNT SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "SONYLIV ENG - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798019921~acl=/*~id=27527875024190665702894677791782~hmac=be45640c11066877692fcd7f5ddefe42521f8b53dac95cd69fadb173590845c8"
         }
       ],
       "isHot": false,
@@ -861,9 +812,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63237/load-playlist",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63242/load-playlist",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://gooz.aapmains.net/new-stream-embed/63237?ad=111"
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63242?ad=111"
         }
       ],
       "isHot": false,
@@ -5775,6 +5726,35 @@
     },
     {
       "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Miami (Oh) Red Hawks Vs Delaware Blue Hens",
+      "eventInfo": {
+        "teamA": "Miami (Oh) Red Hawks",
+        "teamB": "Delaware Blue Hens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4311/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/46643/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "23/12/2026 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "ESPN DEPORTES+ FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_59238e020352"
+    },
+    {
+      "status": "ENDED",
       "Category": "Football",
       "event_name": "Sporting Braga Vs Académico Viseu FC",
       "eventInfo": {
@@ -7042,6 +7022,35 @@
       ],
       "isHot": false,
       "id": "evt_fd6fbdaed23f"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Mansfield Town Vs Leyton Orient",
+      "eventInfo": {
+        "teamA": "Mansfield Town",
+        "teamB": "Leyton Orient",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/70/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/83/image",
+        "eventName": "League One",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "startTime": "22/12/2026 07:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/AJJJAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-1-4562465.m3u8?txSecret=5d3d6f255544c2cc17c79218f3321daf&txTime=6B2AE348",
+          "referer": "https://player.on7z.com/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3e5eff13a3c9"
     }
   ]
 }
