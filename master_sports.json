@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:20:19 PM 22-12-2026",
+  "last_update_time": "05:30:25 PM 22-12-2026",
   "total_matches": 211,
-  "live_match": 7,
-  "upcoming_match": 195,
+  "live_match": 8,
+  "upcoming_match": 194,
   "ended_match": 9,
   "matches": [
     {
@@ -262,7 +262,9 @@
       "streams": [
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8"
+          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "SonyLiv (ENG)",
@@ -271,6 +273,18 @@
         {
           "channel_name": "SonyLiv (HIN)",
           "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8"
+        },
+        {
+          "channel_name": "SonyLiv (ENG)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive2112/ENG/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+          "referer": "https://www.sonyliv.com/"
+        },
+        {
+          "channel_name": "SonyLiv (HIN)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/footlive2112/HIN/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+          "referer": "https://www.sonyliv.com/"
         }
       ],
       "isHot": false,
@@ -307,6 +321,48 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Bengaluru FC Vs Punjab FC",
+      "eventInfo": {
+        "teamA": "Bengaluru FC",
+        "teamB": "Punjab FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/118670/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "22/12/2026 05:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "sonyliv - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9"
+        },
+        {
+          "channel_name": "sonyliv - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797934810-0-0-36861734b5504227d1b8d5d9b0e8d26e",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_a9df93498d9a",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -3318,23 +3374,6 @@
       },
       "streams": [],
       "id": "evt_34030d8a6146",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bengaluru FC Vs Punjab FC",
-      "eventInfo": {
-        "teamA": "Bengaluru FC",
-        "teamB": "Punjab FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/118670/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "22/12/2026 05:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_a9df93498d9a",
       "isHot": false
     },
     {
