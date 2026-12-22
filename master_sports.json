@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:20:21 PM 22-12-2026",
+  "last_update_time": "10:30:25 PM 22-12-2026",
   "total_matches": 251,
-  "live_match": 24,
+  "live_match": 23,
   "upcoming_match": 206,
-  "ended_match": 21,
+  "ended_match": 22,
   "matches": [
     {
       "status": "LIVE",
@@ -687,47 +687,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "FC Goa Vs Mohun Bagan Super Giant",
-      "eventInfo": {
-        "teamA": "FC Goa",
-        "teamB": "Mohun Bagan Super Giant",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174594/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/370834/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-        "startTime": "22/12/2026 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel9.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SONYLIV PPV - AQ",
-          "stream_url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/l1qze9nuom/out/v1/bb06f6bc738d47a3a441cf72f77bfac2/cenc.mpd",
-          "drm_key": "ed92d5b252dbc0f11710e03a14395d45:f5fbb599dcad946b7169b9899ef69eed"
-        },
-        {
-          "channel_name": "SONYLIV ENG - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237"
-        },
-        {
-          "channel_name": "SONYLIV HIN - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237"
-        },
-        {
-          "channel_name": "SONYLIV BEN - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_59a57bc47db4"
-    },
-    {
-      "status": "LIVE",
       "Category": "Sailing",
       "event_name": "SailGP Vs SailGP",
       "eventInfo": {
@@ -1299,12 +1258,14 @@
         {
           "channel_name": "ITALIA1 SPORTS FHD",
           "stream_url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
-          "drm_key": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587"
+          "drm_key": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "SPORT1 CZ FHD",
           "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "PREMIER SPORTS FHD",
@@ -6809,6 +6770,47 @@
       ],
       "isHot": false,
       "id": "evt_e516e9e26e43"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "FC Goa Vs Mohun Bagan Super Giant",
+      "eventInfo": {
+        "teamA": "FC Goa",
+        "teamB": "Mohun Bagan Super Giant",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174594/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/370834/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+        "startTime": "22/12/2026 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel9.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SONYLIV PPV - AQ",
+          "stream_url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/l1qze9nuom/out/v1/bb06f6bc738d47a3a441cf72f77bfac2/cenc.mpd",
+          "drm_key": "ed92d5b252dbc0f11710e03a14395d45:f5fbb599dcad946b7169b9899ef69eed"
+        },
+        {
+          "channel_name": "SONYLIV ENG - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237"
+        },
+        {
+          "channel_name": "SONYLIV HIN - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237"
+        },
+        {
+          "channel_name": "SONYLIV BEN - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_59a57bc47db4"
     }
   ]
 }
