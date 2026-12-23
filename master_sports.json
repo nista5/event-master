@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:30:33 PM 23-12-2026",
-  "total_matches": 158,
+  "last_update_time": "12:40:20 PM 23-12-2026",
+  "total_matches": 160,
   "live_match": 2,
-  "upcoming_match": 141,
+  "upcoming_match": 143,
   "ended_match": 15,
   "matches": [
     {
@@ -237,7 +237,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
         "startTime": "26/12/2026 06:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_afa4b212f2ab",
       "isHot": false
     },
@@ -254,7 +259,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
         "startTime": "26/12/2026 09:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_f156009bc0fc",
       "isHot": false
     },
@@ -271,7 +281,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
         "startTime": "26/12/2026 09:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_53e9d93432aa",
       "isHot": false
     },
@@ -288,7 +303,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
         "startTime": "26/12/2026 09:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_79f8d59b2275",
       "isHot": false
     },
@@ -327,7 +347,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
         "startTime": "26/12/2026 11:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_45c69499c6f4",
       "isHot": false
     },
@@ -910,7 +935,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
         "startTime": "26/12/2026 10:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_fc28dba5dd1f",
       "isHot": false
     },
@@ -961,7 +991,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
         "startTime": "27/12/2026 08:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_bc810532d4b5",
       "isHot": false
     },
@@ -978,7 +1013,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
         "startTime": "27/12/2026 10:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_6250c9ffcfdd",
       "isHot": false
     },
@@ -2275,10 +2315,6 @@
           "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
           "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -2509,6 +2545,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Newcastle United Vs Manchester City",
+      "eventInfo": {
+        "teamA": "Newcastle United",
+        "teamB": "Manchester City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "26/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_225a1b965ee8"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "WWE",
       "event_name": "COLLISION Vs COLLISION ",
       "eventInfo": {
@@ -2559,6 +2617,28 @@
       ],
       "isHot": false,
       "id": "evt_cc8434f2b478"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Crystal Palace Vs Arsenal",
+      "eventInfo": {
+        "teamA": "Crystal Palace",
+        "teamB": "Arsenal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "27/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d6555d907389"
     },
     {
       "status": "UPCOMING",
