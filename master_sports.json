@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:23 PM 23-12-2026",
-  "total_matches": 201,
-  "live_match": 7,
-  "upcoming_match": 179,
-  "ended_match": 15,
+  "last_update_time": "06:40:23 PM 23-12-2026",
+  "total_matches": 197,
+  "live_match": 8,
+  "upcoming_match": 177,
+  "ended_match": 12,
   "matches": [
     {
       "status": "LIVE",
@@ -52,6 +52,11 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
+          "channel_name": "I screen - aq",
+          "stream_url": "https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8|Referer=https://iscreen.com.bd/stavlesports/asraful",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
           "channel_name": "Server 1",
           "stream_url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
@@ -85,6 +90,12 @@
           "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798021186-0-0-02e669008f0df5d1a95dfab436ed1bb4",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.55/hls/FYYYAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "id": "evt_e51c3e30ef7c",
@@ -114,6 +125,12 @@
           "channel_name": "Server - 2",
           "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798021179-0-0-cd005e428c5d2c54b943f74bee411dd1",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.55/hls/FYYYAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
@@ -170,35 +187,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Nagasaki Velca Vs Fubon Braves",
-      "eventInfo": {
-        "teamA": "Nagasaki Velca",
-        "teamB": "Fubon Braves",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/405014/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/266680/image",
-        "eventName": "East Asia Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-        "startTime": "23/12/2026 04:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=96768bcc462b1914a62fead24c7478b1&wsABSTime=1798056477",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "BEIN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "drm_key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_411f44258798"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "Khasin Khuleguud Vs Alvark Tokyo",
       "eventInfo": {
         "teamA": "Khasin Khuleguud",
@@ -241,6 +229,82 @@
       ],
       "isHot": false,
       "id": "evt_94ef514f6442"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Al-Ittihad Kalba Vs Baniyas",
+      "eventInfo": {
+        "teamA": "Al-Ittihad Kalba",
+        "teamB": "Baniyas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/55705/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/58689/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "23/12/2026 06:50:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e1251e6b2a2d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Hatta Vs United",
+      "eventInfo": {
+        "teamA": "Hatta",
+        "teamB": "United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/227791/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/477045/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "23/12/2026 06:50:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.55/hls/FYYYAAAQ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ce3fdaccb480"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Erzurumspor FK Vs Antalyaspor",
+      "eventInfo": {
+        "teamA": "Erzurumspor FK",
+        "teamB": "Antalyaspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/55603/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3063/image",
+        "eventName": "Turkish Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
+        "startTime": "23/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798028479-0-0-68eed90b5a5f83bce7d593d5d71f9575",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_3f1381c3d3c7",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -2314,23 +2378,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Erzurumspor FK Vs Antalyaspor",
-      "eventInfo": {
-        "teamA": "Erzurumspor FK",
-        "teamB": "Antalyaspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/55603/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3063/image",
-        "eventName": "Turkish Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
-        "startTime": "23/12/2026 07:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_3f1381c3d3c7",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Fatih Karagümrük Vs Caykur Rizespor",
       "eventInfo": {
         "teamA": "Fatih Karagümrük",
@@ -2633,52 +2680,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Ittihad Kalba Vs Baniyas",
-      "eventInfo": {
-        "teamA": "Al-Ittihad Kalba",
-        "teamB": "Baniyas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/55705/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/58689/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "23/12/2026 06:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e1251e6b2a2d"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Hatta Vs United",
-      "eventInfo": {
-        "teamA": "Hatta",
-        "teamB": "United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/227791/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/477045/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "23/12/2026 06:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.55/hls/FYYYAAAQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ce3fdaccb480"
     },
     {
       "status": "UPCOMING",
@@ -4485,76 +4486,6 @@
     {
       "status": "ENDED",
       "Category": "Cricket",
-      "event_name": "Sydney Sixers Vs Melbourne Renegades",
-      "eventInfo": {
-        "teamA": "Sydney Sixers",
-        "teamB": "Melbourne Renegades",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "22/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "FOX CRICKET - HD",
-          "stream_url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19146/index.m3u8"
-        },
-        {
-          "channel_name": "SandBrix - HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/WWWWWAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd",
-          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "user_agent": "Mozilla"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "referer": "https://tapmad.com/"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd",
-          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a01aa2fd9594"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
       "event_name": "South Africa Women Vs India Women",
       "eventInfo": {
         "teamA": "South Africa Women",
@@ -4707,59 +4638,6 @@
       ],
       "isHot": false,
       "id": "evt_fd68e34b8d59"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Melbourne United Vs Cairns Taipans",
-      "eventInfo": {
-        "teamA": "Melbourne United",
-        "teamB": "Cairns Taipans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3608/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3604/image",
-        "eventName": "NBL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
-        "startTime": "23/12/2026 03:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/FFFFA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_34b5616b25d1"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Bandırmaspor Vs Gençlerbirliği",
-      "eventInfo": {
-        "teamA": "Bandırmaspor",
-        "teamB": "Gençlerbirliği",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/44320/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7802/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "23/12/2026 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c10abf3478eb"
     }
   ]
 }
