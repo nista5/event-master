@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:50:18 PM 23-12-2026",
+  "last_update_time": "06:00:27 PM 23-12-2026",
   "total_matches": 201,
-  "live_match": 6,
-  "upcoming_match": 183,
+  "live_match": 7,
+  "upcoming_match": 182,
   "ended_match": 12,
   "matches": [
     {
@@ -271,6 +271,29 @@
       "id": "evt_64040fe2d6b0"
     },
     {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Hong Kong Eastern Long Lions Vs Ryukyu Golden Kings",
+      "eventInfo": {
+        "teamA": "Hong Kong Eastern Long Lions",
+        "teamB": "Ryukyu Golden Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/124608/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "23/12/2026 06:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_94ef514f6442"
+    },
+    {
       "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "D3 T20 Vs D3 T20",
@@ -316,6 +339,36 @@
         }
       ],
       "id": "evt_64090e6e8695",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al Jabalain Vs Al-Adalah",
+      "eventInfo": {
+        "teamA": "Al Jabalain",
+        "teamB": "Al-Adalah",
+        "teamAFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/28905",
+        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/30662",
+        "eventName": "First Division (Saudi Arabia)",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2120/image",
+        "startTime": "23/12/2026 06:25:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel7.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798021179-0-0-cd005e428c5d2c54b943f74bee411dd1",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_3429b062ae1b",
       "isHot": false
     },
     {
@@ -374,23 +427,6 @@
       },
       "streams": [],
       "id": "evt_e51c3e30ef7c",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al Jabalain Vs Al-Adalah",
-      "eventInfo": {
-        "teamA": "Al Jabalain",
-        "teamB": "Al-Adalah",
-        "teamAFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/28905",
-        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/30662",
-        "eventName": "First Division (Saudi Arabia)",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2120/image",
-        "startTime": "23/12/2026 06:25:00 PM"
-      },
-      "streams": [],
-      "id": "evt_3429b062ae1b",
       "isHot": false
     },
     {
@@ -2729,29 +2765,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Hong Kong Eastern Long Lions Vs Ryukyu Golden Kings",
-      "eventInfo": {
-        "teamA": "Hong Kong Eastern Long Lions",
-        "teamB": "Ryukyu Golden Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/124608/image",
-        "eventName": "East Asia Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-        "startTime": "23/12/2026 06:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BEIN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_94ef514f6442"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Al-Ittihad Kalba Vs Baniyas",
       "eventInfo": {
@@ -2843,7 +2856,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
         "startTime": "23/12/2026 09:35:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_91268c086878"
     },
