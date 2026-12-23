@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:47:22 AM 23-12-2026",
+  "last_update_time": "11:50:19 AM 23-12-2026",
   "total_matches": 104,
-  "live_match": 13,
-  "upcoming_match": 60,
+  "live_match": 14,
+  "upcoming_match": 59,
   "ended_match": 31,
   "matches": [
     {
@@ -372,6 +372,29 @@
       ],
       "isHot": false,
       "id": "evt_34b5616b25d1"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Sivasspor Vs Samsunspor",
+      "eventInfo": {
+        "teamA": "Sivasspor",
+        "teamB": "Samsunspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "23/12/2026 12:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_117662d6aa99"
     },
     {
       "status": "UPCOMING",
@@ -1118,29 +1141,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Sivasspor Vs Samsunspor",
-      "eventInfo": {
-        "teamA": "Sivasspor",
-        "teamB": "Samsunspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "23/12/2026 12:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_117662d6aa99"
     },
     {
       "status": "UPCOMING",
