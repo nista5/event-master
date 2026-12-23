@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:40:21 PM 23-12-2026",
+  "last_update_time": "07:50:20 PM 23-12-2026",
   "total_matches": 200,
-  "live_match": 10,
-  "upcoming_match": 178,
+  "live_match": 11,
+  "upcoming_match": 177,
   "ended_match": 12,
   "matches": [
     {
@@ -224,6 +224,36 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Fatih Karagümrük Vs Caykur Rizespor",
+      "eventInfo": {
+        "teamA": "Fatih Karagümrük",
+        "teamB": "Caykur Rizespor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6072/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
+        "eventName": "Turkish Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
+        "startTime": "23/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798032096-0-0-bfd9599eb745590fb0c860492fcbe320",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_256bbae81145",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Khasin Khuleguud Vs Alvark Tokyo",
       "eventInfo": {
@@ -367,36 +397,6 @@
       ],
       "isHot": false,
       "id": "evt_8c22053807c4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Fatih Karagümrük Vs Caykur Rizespor",
-      "eventInfo": {
-        "teamA": "Fatih Karagümrük",
-        "teamB": "Caykur Rizespor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6072/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
-        "eventName": "Turkish Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
-        "startTime": "23/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798032096-0-0-bfd9599eb745590fb0c860492fcbe320",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_256bbae81145",
-      "isHot": false
     },
     {
       "status": "UPCOMING",
