@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:39 PM 23-12-2026",
-  "total_matches": 192,
-  "live_match": 8,
+  "last_update_time": "10:40:20 PM 23-12-2026",
+  "total_matches": 191,
+  "live_match": 6,
   "upcoming_match": 172,
-  "ended_match": 12,
+  "ended_match": 13,
   "matches": [
     {
       "status": "LIVE",
@@ -248,42 +248,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Fatih Karagümrük Vs Caykur Rizespor",
-      "eventInfo": {
-        "teamA": "Fatih Karagümrük",
-        "teamB": "Caykur Rizespor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6072/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
-        "eventName": "Turkish Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
-        "startTime": "23/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798032096-0-0-bfd9599eb745590fb0c860492fcbe320",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 3",
-          "stream_url": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_256bbae81145",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Alanyaspor Vs 1461 Trabzon",
       "eventInfo": {
         "teamA": "Alanyaspor",
@@ -316,46 +280,6 @@
       ],
       "id": "evt_706da2296346",
       "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Darts",
-      "event_name": "Darts Vs Darts",
-      "eventInfo": {
-        "teamA": "Darts",
-        "teamB": "Darts",
-        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "eventName": "Darts Live - WM",
-        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "startTime": "23/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrqn6ckdu5/out/v1/1af5d9096c754fa389489aa2d3e21efa/cenc.mpd?",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "239e8d7248d79eaecb78af5ce7b563a5:f93f2058ba7ed8a76cbdf07e57fadc59"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "SPORT 1 DE AQ ",
-          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8c22053807c4"
     },
     {
       "status": "LIVE",
@@ -4691,6 +4615,46 @@
       ],
       "isHot": false,
       "id": "evt_fd68e34b8d59"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Darts",
+      "event_name": "Darts Vs Darts",
+      "eventInfo": {
+        "teamA": "Darts",
+        "teamB": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "eventName": "Darts Live - WM",
+        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTime": "23/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrqn6ckdu5/out/v1/1af5d9096c754fa389489aa2d3e21efa/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "239e8d7248d79eaecb78af5ce7b563a5:f93f2058ba7ed8a76cbdf07e57fadc59"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SPORT 1 DE AQ ",
+          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8c22053807c4"
     }
   ]
 }
