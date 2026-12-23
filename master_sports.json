@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:56:18 PM 23-12-2026",
+  "last_update_time": "05:00:28 PM 23-12-2026",
   "total_matches": 201,
-  "live_match": 4,
-  "upcoming_match": 185,
+  "live_match": 5,
+  "upcoming_match": 184,
   "ended_match": 12,
   "matches": [
     {
@@ -218,6 +218,29 @@
       ],
       "isHot": false,
       "id": "evt_411f44258798"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Khasin Khuleguud Vs Alvark Tokyo",
+      "eventInfo": {
+        "teamA": "Khasin Khuleguud",
+        "teamB": "Alvark Tokyo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1077216/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/123560/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "23/12/2026 05:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_64040fe2d6b0"
     },
     {
       "status": "UPCOMING",
@@ -2682,29 +2705,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Khasin Khuleguud Vs Alvark Tokyo",
-      "eventInfo": {
-        "teamA": "Khasin Khuleguud",
-        "teamB": "Alvark Tokyo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1077216/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/123560/image",
-        "eventName": "East Asia Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-        "startTime": "23/12/2026 05:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BEIN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_64040fe2d6b0"
     },
     {
       "status": "UPCOMING",
