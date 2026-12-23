@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:50:21 PM 23-12-2026",
-  "total_matches": 199,
-  "live_match": 3,
-  "upcoming_match": 184,
+  "last_update_time": "04:52:29 PM 23-12-2026",
+  "total_matches": 202,
+  "live_match": 4,
+  "upcoming_match": 186,
   "ended_match": 12,
   "matches": [
     {
@@ -191,6 +191,35 @@
       "id": "evt_34b5616b25d1"
     },
     {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Nagasaki Velca Vs Fubon Braves",
+      "eventInfo": {
+        "teamA": "Nagasaki Velca",
+        "teamB": "Fubon Braves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/405014/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/266680/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "23/12/2026 04:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=96768bcc462b1914a62fead24c7478b1&wsABSTime=1798056477",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "BEIN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "drm_key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_411f44258798"
+    },
+    {
       "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "D3 T20 Vs D3 T20",
@@ -207,6 +236,11 @@
         {
           "channel_name": "t sports hd",
           "stream_url": "https://ziaulislam.linkpc.net/stream.php?t=IzbzfYWL9j276aQNAF_LguqBymjNvS_42IF1JZhGu-9V48sEqPoIFsaJoIJKI53s_BLG6eiiu_F2UqH_u8VUMF7kLMXPc6JJHT5i229meM0fUL1yKpWu6XkWgcRkF4WZLCFu00m00NWxOVgn-PN7-8fBOViN4FlyoCo4yN2az8gcsWDSrZEOJnfiNuwtrozawZO2gf99QbE2_2vAS616svw1aB2SxNkEOzIklCM7YuwEwtYvMtb7HR60ynrIksga9w",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "t sports hd",
+          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
@@ -2644,6 +2678,51 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Khasin Khuleguud Vs Alvark Tokyo",
+      "eventInfo": {
+        "teamA": "Khasin Khuleguud",
+        "teamB": "Alvark Tokyo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1077216/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/123560/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "23/12/2026 05:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_64040fe2d6b0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Hong Kong Eastern Long Lions Vs Ryukyu Golden Kings",
+      "eventInfo": {
+        "teamA": "Hong Kong Eastern Long Lions",
+        "teamB": "Ryukyu Golden Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/124608/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "23/12/2026 06:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_94ef514f6442"
     },
     {
       "status": "UPCOMING",
