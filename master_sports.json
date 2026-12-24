@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:10:18 AM 25-12-2026",
+  "last_update_time": "01:20:21 AM 25-12-2026",
   "total_matches": 198,
-  "live_match": 4,
-  "upcoming_match": 154,
+  "live_match": 5,
+  "upcoming_match": 153,
   "ended_match": 40,
   "matches": [
     {
@@ -261,6 +261,28 @@
       ],
       "isHot": false,
       "id": "evt_2cf04353a95f"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Tulane Green Wave Vs Wyoming Cowboys",
+      "eventInfo": {
+        "teamA": "Tulane Green Wave",
+        "teamB": "Wyoming Cowboys",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4285/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4347/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "25/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4318f849db73"
     },
     {
       "status": "UPCOMING",
@@ -2586,28 +2608,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Tulane Green Wave Vs Wyoming Cowboys",
-      "eventInfo": {
-        "teamA": "Tulane Green Wave",
-        "teamB": "Wyoming Cowboys",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4285/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4347/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "25/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4318f849db73"
     },
     {
       "status": "UPCOMING",
