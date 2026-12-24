@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:10:23 PM 24-12-2026",
-  "total_matches": 188,
+  "last_update_time": "05:20:37 PM 24-12-2026",
+  "total_matches": 194,
   "live_match": 3,
-  "upcoming_match": 151,
+  "upcoming_match": 157,
   "ended_match": 34,
   "matches": [
     {
@@ -2320,6 +2320,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Philadelphia Eagles vs Houston Texans",
+      "eventInfo": {
+        "teamA": "Philadelphia Eagles",
+        "teamB": "Houston Texans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "25/12/2026 07:15:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22870",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "ONE Fighting Championship",
       "eventInfo": {
@@ -2337,6 +2354,57 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "New York Knicks vs San Antonio Spurs",
+      "eventInfo": {
+        "teamA": "New York Knicks",
+        "teamB": "San Antonio Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "25/12/2026 11:00:00 PM"
+      },
+      "streams": [],
+      "id": "evt_22871",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Boston Celtics vs Miami Heat",
+      "eventInfo": {
+        "teamA": "Boston Celtics",
+        "teamB": "Miami Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "26/12/2026 01:30:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22872",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Lakers vs Philadelphia 76ers",
+      "eventInfo": {
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Philadelphia 76ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "26/12/2026 04:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22873",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "SmackDown",
       "eventInfo": {
@@ -2350,6 +2418,40 @@
       },
       "streams": [],
       "id": "evt_5",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "eventInfo": {
+        "teamA": "Minnesota Timberwolves",
+        "teamB": "Oklahoma City Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "26/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22874",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Golden State Warriors vs Denver Nuggets",
+      "eventInfo": {
+        "teamA": "Golden State Warriors",
+        "teamB": "Denver Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "26/12/2026 09:30:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22875",
       "isHot": false
     },
     {
