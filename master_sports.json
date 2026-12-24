@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:10:19 PM 24-12-2026",
+  "last_update_time": "07:20:18 PM 24-12-2026",
   "total_matches": 196,
-  "live_match": 4,
-  "upcoming_match": 157,
+  "live_match": 5,
+  "upcoming_match": 156,
   "ended_match": 35,
   "matches": [
     {
@@ -64,6 +64,92 @@
         }
       ],
       "id": "evt_64090e6e8695",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "India Vs Sri Lanka",
+      "eventInfo": {
+        "teamA": "India",
+        "teamB": "Sri Lanka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "eventName": "T20 International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
+        "startTime": "24/12/2026 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STAR SPORTS FHD",
+          "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8"
+        },
+        {
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f"
+        },
+        {
+          "channel_name": "willow - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd",
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24"
+        },
+        {
+          "channel_name": "TAPMAD - AQ ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "referer": "https://tapmad.com/"
+        },
+        {
+          "channel_name": "HOTSTAR EN - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?",
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
+        },
+        {
+          "channel_name": "HOTSTAR HINDI - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
+        },
+        {
+          "channel_name": "HOTSTAR KAN - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?",
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
+        },
+        {
+          "channel_name": "HOTSTAR TAM - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?",
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf"
+        },
+        {
+          "channel_name": "HOTSTAR TEL - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=2119005ef64730938f61a87b96d12d61f1841dd3-ef-1798162215-1798108215",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba12"
+        }
+      ],
+      "id": "evt_d2d0b434da41",
       "isHot": false
     },
     {
@@ -207,83 +293,6 @@
       },
       "streams": [],
       "id": "evt_34030d8a6146",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "India Vs Sri Lanka",
-      "eventInfo": {
-        "teamA": "India",
-        "teamB": "Sri Lanka",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "eventName": "T20 International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
-        "startTime": "24/12/2026 07:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STAR SPORTS FHD",
-          "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd",
-          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        },
-        {
-          "channel_name": "TAPMAD S2 - AQ ",
-          "stream_url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
-          "referer": "https://tapmad.com/"
-        },
-        {
-          "channel_name": "HOTSTAR EN - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
-        },
-        {
-          "channel_name": "HOTSTAR HINDI - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
-        },
-        {
-          "channel_name": "HOTSTAR KAN - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
-        },
-        {
-          "channel_name": "HOTSTAR TAM - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf"
-        },
-        {
-          "channel_name": "HOTSTAR TEL - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
-        }
-      ],
-      "id": "evt_d2d0b434da41",
       "isHot": false
     },
     {
@@ -2715,7 +2724,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=espn5"
         }
       ],
       "isHot": false,
@@ -4223,9 +4234,7 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://edge.candyshop.st/live3/tv401910174/index.m3u8?st=w2excuoSzSAx9y7k25djQQ&e=1798090207",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://xstream.st/livetv.php?stream=tv401910174"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -4253,9 +4262,7 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://candyshop.st/live3/tv401910172/index.m3u8?st=-UgK9pTTWO7WBlcpfV0psQ&e=1798090206",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://xstream.st/livetv.php?stream=tv401910172"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -4283,9 +4290,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://edge2.candyshop.st/live3/tv401910177/index.m3u8?st=awgJDjvJE9WrnbZrSyIX-g&e=1798092007",
+          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=b84c51756521e7e000e9bd248e595a2babd47453-c8-1798162209-1798108209",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://xstream.st/livetv.php?stream=tv401910177"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba5"
         }
       ],
       "isHot": false,
@@ -4313,9 +4320,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-28f682bd6f9740962cee.m3u8?cdn=1",
+          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=f4e76704c71c53e2bab7b860e4ed4a3f2f4cdd71-65-1798162212-1798108212",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba8"
         }
       ],
       "isHot": false,
@@ -4343,9 +4350,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-300a08bda3c7ba2c384e.m3u8?cdn=1",
+          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=ee27c0963294ce19268ed9729fd685d8c09998e0-86-1798162211-1798108211",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba7"
         }
       ],
       "isHot": false,
@@ -4373,9 +4380,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-14f83b916575b9ba6604.m3u8?cdn=1",
+          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=1934fc946ec0859cbc31c416c191c466cefcc8f7-bd-1798162210-1798108210",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba6"
         }
       ],
       "isHot": false,
@@ -4403,9 +4410,7 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-856446671acb69242e82.m3u8?cdn=1",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -4497,9 +4502,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-7066eec71b7411b93280.m3u8?cdn=1",
+          "stream_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=2ce346f411a6e9ef0f46146e2c4ecb0393184612-01-1798162214-1798108214",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba10"
         }
       ],
       "isHot": false,
@@ -4538,9 +4543,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-33d28d801ca948126570.m3u8?cdn=1",
+          "stream_url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=d7ae27aeff1057146c598c9e3443341b716e0daa-45-1798162214-1798108214",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba11"
         }
       ],
       "isHot": false,
@@ -4568,9 +4573,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-a816b6a46acc3c18edd3.m3u8?cdn=1",
+          "stream_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=e8fdf26895cd550231a0f7eda7ccff92065f417f-c1-1798162213-1798108213",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba9"
         }
       ],
       "isHot": false,
@@ -4598,9 +4603,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1",
+          "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=2119005ef64730938f61a87b96d12d61f1841dd3-ef-1798162215-1798108215",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba12"
         }
       ],
       "isHot": false,
@@ -4622,9 +4627,7 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63375/load-playlist",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://gooz.aapmains.net/new-stream-embed/63375?ad=111"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -4657,9 +4660,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-bfc74bd7c95a747930b7.m3u8?cdn=1",
+          "stream_url": "https://khala.futvivosk.com/global/nba13/index.m3u8?token=bd1eca7266698cb3e236530dd6954b8d3cffa543-1d-1798162216-1798108216",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba13"
         }
       ],
       "isHot": false,
@@ -4731,9 +4734,9 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.55/hls/RRRR.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/nba15/index.m3u8?token=6b51030a857e6df3ed2de942f8fe88fb4631acbc-41-1798162218-1798108218",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "referer": "https://stream04.xyz/libre/live1.php?stream=nba15"
         }
       ],
       "isHot": false,
