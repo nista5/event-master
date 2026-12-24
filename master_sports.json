@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:40:34 AM 25-12-2026",
+  "last_update_time": "12:50:18 AM 25-12-2026",
   "total_matches": 198,
-  "live_match": 3,
-  "upcoming_match": 155,
+  "live_match": 4,
+  "upcoming_match": 154,
   "ended_match": 40,
   "matches": [
     {
@@ -216,6 +216,51 @@
       ],
       "isHot": false,
       "id": "evt_93c3dbcfcf8f"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "Jack Paul Vs Cedric Doumbe",
+      "eventInfo": {
+        "teamA": "Jack Paul",
+        "teamB": "Cedric Doumbe",
+        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "eventName": "MVP",
+        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+        "startTime": "25/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN PPV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/LLLL.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "DAZN AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "drm_key": "134ffafa95c01e892acb9f3375add7b0:b3376385597b8b5e1b194aed8c8899d7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2cf04353a95f"
     },
     {
       "status": "UPCOMING",
@@ -2541,51 +2586,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Boxing",
-      "event_name": "Jack Paul Vs Cedric Doumbe",
-      "eventInfo": {
-        "teamA": "Jack Paul",
-        "teamB": "Cedric Doumbe",
-        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "eventName": "MVP",
-        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
-        "startTime": "25/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN PPV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/LLLL.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "DAZN AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd?",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "drm_key": "134ffafa95c01e892acb9f3375add7b0:b3376385597b8b5e1b194aed8c8899d7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2cf04353a95f"
     },
     {
       "status": "UPCOMING",
