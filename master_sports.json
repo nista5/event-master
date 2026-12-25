@@ -1,12 +1,78 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:10:21 PM 25-12-2026",
+  "last_update_time": "02:20:19 PM 25-12-2026",
   "total_matches": 179,
-  "live_match": 0,
-  "upcoming_match": 163,
+  "live_match": 3,
+  "upcoming_match": 160,
   "ended_match": 16,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Mohammedan SC Vs Chattogram City FC",
+      "eventInfo": {
+        "teamA": "Mohammedan SC",
+        "teamB": "Chattogram City FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/233643/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1150986/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "25/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_48b83c03b311"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "PWD SC Vs Bashundhara Kings",
+      "eventInfo": {
+        "teamA": "PWD SC",
+        "teamB": "Bashundhara Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/509474/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264278/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "25/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f54340a591d5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Dhaka Wanderers Club Vs Bangladesh Police FC",
+      "eventInfo": {
+        "teamA": "Dhaka Wanderers Club",
+        "teamB": "Bangladesh Police FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/375011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/241598/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "25/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b54294c38f4c"
+    },
     {
       "status": "UPCOMING",
       "Category": "Cricket",
@@ -2349,72 +2415,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Mohammedan SC Vs Chattogram City FC",
-      "eventInfo": {
-        "teamA": "Mohammedan SC",
-        "teamB": "Chattogram City FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/233643/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1150986/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "25/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_48b83c03b311"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "PWD SC Vs Bashundhara Kings",
-      "eventInfo": {
-        "teamA": "PWD SC",
-        "teamB": "Bashundhara Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/509474/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/264278/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "25/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f54340a591d5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Dhaka Wanderers Club Vs Bangladesh Police FC",
-      "eventInfo": {
-        "teamA": "Dhaka Wanderers Club",
-        "teamB": "Bangladesh Police FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/375011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/241598/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "25/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b54294c38f4c"
     },
     {
       "status": "UPCOMING",
