@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:22 AM 26-12-2026",
+  "last_update_time": "09:40:21 AM 26-12-2026",
   "total_matches": 168,
-  "live_match": 5,
+  "live_match": 4,
   "upcoming_match": 143,
-  "ended_match": 20,
+  "ended_match": 21,
   "matches": [
     {
       "status": "LIVE",
@@ -100,58 +100,6 @@
         }
       ],
       "id": "evt_4df9e53e5ffe",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Minnesota Timberwolves vs Oklahoma City Thunder",
-      "eventInfo": {
-        "teamA": "Minnesota Timberwolves",
-        "teamB": "Oklahoma City Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "26/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63414/load-playlist?&.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://gooz.aapmains.net/new-stream-embed/63414?ad=111"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "LiveZoneTV NBA",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c7bce054-2b0c-4137-8c8a-a4400907a508/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://live-en.aisports.cc/moviebox/4766399508068590160_1_5604790670574634240/playlist.m3u8?sign=3a6123ae1d00476540141201cf47ec0e&t=1798249975",
-          "referer": "https://sportslivenow.top/"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63413\\/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        }
-      ],
-      "id": "evt_22874",
       "isHot": false
     },
     {
@@ -3430,6 +3378,46 @@
       ],
       "isHot": false,
       "id": "evt_bae6f19e6dde"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "eventInfo": {
+        "teamA": "Minnesota Timberwolves",
+        "teamB": "Oklahoma City Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "26/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://live-en.aisports.cc/moviebox/4766399508068590160_1_5604790670574634240/playlist.m3u8?sign=3a6123ae1d00476540141201cf47ec0e&t=1798249975",
+          "referer": "https://sportslivenow.top/"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63413\\/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "id": "evt_22874",
+      "isHot": false
     },
     {
       "status": "ENDED",
