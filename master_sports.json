@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:50:18 PM 26-12-2026",
-  "total_matches": 181,
+  "last_update_time": "11:00:40 PM 26-12-2026",
+  "total_matches": 182,
   "live_match": 33,
-  "upcoming_match": 140,
+  "upcoming_match": 141,
   "ended_match": 8,
   "matches": [
     {
@@ -1782,7 +1782,12 @@
         "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v7/Competitions/light/623",
         "startTime": "27/12/2026 10:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_091fa2760d5e",
       "isHot": false
     },
@@ -4018,6 +4023,28 @@
       ],
       "isHot": false,
       "id": "evt_cd520b328d52"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Santa Clara Vs CF Estrela Amadora",
+      "eventInfo": {
+        "teamA": "Santa Clara",
+        "teamB": "CF Estrela Amadora",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "27/12/2026 09:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4092b84b48d2"
     },
     {
       "status": "UPCOMING",
