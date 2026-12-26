@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:50:16 PM 26-12-2026",
+  "last_update_time": "12:00:25 AM 27-12-2026",
   "total_matches": 167,
   "live_match": 7,
   "upcoming_match": 136,
@@ -287,10 +287,32 @@
       },
       "streams": [
         {
-          "channel_name": "LiveZoneTV Live",
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63425/load-playlist?",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63425/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63426/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.41/hls/CZZZ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LiveZoneTV NBA",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63426/load-playlist?",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "referer": "https://gooz.aapmains.net"
         }
       ],
       "id": "evt_22884",
@@ -372,8 +394,8 @@
         },
         {
           "channel_name": "STAN SPORTS AQ (AUS) ",
-          "stream_url": "https://akalive.stan.video/out/v1/live/live-7472600C/CENCxALL/timeline.mpd",
-          "drm_key": "fdf6f3290a623b4db172e095d7f76f3f:9b9728e7c704fdba3c6b8acedf3bbec5"
+          "stream_url": "https://akalive.stan.video/out/v1/live/live-7472594B/CENCxALL/timeline.mpd",
+          "drm_key": "5566375f7cb73f81b3163664b8e97309:c9d4e37ca8e47797203ba0ed94fc1bb2"
         }
       ],
       "isHot": false,
