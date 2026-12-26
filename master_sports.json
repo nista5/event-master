@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:10:20 PM 26-12-2026",
-  "total_matches": 172,
-  "live_match": 4,
-  "upcoming_match": 146,
+  "last_update_time": "02:20:21 PM 26-12-2026",
+  "total_matches": 174,
+  "live_match": 7,
+  "upcoming_match": 145,
   "ended_match": 22,
   "matches": [
     {
@@ -260,6 +260,72 @@
       ],
       "isHot": false,
       "id": "evt_c9d85dc10019"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Rahmatganj MFS Vs Fortis FC",
+      "eventInfo": {
+        "teamA": "Rahmatganj MFS",
+        "teamB": "Fortis FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/230294/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/375005/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "26/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f8c9b78b2c88"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Fakirerpool Young Men's Club Vs Brothers Union",
+      "eventInfo": {
+        "teamA": "Fakirerpool Young Men's Club",
+        "teamB": "Brothers Union",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/238724/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/254080/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "26/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1c392c64c805"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "City Club Dhaka Vs Abahani Limited Dhaka",
+      "eventInfo": {
+        "teamA": "City Club Dhaka",
+        "teamB": "Abahani Limited Dhaka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1079783/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/246836/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "26/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c213462bba37"
     },
     {
       "status": "UPCOMING",
@@ -2280,6 +2346,40 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Indianapolis Colts vs Cincinnati Bengals",
+      "eventInfo": {
+        "teamA": "Indianapolis Colts",
+        "teamB": "Cincinnati Bengals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4421/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "27/12/2026 03:30:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22882",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Minnesota Vikings vs Washington Commanders",
+      "eventInfo": {
+        "teamA": "Minnesota Vikings",
+        "teamB": "Washington Commanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "27/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22883",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "APL Afghanistan Premier League",
       "eventInfo": {
@@ -2396,72 +2496,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Rahmatganj MFS Vs Fortis FC",
-      "eventInfo": {
-        "teamA": "Rahmatganj MFS",
-        "teamB": "Fortis FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/230294/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/375005/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "26/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f8c9b78b2c88"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Fakirerpool Young Men's Club Vs Brothers Union",
-      "eventInfo": {
-        "teamA": "Fakirerpool Young Men's Club",
-        "teamB": "Brothers Union",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/238724/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/254080/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "26/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1c392c64c805"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "City Club Dhaka Vs Abahani Limited Dhaka",
-      "eventInfo": {
-        "teamA": "City Club Dhaka",
-        "teamB": "Abahani Limited Dhaka",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1079783/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/246836/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "26/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c213462bba37"
     },
     {
       "status": "UPCOMING",
