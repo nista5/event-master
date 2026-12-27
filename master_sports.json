@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:40:18 PM 27-12-2026",
+  "last_update_time": "07:50:17 PM 27-12-2026",
   "total_matches": 174,
-  "live_match": 7,
-  "upcoming_match": 157,
+  "live_match": 11,
+  "upcoming_match": 153,
   "ended_match": 10,
   "matches": [
     {
@@ -148,7 +148,13 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "WILLOW ALT",
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d"
+        },
+        {
+          "channel_name": "willow - alt",
           "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d"
@@ -187,14 +193,33 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "referer": "https://www.hotstar.com/",
           "drm_key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
-        },
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd",
-          "drm_key": "df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d"
         }
       ],
       "id": "evt_d2d0b434da41",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Coventry Vs Chelsea",
+      "eventInfo": {
+        "teamA": "Coventry",
+        "teamB": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/11/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798381349-0-0-3d3f8051ea6c9c1c065a685ddec9d591&token=50b32207ba098230&device=4&platform=rrty",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "id": "evt_bc810532d4b5",
       "isHot": false
     },
     {
@@ -402,6 +427,76 @@
       "id": "evt_cd520b328d52"
     },
     {
+      "status": "LIVE",
+      "Category": "Rugby",
+      "event_name": "Ealing Trailfinders Vs Nottingham",
+      "eventInfo": {
+        "teamA": "Ealing Trailfinders",
+        "teamB": "Nottingham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/109791/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/109847/image",
+        "eventName": "Champ Rugby",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1323/image/dark",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=2915c709c8a0b23aa9a5b8c997ceb53fe2f737a0-53-1798389029-1798335029",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=disney3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_55d2c84093fe"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Rugby",
+      "event_name": "Chinnor Vs Rotherham Titans",
+      "eventInfo": {
+        "teamA": "Chinnor",
+        "teamB": "Rotherham Titans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/555861/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/109851/image",
+        "eventName": "Champ Rugby",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1323/image/dark",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e4b4cc7a3d64"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Cremonese Vs Ascoli",
+      "eventInfo": {
+        "teamA": "Cremonese",
+        "teamB": "Ascoli",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2761/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2707/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.44/hls/KVVVAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bed6a906671a"
+    },
+    {
       "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "D3 T20 Vs D3 T20",
@@ -547,6 +642,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "APL Vs APL",
+      "eventInfo": {
+        "teamA": "APL",
+        "teamB": "APL",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+        "eventName": "Afghanistan Premier League",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+        "startTime": "27/12/2026 09:30:00 PM"
+      },
+      "streams": [],
+      "id": "evt_929b694bd3af",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "River Plate Vs Inter Miami",
       "eventInfo": {
@@ -584,30 +696,6 @@
         }
       ],
       "id": "evt_091fa2760d5e",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Coventry Vs Chelsea",
-      "eventInfo": {
-        "teamA": "Coventry",
-        "teamB": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/11/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
-        "startTime": "27/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798381349-0-0-3d3f8051ea6c9c1c065a685ddec9d591&token=50b32207ba098230&device=4&platform=rrty",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "id": "evt_bc810532d4b5",
       "isHot": false
     },
     {
@@ -1770,23 +1858,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "APL Afghanistan Premier League",
-      "eventInfo": {
-        "teamA": "APL",
-        "teamB": "APL",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "eventName": "Afghanistan Premier League",
-        "event_logo": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Afghanistan_Premier_League.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "startTime": "27/12/2026 09:30:04 PM"
-      },
-      "streams": [],
-      "id": "evt_22869",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "NFL Redzone",
       "eventInfo": {
@@ -2378,76 +2449,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Rugby",
-      "event_name": "Ealing Trailfinders Vs Nottingham",
-      "eventInfo": {
-        "teamA": "Ealing Trailfinders",
-        "teamB": "Nottingham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/109791/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/109847/image",
-        "eventName": "Champ Rugby",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1323/image/dark",
-        "startTime": "27/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=2915c709c8a0b23aa9a5b8c997ceb53fe2f737a0-53-1798389029-1798335029",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_55d2c84093fe"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Rugby",
-      "event_name": "Chinnor Vs Rotherham Titans",
-      "eventInfo": {
-        "teamA": "Chinnor",
-        "teamB": "Rotherham Titans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/555861/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/109851/image",
-        "eventName": "Champ Rugby",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1323/image/dark",
-        "startTime": "27/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e4b4cc7a3d64"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Cremonese Vs Ascoli",
-      "eventInfo": {
-        "teamA": "Cremonese",
-        "teamB": "Ascoli",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2761/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2707/image",
-        "eventName": "Serie B",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "27/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.44/hls/KVVVAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_bed6a906671a"
     },
     {
       "status": "UPCOMING",
