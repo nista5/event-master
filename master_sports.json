@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:10:28 PM 27-12-2026",
+  "last_update_time": "05:20:20 PM 27-12-2026",
   "total_matches": 173,
-  "live_match": 3,
-  "upcoming_match": 162,
+  "live_match": 4,
+  "upcoming_match": 161,
   "ended_match": 8,
   "matches": [
     {
@@ -194,6 +194,30 @@
       ],
       "isHot": false,
       "id": "evt_72c8b02c2096"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Modena Vs Palermo",
+      "eventInfo": {
+        "teamA": "Modena",
+        "teamB": "Palermo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2706/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "27/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.44/hls/LTTTAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e65fcf6b9a81"
     },
     {
       "status": "UPCOMING",
@@ -2220,30 +2244,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Modena Vs Palermo",
-      "eventInfo": {
-        "teamA": "Modena",
-        "teamB": "Palermo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2706/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
-        "eventName": "Serie B",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "27/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.44/hls/LTTTAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e65fcf6b9a81"
     },
     {
       "status": "UPCOMING",
