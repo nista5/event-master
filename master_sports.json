@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:10:18 PM 27-12-2026",
+  "last_update_time": "06:20:19 PM 27-12-2026",
   "total_matches": 174,
-  "live_match": 4,
-  "upcoming_match": 161,
+  "live_match": 5,
+  "upcoming_match": 160,
   "ended_match": 9,
   "matches": [
     {
@@ -259,6 +259,30 @@
       ],
       "isHot": false,
       "id": "evt_e65fcf6b9a81"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "RSC Anderlecht Vs Sint-Truidense VV",
+      "eventInfo": {
+        "teamA": "RSC Anderlecht",
+        "teamB": "Sint-Truidense VV",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2900/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2895/image",
+        "eventName": "Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",
+        "startTime": "27/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.44/hls/LTTTAAAAAAQQ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_eea29ae10778"
     },
     {
       "status": "UPCOMING",
@@ -2261,30 +2285,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "RSC Anderlecht Vs Sint-Truidense VV",
-      "eventInfo": {
-        "teamA": "RSC Anderlecht",
-        "teamB": "Sint-Truidense VV",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2900/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2895/image",
-        "eventName": "Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",
-        "startTime": "27/12/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.44/hls/LTTTAAAAAAQQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_eea29ae10778"
     },
     {
       "status": "UPCOMING",
