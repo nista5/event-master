@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:10:31 PM 27-12-2026",
+  "last_update_time": "09:20:19 PM 27-12-2026",
   "total_matches": 170,
-  "live_match": 10,
-  "upcoming_match": 149,
+  "live_match": 11,
+  "upcoming_match": 148,
   "ended_match": 11,
   "matches": [
     {
@@ -379,6 +379,29 @@
         }
       ],
       "id": "evt_d2d0b434da41",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Santa Clara vs CF Estrela Amadora",
+      "eventInfo": {
+        "teamA": "Santa Clara",
+        "teamB": "CF Estrela Amadora",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "27/12/2026 09:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "id": "evt_22921",
       "isHot": false
     },
     {
@@ -1938,29 +1961,6 @@
       },
       "streams": [],
       "id": "evt_7e06ff1bc2dd",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Santa Clara vs CF Estrela Amadora",
-      "eventInfo": {
-        "teamA": "Santa Clara",
-        "teamB": "CF Estrela Amadora",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "27/12/2026 09:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "id": "evt_22921",
       "isHot": false
     },
     {
