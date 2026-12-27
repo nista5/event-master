@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:21 AM 27-12-2026",
-  "total_matches": 156,
-  "live_match": 5,
+  "last_update_time": "11:40:31 AM 27-12-2026",
+  "total_matches": 157,
+  "live_match": 6,
   "upcoming_match": 106,
   "ended_match": 45,
   "matches": [
@@ -158,6 +158,28 @@
       ],
       "id": "evt_22891",
       "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "Central Stags Vs Wellington Firebirds",
+      "eventInfo": {
+        "teamA": "Central Stags",
+        "teamB": "Wellington Firebirds",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/241848/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/241847/image",
+        "eventName": "Super Smash",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
+        "startTime": "27/12/2026 08:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SONYLIV AQ (Asia) ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798369251~acl=/*~id=23146646626043835200727300616233~hmac=b8a5ed1b23168094f6472c2b2af36d85f54c441b29014fb21dafd9a5ae8def78"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c39618251cd4"
     },
     {
       "status": "LIVE",
