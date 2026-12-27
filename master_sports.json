@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:40:21 PM 27-12-2026",
+  "last_update_time": "08:50:22 PM 27-12-2026",
   "total_matches": 169,
-  "live_match": 6,
-  "upcoming_match": 152,
+  "live_match": 8,
+  "upcoming_match": 150,
   "ended_match": 11,
   "matches": [
     {
@@ -460,6 +460,54 @@
       ],
       "isHot": false,
       "id": "evt_bed6a906671a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "KRC Genk Vs Lommel SK",
+      "eventInfo": {
+        "teamA": "KRC Genk",
+        "teamB": "Lommel SK",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2890/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5046/image",
+        "eventName": "Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",
+        "startTime": "27/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/NGGGA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e87740e4e37a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Rugby",
+      "event_name": "Edinburgh Rugby Vs Glasgow Warriors",
+      "eventInfo": {
+        "teamA": "Edinburgh Rugby",
+        "teamB": "Glasgow Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4206/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4214/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "27/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.44/hls/JRRR.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f50a599e7b94"
     },
     {
       "status": "UPCOMING",
@@ -2414,54 +2462,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "KRC Genk Vs Lommel SK",
-      "eventInfo": {
-        "teamA": "KRC Genk",
-        "teamB": "Lommel SK",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2890/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5046/image",
-        "eventName": "Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",
-        "startTime": "27/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/NGGGA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e87740e4e37a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Rugby",
-      "event_name": "Edinburgh Rugby Vs Glasgow Warriors",
-      "eventInfo": {
-        "teamA": "Edinburgh Rugby",
-        "teamB": "Glasgow Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4206/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4214/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "27/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.44/hls/JRRR.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f50a599e7b94"
     },
     {
       "status": "UPCOMING",
