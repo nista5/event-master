@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:10:19 PM 29-12-2026",
+  "last_update_time": "06:20:20 PM 29-12-2026",
   "total_matches": 129,
-  "live_match": 3,
-  "upcoming_match": 113,
+  "live_match": 4,
+  "upcoming_match": 112,
   "ended_match": 13,
   "matches": [
     {
@@ -196,6 +196,42 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Albukiryah Vs Al-Najma",
+      "eventInfo": {
+        "teamA": "Albukiryah",
+        "teamB": "Al-Najma",
+        "teamAFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/55798",
+        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v4/Competitors/8349",
+        "eventName": "First Division (Saudi Arabia)",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2120/image",
+        "startTime": "29/12/2026 06:25:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel16.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798543162-0-0-25276a618080e006b702b4332ea1543a",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.41/hls/DJJJ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_19046e09c03a",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Hobart Hurricanes Vs Melbourne Stars",
       "eventInfo": {
@@ -204,10 +240,18 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
         "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
         "startTime": "29/12/2026 02:15:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
         {
           "channel_name": "SandBrix - HD",
           "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
@@ -219,37 +263,23 @@
           "referer": "http://www.fawanews.sc/"
         },
         {
-          "channel_name": "euro sports - aq",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "PTV SPORTS - AQ",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "TEN SPORTS - AQ",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Tapmad - (bd)",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-          "referer": "https://www.tapmad.com/",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "willow - aq",
+          "channel_name": "WILLOW - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342"
         },
         {
-          "channel_name": "willow - alt",
+          "channel_name": "WILLOW S2 - AQ",
           "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "referer": "https://tapmad.com/"
         },
         {
           "channel_name": "FANCODE AQ (IND) ",
@@ -258,8 +288,8 @@
           "referer": "https://fancode.com/"
         }
       ],
-      "id": "evt_7a96660494b5",
-      "isHot": false
+      "isHot": false,
+      "id": "evt_cbeb1a98f5bb"
     },
     {
       "status": "UPCOMING",
@@ -338,6 +368,30 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Al-Akhdoud Vs Al Oruba",
+      "eventInfo": {
+        "teamA": "Al-Akhdoud",
+        "teamB": "Al Oruba",
+        "teamAFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v5/Competitors/55794",
+        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/13344",
+        "eventName": "First Division (Saudi Arabia)",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2120/image",
+        "startTime": "29/12/2026 06:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "http://193.47.62.41/hls/DJJJA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_8fa060cf9a35",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "River Plate Vs Inter Miami",
       "eventInfo": {
         "teamA": "River Plate",
@@ -350,40 +404,6 @@
       },
       "streams": [],
       "id": "evt_ab6fd1afdb91",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Albukiryah Vs Al-Najma",
-      "eventInfo": {
-        "teamA": "Albukiryah",
-        "teamB": "Al-Najma",
-        "teamAFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/55798",
-        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v4/Competitors/8349",
-        "eventName": "First Division (Saudi Arabia)",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2120/image",
-        "startTime": "29/12/2026 06:25:00 PM"
-      },
-      "streams": [],
-      "id": "evt_19046e09c03a",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Akhdoud Vs Al Oruba",
-      "eventInfo": {
-        "teamA": "Al-Akhdoud",
-        "teamB": "Al Oruba",
-        "teamAFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v5/Competitors/55794",
-        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/13344",
-        "eventName": "First Division (Saudi Arabia)",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2120/image",
-        "startTime": "29/12/2026 06:45:00 PM"
-      },
-      "streams": [],
-      "id": "evt_8fa060cf9a35",
       "isHot": false
     },
     {
