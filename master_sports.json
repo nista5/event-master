@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:20:21 PM 29-12-2026",
+  "last_update_time": "11:30:22 PM 29-12-2026",
   "total_matches": 137,
-  "live_match": 7,
+  "live_match": 6,
   "upcoming_match": 122,
-  "ended_match": 8,
+  "ended_match": 9,
   "matches": [
     {
       "status": "LIVE",
@@ -158,36 +158,6 @@
       ],
       "id": "evt_fc28dba5dd1f",
       "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Wadi Degla Vs Asyut Petroleum",
-      "eventInfo": {
-        "teamA": "Wadi Degla",
-        "teamB": "Asyut Petroleum",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43568/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/270807/image",
-        "eventName": "Egyptian Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-        "startTime": "29/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/HEEEEA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8ec3b2ab8aab"
     },
     {
       "status": "LIVE",
@@ -3504,6 +3474,36 @@
       ],
       "isHot": false,
       "id": "evt_3b07d5f88bd8"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Wadi Degla Vs Asyut Petroleum",
+      "eventInfo": {
+        "teamA": "Wadi Degla",
+        "teamB": "Asyut Petroleum",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43568/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/270807/image",
+        "eventName": "Egyptian Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
+        "startTime": "29/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/HEEEEA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8ec3b2ab8aab"
     }
   ]
 }
