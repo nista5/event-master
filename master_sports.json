@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:24 AM 29-12-2026",
+  "last_update_time": "06:10:19 AM 29-12-2026",
   "total_matches": 134,
-  "live_match": 9,
-  "upcoming_match": 115,
+  "live_match": 10,
+  "upcoming_match": 114,
   "ended_match": 10,
   "matches": [
     {
@@ -236,6 +236,23 @@
       ],
       "isHot": false,
       "id": "evt_694b26dd399a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Carolina Hurricanes Vs Tampa Bay Lightning",
+      "eventInfo": {
+        "teamA": "Carolina Hurricanes",
+        "teamB": "Tampa Bay Lightning",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3680/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "29/12/2026 06:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_8b0d5b7e0639"
     },
     {
       "status": "LIVE",
@@ -1905,23 +1922,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Carolina Hurricanes Vs Tampa Bay Lightning",
-      "eventInfo": {
-        "teamA": "Carolina Hurricanes",
-        "teamB": "Tampa Bay Lightning",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3680/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "29/12/2026 06:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_8b0d5b7e0639"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "WWE",
       "event_name": "WWE RAW Vs WWE RAW",
       "eventInfo": {
@@ -1934,6 +1934,12 @@
         "startTime": "29/12/2026 07:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "SD STREAM BK",
+          "stream_url": "http://193.47.62.41/hls/KKKKf.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
         {
           "channel_name": "LiveZoneTV",
           "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
