@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:27 PM 29-12-2026",
+  "last_update_time": "11:10:20 PM 29-12-2026",
   "total_matches": 138,
-  "live_match": 7,
-  "upcoming_match": 123,
+  "live_match": 8,
+  "upcoming_match": 122,
   "ended_match": 8,
   "matches": [
     {
@@ -284,6 +284,23 @@
       ],
       "isHot": false,
       "id": "evt_7a410e2f5167"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Mixed Martial Arts",
+      "event_name": "JOTKO Vs MURADOV",
+      "eventInfo": {
+        "teamA": "JOTKO",
+        "teamB": "MURADOV",
+        "teamAFlag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
+        "teamBFlag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
+        "eventName": "OKTAGON 100",
+        "event_logo": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
+        "startTime": "29/12/2026 11:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_b7b02aea17e5"
     },
     {
       "status": "UPCOMING",
@@ -1947,23 +1964,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Mixed Martial Arts",
-      "event_name": "JOTKO Vs MURADOV",
-      "eventInfo": {
-        "teamA": "JOTKO",
-        "teamB": "MURADOV",
-        "teamAFlag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
-        "teamBFlag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
-        "eventName": "OKTAGON 100",
-        "event_logo": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
-        "startTime": "29/12/2026 11:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_b7b02aea17e5"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Basketball",
       "event_name": "Fenerbahçe Tarfin Vs Panathinaikos BC",
       "eventInfo": {
@@ -2857,9 +2857,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=bbc477dca8af2fd6857661673569ab775e1a481f-b4-1798594206-1798540206",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba3"
+          "stream_url": "http://193.47.62.44/hls/55666.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
