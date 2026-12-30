@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:10:19 AM 30-12-2026",
+  "last_update_time": "09:20:19 AM 30-12-2026",
   "total_matches": 106,
   "live_match": 31,
-  "upcoming_match": 55,
-  "ended_match": 20,
+  "upcoming_match": 54,
+  "ended_match": 21,
   "matches": [
     {
       "status": "LIVE",
@@ -98,44 +98,6 @@
         }
       ],
       "id": "evt_4df9e53e5ffe",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Boxing",
-      "event_name": "WWE NXT",
-      "eventInfo": {
-        "teamA": "NXT",
-        "teamB": "NXT",
-        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png",
-        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png",
-        "eventName": "WWE NXT",
-        "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
-        "startTime": "30/12/2026 06:00:55 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LiveZoneTV LIVE",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_15",
       "isHot": false
     },
     {
@@ -286,6 +248,30 @@
         }
       ],
       "id": "evt_22962",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Lakers vs Houston Rockets",
+      "eventInfo": {
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/12/2026 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBC SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
+        }
+      ],
+      "id": "evt_22963",
       "isHot": false
     },
     {
@@ -1540,30 +1526,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Los Angeles Lakers vs Houston Rockets",
-      "eventInfo": {
-        "teamA": "Los Angeles Lakers",
-        "teamB": "Houston Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/12/2026 09:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBC SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
-        }
-      ],
-      "id": "evt_22963",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "All Elite Wrestling AEW",
       "eventInfo": {
@@ -2431,6 +2393,23 @@
       ],
       "isHot": false,
       "id": "evt_bae6f19e6dde"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Boxing",
+      "event_name": "WWE NXT",
+      "eventInfo": {
+        "teamA": "NXT",
+        "teamB": "NXT",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png",
+        "eventName": "WWE NXT",
+        "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+        "startTime": "30/12/2026 06:00:55 AM"
+      },
+      "streams": [],
+      "id": "evt_15",
+      "isHot": false
     },
     {
       "status": "ENDED",
