@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:10:20 PM 30-12-2026",
+  "last_update_time": "09:20:19 PM 30-12-2026",
   "total_matches": 200,
   "live_match": 42,
   "upcoming_match": 141,
@@ -1312,6 +1312,36 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Al-Jazira Vs Baniyas",
+      "eventInfo": {
+        "teamA": "Al-Jazira",
+        "teamB": "Baniyas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8090/image",
+        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8345",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image",
+        "startTime": "30/12/2026 09:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel28.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798640371-0-0-15c4e521cf5546168d5a2b257a492daa",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_b5a61968065f",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "River Plate Vs Inter Miami",
       "eventInfo": {
         "teamA": "River Plate",
@@ -1324,23 +1354,6 @@
       },
       "streams": [],
       "id": "evt_ab6fd1afdb91",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Jazira Vs Baniyas",
-      "eventInfo": {
-        "teamA": "Al-Jazira",
-        "teamB": "Baniyas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8090/image",
-        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/8345",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image",
-        "startTime": "30/12/2026 09:45:00 PM"
-      },
-      "streams": [],
-      "id": "evt_b5a61968065f",
       "isHot": false
     },
     {
