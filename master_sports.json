@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:40:18 AM 30-12-2026",
+  "last_update_time": "09:50:22 AM 30-12-2026",
   "total_matches": 106,
-  "live_match": 31,
-  "upcoming_match": 54,
-  "ended_match": 21,
+  "live_match": 34,
+  "upcoming_match": 55,
+  "ended_match": 17,
   "matches": [
     {
       "status": "LIVE",
@@ -115,8 +115,20 @@
       },
       "streams": [
         {
-          "channel_name": "LOW QUALITY",
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63681/load-playlist?&.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63681?ad=111"
+        },
+        {
+          "channel_name": "HD QUALITY",
           "stream_url": "https://live-ng.kinescopecdn.net/94250e8e-aaf2-47fd-9db9-8ce22573ef6a/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.55/hls/EEEEAAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         },
@@ -145,8 +157,20 @@
       },
       "streams": [
         {
-          "channel_name": "LOW QUALITY",
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63678/load-playlist?&.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63678?ad=111"
+        },
+        {
+          "channel_name": "HD QUALITY",
           "stream_url": "https://live-ng.kinescopecdn.net/99a162f5-a12b-47f8-8aaa-88a3cee24808/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/EEEEA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         },
@@ -175,8 +199,20 @@
       },
       "streams": [
         {
-          "channel_name": "LOW QUALITY",
+          "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63682/load-playlist?",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "HD QUALITY",
           "stream_url": "https://live-ng.kinescopecdn.net/2016530e-45cf-4a33-9bbe-803e0540157b/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.44/hls/TTTTAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         },
@@ -793,6 +829,78 @@
       ],
       "isHot": false,
       "id": "evt_e805fdf78cd0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Oklahoma City Thunder Vs Milwaukee Bucks",
+      "eventInfo": {
+        "teamA": "Oklahoma City Thunder",
+        "teamB": "Milwaukee Bucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=c35a1b65b79c59a9af6e7984bad34a0f6da550da-b0-1798614012-1798560012",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba6"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d748c2a1653d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Memphis Grizzlies Vs San Antonio Spurs",
+      "eventInfo": {
+        "teamA": "Memphis Grizzlies",
+        "teamB": "San Antonio Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=bc10d98bbac7b9333b7108850040f3bd80fbca27-31-1798614011-1798560011",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba5"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2066f3e2d0be"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Dallas Mavericks Vs Miami Heat",
+      "eventInfo": {
+        "teamA": "Dallas Mavericks",
+        "teamB": "Miami Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBC SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0dbfb9e6b1cf"
     },
     {
       "status": "LIVE",
@@ -1714,6 +1822,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Boxing",
+      "event_name": "WWE NXT",
+      "eventInfo": {
+        "teamA": "NXT",
+        "teamB": "NXT",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png",
+        "eventName": "WWE NXT",
+        "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+        "startTime": "06/01/2027 06:00:51 AM"
+      },
+      "streams": [],
+      "id": "evt_15",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "APL Afghanistan Premier League",
       "eventInfo": {
@@ -2381,95 +2506,6 @@
       ],
       "isHot": false,
       "id": "evt_bae6f19e6dde"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Memphis Grizzlies vs San Antonio Spurs",
-      "eventInfo": {
-        "teamA": "Memphis Grizzlies",
-        "teamB": "San Antonio Spurs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=bc10d98bbac7b9333b7108850040f3bd80fbca27-31-1798614011-1798560011",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba5"
-        }
-      ],
-      "id": "evt_22958",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Oklahoma City Thunder vs Milwaukee Bucks",
-      "eventInfo": {
-        "teamA": "Oklahoma City Thunder",
-        "teamB": "Milwaukee Bucks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=c35a1b65b79c59a9af6e7984bad34a0f6da550da-b0-1798614012-1798560012",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba6"
-        }
-      ],
-      "id": "evt_22959",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Dallas Mavericks vs Miami Heat",
-      "eventInfo": {
-        "teamA": "Dallas Mavericks",
-        "teamB": "Miami Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBC SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
-        }
-      ],
-      "id": "evt_22960",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Boxing",
-      "event_name": "WWE NXT",
-      "eventInfo": {
-        "teamA": "NXT",
-        "teamB": "NXT",
-        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png",
-        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe6JeXXqPJe7HfPPLfQo9kVBRNBIw_l3Y-qj4y0gCbTh2bbb0Oil7Oa2myOZUpN-RDCwNHtntAjppdlSYyq99o_4Rxd-JqSV5iuX4gC4KLoO1JnpfqeFThIupUm-mdXfX2PwihGU-iPB5RtPUTnou0dDHJLOlPzXqpxx4UXMnqrjMTCLRE8fn9Em1qK3k/s1600/1000021802.png",
-        "eventName": "WWE NXT",
-        "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
-        "startTime": "30/12/2026 06:00:55 AM"
-      },
-      "streams": [],
-      "id": "evt_15",
-      "isHot": false
     },
     {
       "status": "ENDED",
