@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:26 PM 30-12-2026",
+  "last_update_time": "01:10:39 PM 30-12-2026",
   "total_matches": 201,
-  "live_match": 34,
+  "live_match": 35,
   "upcoming_match": 149,
-  "ended_match": 18,
+  "ended_match": 17,
   "matches": [
     {
       "status": "LIVE",
@@ -992,6 +992,30 @@
       ],
       "isHot": false,
       "id": "evt_dcee1ca03e40"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Lakers Vs Houston Rockets",
+      "eventInfo": {
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/12/2026 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBC SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_293ce07183c8"
     },
     {
       "status": "LIVE",
@@ -4019,30 +4043,6 @@
       ],
       "isHot": false,
       "id": "evt_bae6f19e6dde"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Los Angeles Lakers vs Houston Rockets",
-      "eventInfo": {
-        "teamA": "Los Angeles Lakers",
-        "teamB": "Houston Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/12/2026 09:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBC SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
-        }
-      ],
-      "id": "evt_22963",
-      "isHot": false
     },
     {
       "status": "ENDED",
