@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:40:20 AM 31-12-2026",
+  "last_update_time": "12:50:31 AM 31-12-2026",
   "total_matches": 173,
-  "live_match": 3,
-  "upcoming_match": 164,
+  "live_match": 6,
+  "upcoming_match": 161,
   "ended_match": 6,
   "matches": [
     {
@@ -135,6 +135,82 @@
       "id": "evt_25f542b89fb9"
     },
     {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "LDLC ASVEL Lyon-Villeurbanne Vs Olympiacos BC",
+      "eventInfo": {
+        "teamA": "LDLC ASVEL Lyon-Villeurbanne",
+        "teamB": "Olympiacos BC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3536/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3501/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "31/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2584b9253eea"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Bayern München Vs Beşiktaş JK",
+      "eventInfo": {
+        "teamA": "Bayern München",
+        "teamB": "Beşiktaş JK",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/26071/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6678/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "31/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.41/hls/D888.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_027643c4e2c7"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Norway U20 Vs Latvia U20",
+      "eventInfo": {
+        "teamA": "Norway U20",
+        "teamB": "Latvia U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43406/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39516/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "31/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_eca1bd50e27b"
+    },
+    {
       "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "D3 T20 Vs D3 T20",
@@ -226,9 +302,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney5/mono.m3u8?token=1a2a06a7494b24843e49cfb81f1727d7ad1fb2e5-8a-1798652704-1798634704",
+          "stream_url": "https://khala.futvivosk.com:443/disney1/mono.m3u8?token=80d9032cdcb5c9a27093da49e850a3e39cfed4d2-9d-1798672506-1798654506",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney5"
+          "referer": "https://streamtp99a.sbs/global1.php?stream=disney1"
         }
       ],
       "id": "evt_e079d1ea82c0",
@@ -250,9 +326,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney4/mono.m3u8?token=57401b85e8ac862f01b2cb600d8847f0d9653d1d-c4-1798652704-1798634704",
+          "stream_url": "https://khala.futvivosk.com:443/disney3/mono.m3u8?token=1e9a826665cba9871e4fab5158b3bde7c6f71057-b1-1798672506-1798654506",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney4"
+          "referer": "https://streamtp99a.sbs/global1.php?stream=disney3"
         }
       ],
       "id": "evt_5028acf057b4",
@@ -274,9 +350,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney3/mono.m3u8?token=0819268720ebdf43f1f0b430aef04becbceb2f99-78-1798652704-1798634704",
+          "stream_url": "https://khala.futvivosk.com:443/disney2/mono.m3u8?token=c41b820ac715880317f833542bdb7e028626bb36-ba-1798672505-1798654505",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney3"
+          "referer": "https://streamtp99a.sbs/global1.php?stream=disney2"
         }
       ],
       "id": "evt_45035b2fa202",
@@ -298,9 +374,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney2/mono.m3u8?token=87272efb2750a0b0e4a9e7a0fe5ac3acc66a9693-6b-1798652704-1798634704",
+          "stream_url": "https://khala.futvivosk.com:443/disney4/mono.m3u8?token=e67c7c635b1cafc090c6ce6d6301d1f538e682c2-d1-1798672505-1798654505",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney2"
+          "referer": "https://streamtp99a.sbs/global1.php?stream=disney4"
         }
       ],
       "id": "evt_d2e25c368ab7",
@@ -322,9 +398,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=db41d136bbaa162c95aa44623e5898e3cd6d74fd-e8-1798652704-1798634704",
+          "stream_url": "https://khala.futvivosk.com:443/disney5/mono.m3u8?token=5e124d93d6ba167a408160d33b4f5093780a24a3-9e-1798672505-1798654505",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
+          "referer": "https://streamtp99a.sbs/global1.php?stream=disney5"
         }
       ],
       "id": "evt_ec019929e633",
@@ -2494,82 +2570,6 @@
     {
       "status": "UPCOMING",
       "Category": "Basketball",
-      "event_name": "LDLC ASVEL Lyon-Villeurbanne Vs Olympiacos BC",
-      "eventInfo": {
-        "teamA": "LDLC ASVEL Lyon-Villeurbanne",
-        "teamB": "Olympiacos BC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3536/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3501/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "31/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2584b9253eea"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Bayern München Vs Beşiktaş JK",
-      "eventInfo": {
-        "teamA": "Bayern München",
-        "teamB": "Beşiktaş JK",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/26071/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6678/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "31/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.41/hls/D888.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_027643c4e2c7"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Norway U20 Vs Latvia U20",
-      "eventInfo": {
-        "teamA": "Norway U20",
-        "teamB": "Latvia U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43406/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39516/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "31/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 5 AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_eca1bd50e27b"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
       "event_name": "Virtus Bologna Vs EA7 Emporio Armani Milano",
       "eventInfo": {
         "teamA": "Virtus Bologna",
@@ -2607,7 +2607,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/MDDD.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -2629,7 +2631,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/MDDDAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -2651,7 +2655,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/MDDDAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -2673,7 +2679,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/MDDDA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
