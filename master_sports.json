@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:40:33 AM 31-12-2026",
+  "last_update_time": "02:50:17 AM 31-12-2026",
   "total_matches": 169,
-  "live_match": 21,
-  "upcoming_match": 143,
+  "live_match": 22,
+  "upcoming_match": 142,
   "ended_match": 5,
   "matches": [
     {
@@ -575,12 +575,6 @@
       },
       "streams": [
         {
-          "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb"
-        },
-        {
           "channel_name": "STAN SPORTS FHD",
           "stream_url": "https://dovomin.cyou/web718?x=.m3u8"
         },
@@ -663,6 +657,12 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
+          "channel_name": "fubo sports - aq",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb"
+        },
+        {
           "channel_name": "SKY SPORT - AQ",
           "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
         },
@@ -689,12 +689,6 @@
         "startTime": "31/12/2026 02:15:00 AM"
       },
       "streams": [
-        {
-          "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-        },
         {
           "channel_name": "STAN SPORTS FHD",
           "stream_url": "https://dovomin.cyou/web717?x=.m3u8"
@@ -786,6 +780,12 @@
           "channel_name": "Server - 11",
           "stream_url": "https://pull.niues.live/live/stream-304148_lhd.m3u8?auth_key=1798660332-0-0-b179444f51969a5e82c768691e5d6fe6",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "fubo sports - aq",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
         },
         {
           "channel_name": "SKY SPORTS PL - AQ",
@@ -1219,6 +1219,30 @@
       ],
       "isHot": false,
       "id": "evt_52b2ed902efb"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "New York Islanders Vs Washington Capitals",
+      "eventInfo": {
+        "teamA": "New York Islanders",
+        "teamB": "Washington Capitals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3703/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3691/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "31/12/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://am91cm5leq.fubo18.com/disney8/mono.m3u8?token=3e6eb54bee3eca85003016ecb279803800fd989e-a3-1798679706-1798661706",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://la18tv.su/vivo/canales.php?stream=disney8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bbe7a2680dce"
     },
     {
       "status": "UPCOMING",
@@ -3349,29 +3373,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "New York Islanders Vs Washington Capitals",
-      "eventInfo": {
-        "teamA": "New York Islanders",
-        "teamB": "Washington Capitals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3703/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3691/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "31/12/2026 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63708/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent%3DMozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A146.0%29+Gecko%2F20100101+Firefox%2F146.0"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_bbe7a2680dce"
     },
     {
       "status": "UPCOMING",
