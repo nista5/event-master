@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:40:19 AM 30-12-2026",
+  "last_update_time": "10:50:20 AM 30-12-2026",
   "total_matches": 106,
-  "live_match": 34,
-  "upcoming_match": 55,
+  "live_match": 35,
+  "upcoming_match": 54,
   "ended_match": 17,
   "matches": [
     {
@@ -1096,6 +1096,29 @@
       "id": "evt_dcee1ca03e40"
     },
     {
+      "status": "LIVE",
+      "Category": "Mixed Martial Arts",
+      "event_name": "YEREVAN Vs ARMENIA",
+      "eventInfo": {
+        "teamA": "YEREVAN",
+        "teamB": "ARMENIA",
+        "teamAFlag": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "teamBFlag": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "eventName": "Hype Dubai",
+        "event_logo": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "startTime": "30/12/2026 11:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1/4d165f326fa043c4a001ba1bf7ad013a/cenc.mpd",
+          "drm_key": "5df5adf50da0ba3a3b74a3897b7fef5b:56932386794d03e1ba97a188b7efb796"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3e764713babb"
+    },
+    {
       "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "D3 T20 Vs D3 T20",
@@ -1870,29 +1893,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Mixed Martial Arts",
-      "event_name": "YEREVAN Vs ARMENIA",
-      "eventInfo": {
-        "teamA": "YEREVAN",
-        "teamB": "ARMENIA",
-        "teamAFlag": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-        "teamBFlag": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-        "eventName": "Hype Dubai",
-        "event_logo": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-        "startTime": "30/12/2026 11:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1/4d165f326fa043c4a001ba1bf7ad013a/cenc.mpd",
-          "drm_key": "5df5adf50da0ba3a3b74a3897b7fef5b:56932386794d03e1ba97a188b7efb796"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3e764713babb"
     },
     {
       "status": "UPCOMING",
