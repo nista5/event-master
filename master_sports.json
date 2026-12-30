@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:24 AM 31-12-2026",
-  "total_matches": 168,
+  "last_update_time": "03:40:21 AM 31-12-2026",
+  "total_matches": 171,
   "live_match": 22,
-  "upcoming_match": 141,
+  "upcoming_match": 144,
   "ended_match": 5,
   "matches": [
     {
@@ -3785,6 +3785,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Felgueiras Vs CF Estrela Amadora",
+      "eventInfo": {
+        "teamA": "Felgueiras",
+        "teamB": "CF Estrela Amadora",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3030/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
+        "eventName": "Taça de Portugal",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",
+        "startTime": "31/12/2026 05:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5d26ae460fa1"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "Cincinnati Bengals Vs Baltimore Ravens",
       "eventInfo": {
@@ -3804,6 +3826,50 @@
       ],
       "isHot": false,
       "id": "evt_e59c0d6670af"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Auckland FC Vs Adelaide United",
+      "eventInfo": {
+        "teamA": "Auckland FC",
+        "teamB": "Adelaide United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/800224/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "01/01/2027 10:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4d4c7e3dbcac"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Western Sydney Wanderers Vs Macarthur FC",
+      "eventInfo": {
+        "teamA": "Western Sydney Wanderers",
+        "teamB": "Macarthur FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/72926/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "01/01/2027 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6e47218de62e"
     },
     {
       "status": "UPCOMING",
