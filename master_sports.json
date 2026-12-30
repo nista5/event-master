@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:20:22 PM 30-12-2026",
+  "last_update_time": "07:30:25 PM 30-12-2026",
   "total_matches": 201,
-  "live_match": 41,
+  "live_match": 42,
   "upcoming_match": 142,
-  "ended_match": 18,
+  "ended_match": 17,
   "matches": [
     {
       "status": "LIVE",
@@ -1232,6 +1232,60 @@
       ],
       "isHot": false,
       "id": "evt_3e764713babb"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "Perth Scorchers Vs Sydney Thunder",
+      "eventInfo": {
+        "teamA": "Perth Scorchers",
+        "teamB": "Sydney Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "30/12/2026 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SandBrix - HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/IBBB.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd",
+          "drm_key": "a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd",
+          "drm_key": "a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3c0e9d3794ac"
     },
     {
       "status": "LIVE",
@@ -4055,60 +4109,6 @@
       ],
       "isHot": false,
       "id": "evt_bae6f19e6dde"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "Perth Scorchers vs Sydney Thunder",
-      "eventInfo": {
-        "teamA": "Perth Scorchers",
-        "teamB": "Sydney Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "30/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "SandBrix - HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/IBBB.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd",
-          "drm_key": "a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd",
-          "drm_key": "a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        }
-      ],
-      "id": "evt_22968",
-      "isHot": false
     },
     {
       "status": "ENDED",
