@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:20:40 AM 30-12-2026",
+  "last_update_time": "08:30:23 AM 30-12-2026",
   "total_matches": 106,
-  "live_match": 30,
-  "upcoming_match": 59,
+  "live_match": 31,
+  "upcoming_match": 58,
   "ended_match": 17,
   "matches": [
     {
@@ -1016,6 +1016,28 @@
       "id": "evt_5dcbebfca42a"
     },
     {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Seattle Kraken Vs Philadelphia Flyers",
+      "eventInfo": {
+        "teamA": "Seattle Kraken",
+        "teamB": "Philadelphia Flyers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3699/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "30/12/2026 08:40:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_78d6435efbbc"
+    },
+    {
       "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "D3 T20 Vs D3 T20",
@@ -1845,28 +1867,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Seattle Kraken Vs Philadelphia Flyers",
-      "eventInfo": {
-        "teamA": "Seattle Kraken",
-        "teamB": "Philadelphia Flyers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3699/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "30/12/2026 08:40:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_78d6435efbbc"
     },
     {
       "status": "UPCOMING",
