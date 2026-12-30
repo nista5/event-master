@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:20:19 AM 31-12-2026",
+  "last_update_time": "03:30:24 AM 31-12-2026",
   "total_matches": 168,
   "live_match": 22,
   "upcoming_match": 141,
@@ -581,6 +581,18 @@
       },
       "streams": [
         {
+          "channel_name": "PEACOCK TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u501scj9j0/out/v1/75696a24b71a48c892a2bc22b5118715/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "c25e6558bbb03e456c707c132e48f68a:84bba512d64f837d4efb5dbe5d6f87c2"
+        },
+        {
+          "channel_name": "CAZE TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
+        },
+        {
           "channel_name": "STAN SPORTS FHD",
           "stream_url": "https://dovomin.cyou/web718?x=.m3u8"
         },
@@ -667,6 +679,18 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb"
+        },
+        {
+          "channel_name": "SKY SPORTS (DE/EN)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6"
+        },
+        {
+          "channel_name": "DAZN SPORTS (ES)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/quu8blm2wr/out/v1/d9248fbe404a447d93adedf05bce000b/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "a5ac571d4908dc45013330368d23acf2:c15c8a8725eea8b2f31860cfd6f152ce"
         },
         {
           "channel_name": "SKY SPORT - AQ",
@@ -1471,6 +1495,10 @@
           "channel_name": "TAPMAD - AQ",
           "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "referer": "https://tapmad.com/"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "id": "evt_7e06ff1bc2dd",
@@ -1489,7 +1517,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
         "startTime": "01/01/2027 11:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_cf79d94d93c5",
       "isHot": false
     },
@@ -1506,7 +1539,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
         "startTime": "01/01/2027 02:15:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_3968793c9ba6",
       "isHot": false
     },
@@ -3092,6 +3130,12 @@
       },
       "streams": [
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=ff4d63eb83600d1a993cb9aa9677f68f7cfb1e25-d5-1798704014-1798650014",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
@@ -3133,6 +3177,22 @@
       },
       "streams": [
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660930-0-0-4c7d370056806b8ccf620a77f93b3c56",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=bb4df86587e85813a001dff923faed8176889005-36-1798704015-1798650015",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
@@ -3156,6 +3216,12 @@
         "startTime": "31/12/2026 07:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660918-0-0-fe93e040031b5bad0a6be13fb14f0279",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=fb0799a1c7f50bf39362fa40a375569eb68978ad-1c-1798704016-1798650016",
@@ -3181,6 +3247,12 @@
       },
       "streams": [
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=aa2d4719bad3897654a05714dc3d92e88bb64ff9-a6-1798704017-1798650017",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
@@ -3205,6 +3277,12 @@
       },
       "streams": [
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660920-0-0-75bfbdf0713b009770e8e8635bfac74e",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=f78acc91e1348a05dd66a4461fe072f012fc03dc-0c-1798704018-1798650018",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
@@ -3228,6 +3306,12 @@
         "startTime": "31/12/2026 09:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=36b6d631febad2bbf529becb2011da1eed3f501f-33-1798704019-1798650019",
