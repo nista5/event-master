@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:00:26 PM 30-12-2026",
-  "total_matches": 106,
-  "live_match": 33,
-  "upcoming_match": 54,
-  "ended_match": 19,
+  "last_update_time": "12:10:20 PM 30-12-2026",
+  "total_matches": 114,
+  "live_match": 34,
+  "upcoming_match": 62,
+  "ended_match": 18,
   "matches": [
     {
       "status": "LIVE",
@@ -98,48 +98,6 @@
         }
       ],
       "id": "evt_4df9e53e5ffe",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Los Angeles Lakers vs Houston Rockets",
-      "eventInfo": {
-        "teamA": "Los Angeles Lakers",
-        "teamB": "Houston Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/12/2026 09:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63682/load-playlist?",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live-ng.kinescopecdn.net/2016530e-45cf-4a33-9bbe-803e0540157b/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.44/hls/TTTTAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "NBC SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
-        }
-      ],
-      "id": "evt_22963",
       "isHot": false
     },
     {
@@ -989,6 +947,54 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Portland Trail Blazers Vs Brooklyn Nets",
+      "eventInfo": {
+        "teamA": "Portland Trail Blazers",
+        "teamB": "Brooklyn Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=b43db822cb64d7cfd18dbfcc0d2485fecff87fe0-ed-1798614012-1798560012",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_370ca97e1691"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings Vs Philadelphia 76ers",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "Philadelphia 76ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=ab7e43f8f7de3addbfe3f88684daccebeb3751c0-73-1798614013-1798560013",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3b2678e5dae0"
+    },
+    {
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Anaheim Ducks Vs Toronto Maple Leafs",
       "eventInfo": {
@@ -1561,6 +1567,57 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Dundee United vs Celtic",
+      "eventInfo": {
+        "teamA": "Dundee United",
+        "teamB": "Celtic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2349/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
+        "eventName": "Scottish Premiership",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "startTime": "31/12/2026 01:45:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22970",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Rangers vs Dundee FC",
+      "eventInfo": {
+        "teamA": "Rangers",
+        "teamB": "Dundee FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2351/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2357/image",
+        "eventName": "Scottish Premiership",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "startTime": "31/12/2026 01:45:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22971",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Detroit Pistons vs New Orleans Pelicans",
+      "eventInfo": {
+        "teamA": "Detroit Pistons",
+        "teamB": "New Orleans Pelicans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 06:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22975",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "All Elite Wrestling AEW",
       "eventInfo": {
@@ -1574,6 +1631,113 @@
       },
       "streams": [],
       "id": "evt_550",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Toronto Raptors vs Washington Wizards",
+      "eventInfo": {
+        "teamA": "Toronto Raptors",
+        "teamB": "Washington Wizards",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 06:30:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22976",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Chicago Bulls vs Boston Celtics",
+      "eventInfo": {
+        "teamA": "Chicago Bulls",
+        "teamB": "Boston Celtics",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22977",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Phoenix Suns vs Philadelphia 76ers",
+      "eventInfo": {
+        "teamA": "Phoenix Suns",
+        "teamB": "Philadelphia 76ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22978",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Utah Jazz vs New York Knicks",
+      "eventInfo": {
+        "teamA": "Utah Jazz",
+        "teamB": "New York Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22979",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Golden State Warriors vs Houston Rockets",
+      "eventInfo": {
+        "teamA": "Golden State Warriors",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 09:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22980",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Ettifaq vs Al-Fayha",
+      "eventInfo": {
+        "teamA": "Al-Ettifaq",
+        "teamB": "Al-Fayha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "31/12/2026 07:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "id": "evt_22972",
       "isHot": false
     },
     {
@@ -1879,28 +2043,6 @@
       ],
       "isHot": false,
       "id": "evt_88218d331e39"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Ettifaq Vs Al-Fayha",
-      "eventInfo": {
-        "teamA": "Al-Ettifaq",
-        "teamB": "Al-Fayha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "31/12/2026 07:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_99f3437c537b"
     },
     {
       "status": "UPCOMING",
@@ -2426,49 +2568,25 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
-      "event_name": "Sacramento Kings vs Philadelphia 76ers",
+      "event_name": "Los Angeles Lakers vs Houston Rockets",
       "eventInfo": {
-        "teamA": "Sacramento Kings",
-        "teamB": "Philadelphia 76ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/12/2026 09:00:00 AM"
+        "startTime": "30/12/2026 09:30:00 AM"
       },
       "streams": [
         {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=ab7e43f8f7de3addbfe3f88684daccebeb3751c0-73-1798614013-1798560013",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba8"
+          "channel_name": "NBC SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
         }
       ],
-      "id": "evt_22961",
-      "isHot": false
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Portland Trail Blazers vs Brooklyn Nets",
-      "eventInfo": {
-        "teamA": "Portland Trail Blazers",
-        "teamB": "Brooklyn Nets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=b43db822cb64d7cfd18dbfcc0d2485fecff87fe0-ed-1798614012-1798560012",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba7"
-        }
-      ],
-      "id": "evt_22962",
+      "id": "evt_22963",
       "isHot": false
     },
     {
