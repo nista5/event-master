@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:10:17 AM 30-12-2026",
+  "last_update_time": "07:20:33 AM 30-12-2026",
   "total_matches": 122,
-  "live_match": 51,
-  "upcoming_match": 63,
+  "live_match": 52,
+  "upcoming_match": 62,
   "ended_match": 8,
   "matches": [
     {
@@ -1298,6 +1298,12 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63629/load-playlist?&.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63629?ad=111"
+        },
+        {
+          "channel_name": "HD QUALITY",
           "stream_url": "https://live-ng.kinescopecdn.net/61fdf8b4-8e78-4800-b090-b0aa9cd4628c/master.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -1328,6 +1334,12 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63637/load-playlist?&.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63637?ad=111"
+        },
+        {
+          "channel_name": "HD QUALITY",
           "stream_url": "https://live-ng.kinescopecdn.net/e7978516-14bb-4c39-92da-ff6bc4e82855/master.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -1957,6 +1969,42 @@
       ],
       "isHot": false,
       "id": "evt_0065d0a9da1b"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Sweden U20 Vs Germany U20",
+      "eventInfo": {
+        "teamA": "Sweden U20",
+        "teamB": "Germany U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39512/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43405/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "30/12/2026 07:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN SPORTS 4 AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7971b0f5f269"
     },
     {
       "status": "UPCOMING",
@@ -2788,42 +2836,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Sweden U20 Vs Germany U20",
-      "eventInfo": {
-        "teamA": "Sweden U20",
-        "teamB": "Germany U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39512/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43405/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "30/12/2026 07:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "TSN SPORTS 4 AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "TSN SPORTS 5 AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7971b0f5f269"
     },
     {
       "status": "UPCOMING",
