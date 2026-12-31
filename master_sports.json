@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:24 PM 31-12-2026",
-  "total_matches": 162,
-  "live_match": 4,
+  "last_update_time": "07:40:17 PM 31-12-2026",
+  "total_matches": 163,
+  "live_match": 5,
   "upcoming_match": 149,
   "ended_match": 9,
   "matches": [
@@ -42,10 +42,6 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://gateway33.vaughnsoft.net/vl/samm44.m3u8"
-        },
-        {
           "channel_name": "t sports - aq",
           "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
@@ -70,10 +66,6 @@
           "channel_name": "Server - 2",
           "stream_url": "https://sadid.ziboplay.info/server/T-SPORTS-HD.m3u8",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
         }
       ],
       "id": "evt_64090e6e8695",
@@ -166,6 +158,12 @@
           "stream_url": "http://193.47.62.41/hls/F777AAAQAQQQ.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false"
         }
       ],
       "id": "evt_22972",
@@ -225,6 +223,36 @@
       ],
       "isHot": false,
       "id": "evt_7a7c0aba19b2"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "D3 Trophy T20 Vs D3 Trophy T20",
+      "eventInfo": {
+        "teamA": "D3 Trophy T20",
+        "teamB": "D3 Trophy T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "eventName": "D3 Trophy T20 2026",
+        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+        "startTime": "31/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "T SPORTS FHD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://gateway33.vaughnsoft.net/vl/samm44.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7cff5264b4fb"
     },
     {
       "status": "UPCOMING",
