@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:40:20 PM 31-12-2026",
-  "total_matches": 150,
+  "last_update_time": "02:50:18 PM 31-12-2026",
+  "total_matches": 160,
   "live_match": 3,
-  "upcoming_match": 129,
+  "upcoming_match": 139,
   "ended_match": 18,
   "matches": [
     {
@@ -94,12 +94,6 @@
       },
       "streams": [
         {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
-        },
-        {
           "channel_name": "TAPMAD FHD",
           "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
@@ -148,7 +142,13 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
-          "channel_name": "WILLOW ALT",
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
+        },
+        {
+          "channel_name": "willow - alt",
           "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
@@ -861,7 +861,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
         "startTime": "02/01/2027 05:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_ac301ace11b4",
       "isHot": false
     },
@@ -936,7 +941,12 @@
         "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v7/Competitions/light/11",
         "startTime": "02/01/2027 07:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_acb99df2f2a0",
       "isHot": false
     },
@@ -953,7 +963,12 @@
         "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v2/Competitions/light/12",
         "startTime": "02/01/2027 07:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_bcaac6a9b202",
       "isHot": false
     },
@@ -987,7 +1002,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
         "startTime": "02/01/2027 08:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_7d1b3abdf58e",
       "isHot": false
     },
@@ -1004,7 +1024,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
         "startTime": "02/01/2027 08:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_ea471f2b6ef9",
       "isHot": false
     },
@@ -1209,7 +1234,12 @@
         "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v7/Competitions/light/11",
         "startTime": "02/01/2027 09:15:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_4edcb9825545",
       "isHot": false
     },
@@ -1226,7 +1256,12 @@
         "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v2/Competitions/light/12",
         "startTime": "02/01/2027 09:15:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_6f764c280bae",
       "isHot": false
     },
@@ -1243,7 +1278,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image",
         "startTime": "02/01/2027 10:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_802e501e478d",
       "isHot": false
     },
@@ -1294,7 +1334,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
         "startTime": "02/01/2027 11:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_883a14d9e985",
       "isHot": false
     },
@@ -1335,7 +1380,12 @@
         "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v7/Competitions/light/11",
         "startTime": "02/01/2027 11:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_6586b14478ea",
       "isHot": false
     },
@@ -1369,7 +1419,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
         "startTime": "03/01/2027 01:45:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_dcc8356e07d7",
       "isHot": false
     },
@@ -1386,7 +1441,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image",
         "startTime": "03/01/2027 02:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_21043d9aceb3",
       "isHot": false
     },
@@ -1403,7 +1463,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image",
         "startTime": "03/01/2027 02:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_811f05501c25",
       "isHot": false
     },
@@ -1420,7 +1485,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image",
         "startTime": "03/01/2027 02:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_ab6dc35f5aa3",
       "isHot": false
     },
@@ -1437,7 +1507,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image",
         "startTime": "03/01/2027 02:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_828d481482b9",
       "isHot": false
     },
@@ -1454,7 +1529,12 @@
         "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v7/Competitions/light/11",
         "startTime": "03/01/2027 02:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_006d829b5484",
       "isHot": false
     },
@@ -1471,7 +1551,12 @@
         "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v2/Competitions/light/12",
         "startTime": "03/01/2027 02:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "id": "evt_8550d160b6ed",
       "isHot": false
     },
@@ -1627,7 +1712,14 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
         "startTime": "03/01/2027 05:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63742/load-playlist",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63742?ad=111"
+        }
+      ],
       "id": "evt_6b5dd89fbbbe",
       "isHot": false
     },
@@ -2029,6 +2121,142 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Charlotte Hornets vs San Antonio Spurs",
+      "eventInfo": {
+        "teamA": "Charlotte Hornets",
+        "teamB": "San Antonio Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 12:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22983",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Cleveland Cavaliers vs Los Angeles Clippers",
+      "eventInfo": {
+        "teamA": "Cleveland Cavaliers",
+        "teamB": "Los Angeles Clippers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 02:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22984",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Atlanta Hawks vs Milwaukee Bucks",
+      "eventInfo": {
+        "teamA": "Atlanta Hawks",
+        "teamB": "Milwaukee Bucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 02:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22985",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Indiana Pacers vs Orlando Magic",
+      "eventInfo": {
+        "teamA": "Indiana Pacers",
+        "teamB": "Orlando Magic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 02:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22986",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Minnesota Timberwolves vs Denver Nuggets",
+      "eventInfo": {
+        "teamA": "Minnesota Timberwolves",
+        "teamB": "Denver Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 03:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22987",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings vs Brooklyn Nets",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "Brooklyn Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 05:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22988",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "New Orleans Pelicans vs Los Angeles Lakers",
+      "eventInfo": {
+        "teamA": "New Orleans Pelicans",
+        "teamB": "Los Angeles Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 07:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22989",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Oklahoma City Thunder vs Miami Heat",
+      "eventInfo": {
+        "teamA": "Oklahoma City Thunder",
+        "teamB": "Miami Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 07:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22990",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Cincinnati Bengals vs Baltimore Ravens",
       "eventInfo": {
@@ -2042,6 +2270,23 @@
       },
       "streams": [],
       "id": "evt_22964",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Phoenix Suns vs New York Knicks",
+      "eventInfo": {
+        "teamA": "Phoenix Suns",
+        "teamB": "New York Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 08:00:00 AM"
+      },
+      "streams": [],
+      "id": "evt_22991",
       "isHot": false
     },
     {
@@ -2423,6 +2668,28 @@
       ],
       "isHot": false,
       "id": "evt_ba148c073961"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Real Valladolid Vs Burgos Club de Fútbol",
+      "eventInfo": {
+        "teamA": "Real Valladolid",
+        "teamB": "Burgos Club de Fútbol",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "02/01/2027 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_63abef43e817"
     },
     {
       "status": "UPCOMING",
