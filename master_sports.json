@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:10:18 AM 31-12-2026",
+  "last_update_time": "08:20:28 AM 31-12-2026",
   "total_matches": 166,
-  "live_match": 20,
-  "upcoming_match": 134,
+  "live_match": 21,
+  "upcoming_match": 133,
   "ended_match": 12,
   "matches": [
     {
@@ -1059,6 +1059,30 @@
       ],
       "isHot": false,
       "id": "evt_88218d331e39"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Vancouver Canucks Vs Seattle Kraken",
+      "eventInfo": {
+        "teamA": "Vancouver Canucks",
+        "teamB": "Seattle Kraken",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/381707/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "31/12/2026 08:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://live-ng.kinescopecdn.net/9dcabbb9-9d4a-4bde-b2cf-10409d921ab0/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f8b4c3f80a34"
     },
     {
       "status": "UPCOMING",
@@ -2527,7 +2551,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=e122ed2b7d9b2c7cf3a16e5faad3d6c25c92bd67-36-1798727409-1798673409",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba4"
         }
       ],
       "id": "evt_c9993d14923f",
@@ -3184,30 +3210,6 @@
     {
       "status": "UPCOMING",
       "Category": "Hockey",
-      "event_name": "Vancouver Canucks Vs Seattle Kraken",
-      "eventInfo": {
-        "teamA": "Vancouver Canucks",
-        "teamB": "Seattle Kraken",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/381707/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "31/12/2026 08:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://live-ng.kinescopecdn.net/9dcabbb9-9d4a-4bde-b2cf-10409d921ab0/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f8b4c3f80a34"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
       "event_name": "Los Angeles Kings Vs Toronto Maple Leafs",
       "eventInfo": {
         "teamA": "Los Angeles Kings",
@@ -3329,7 +3331,9 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/espn5/mono.m3u8?token=e2175b505755c2dbdda757861862c34e60994546-6d-1798727416-1798673416",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=espn5"
         }
       ],
       "isHot": false,
