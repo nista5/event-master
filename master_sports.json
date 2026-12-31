@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:21 AM 31-12-2026",
+  "last_update_time": "10:40:17 AM 31-12-2026",
   "total_matches": 165,
-  "live_match": 16,
+  "live_match": 13,
   "upcoming_match": 131,
-  "ended_match": 18,
+  "ended_match": 21,
   "matches": [
     {
       "status": "LIVE",
@@ -676,66 +676,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Phoenix Suns vs Philadelphia 76ers",
-      "eventInfo": {
-        "teamA": "Phoenix Suns",
-        "teamB": "Philadelphia 76ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "31/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.59/hls/QAQAQAAAAQQQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "id": "evt_22978",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Utah Jazz vs New York Knicks",
-      "eventInfo": {
-        "teamA": "Utah Jazz",
-        "teamB": "New York Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "31/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660920-0-0-75bfbdf0713b009770e8e8635bfac74e",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.50/hls/QAQAQAAAAQQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "id": "evt_22979",
-      "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "Golden State Warriors vs Houston Rockets",
       "eventInfo": {
         "teamA": "Golden State Warriors",
@@ -768,36 +708,6 @@
       ],
       "id": "evt_22980",
       "isHot": false
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Germany U20 Vs Slovakia U20",
-      "eventInfo": {
-        "teamA": "Germany U20",
-        "teamB": "Slovakia U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43405/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7961/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "31/12/2026 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 5 AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_97e576f7b475"
     },
     {
       "status": "LIVE",
@@ -3728,31 +3638,61 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
-      "event_name": "Chicago Bulls vs Boston Celtics",
+      "event_name": "Phoenix Suns vs Philadelphia 76ers",
       "eventInfo": {
-        "teamA": "Chicago Bulls",
-        "teamB": "Boston Celtics",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamA": "Phoenix Suns",
+        "teamB": "Philadelphia 76ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "31/12/2026 07:00:00 AM"
+        "startTime": "31/12/2026 08:00:00 AM"
       },
       "streams": [
         {
           "channel_name": "HD SERVER",
-          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660918-0-0-fe93e040031b5bad0a6be13fb14f0279",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.59/hls/QAQAQAAAAQQQ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "id": "evt_22978",
+      "isHot": false
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Utah Jazz vs New York Knicks",
+      "eventInfo": {
+        "teamA": "Utah Jazz",
+        "teamB": "New York Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660920-0-0-75bfbdf0713b009770e8e8635bfac74e",
           "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false"
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "http://193.47.62.55/hls/QAQAQAAAA.m3u8",
+          "stream_url": "http://193.47.62.50/hls/QAQAQAAAAQQ.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
       ],
-      "id": "evt_22977",
+      "id": "evt_22979",
       "isHot": false
     },
     {
@@ -4219,6 +4159,36 @@
     },
     {
       "status": "ENDED",
+      "Category": "Hockey",
+      "event_name": "Germany U20 Vs Slovakia U20",
+      "eventInfo": {
+        "teamA": "Germany U20",
+        "teamB": "Slovakia U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43405/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7961/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "31/12/2026 04:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_97e576f7b475"
+    },
+    {
+      "status": "ENDED",
       "Category": "Basketball",
       "event_name": "Detroit Pistons Vs New Orleans Pelicans",
       "eventInfo": {
@@ -4352,6 +4322,36 @@
       ],
       "isHot": false,
       "id": "evt_88218d331e39"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Chicago Bulls Vs Boston Celtics",
+      "eventInfo": {
+        "teamA": "Chicago Bulls",
+        "teamB": "Boston Celtics",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660918-0-0-fe93e040031b5bad0a6be13fb14f0279",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "http://193.47.62.55/hls/QAQAQAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4d81182aaa80"
     }
   ]
 }
