@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:40:19 PM 31-12-2026",
+  "last_update_time": "08:50:16 PM 31-12-2026",
   "total_matches": 163,
   "live_match": 4,
   "upcoming_match": 149,
@@ -202,23 +202,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "River Plate Vs Inter Miami",
-      "eventInfo": {
-        "teamA": "River Plate",
-        "teamB": "Inter Miami",
-        "teamAFlag": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/868",
-        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/54729",
-        "eventName": "Club Friendlies",
-        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:54.png/v4/Competitions/light/321",
-        "startTime": "19/01/2027 11:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_ab6fd1afdb91",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Al-Kholood Vs Al Hazm",
       "eventInfo": {
         "teamA": "Al-Kholood",
@@ -231,11 +214,40 @@
       },
       "streams": [
         {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel18.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798726760-0-0-15129cabf39a4fbb58789275f71ae638",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "id": "evt_58656322a8da",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "River Plate Vs Inter Miami",
+      "eventInfo": {
+        "teamA": "River Plate",
+        "teamB": "Inter Miami",
+        "teamAFlag": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/868",
+        "teamBFlag": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/54729",
+        "eventName": "Club Friendlies",
+        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:54.png/v4/Competitions/light/321",
+        "startTime": "19/01/2027 11:00:00 PM"
+      },
+      "streams": [],
+      "id": "evt_ab6fd1afdb91",
       "isHot": false
     },
     {
