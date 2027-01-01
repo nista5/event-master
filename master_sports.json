@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:10:16 AM 01-01-2027",
+  "last_update_time": "06:20:15 AM 01-01-2027",
   "total_matches": 177,
-  "live_match": 5,
-  "upcoming_match": 150,
+  "live_match": 6,
+  "upcoming_match": 149,
   "ended_match": 22,
   "matches": [
     {
@@ -176,6 +176,30 @@
       ],
       "isHot": false,
       "id": "evt_67d5240580a3"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Missouri Tigers Vs Baylor Bears",
+      "eventInfo": {
+        "teamA": "Missouri Tigers",
+        "teamB": "Baylor Bears",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4314/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4359/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "01/01/2027 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "ESPN SPORTS HD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_16988bde7716"
     },
     {
       "status": "UPCOMING",
@@ -1671,7 +1695,7 @@
       "streams": [
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-2b99ed31495cd7a7d8f7.m3u8?cdn=1",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-32b5f77ecd5033655548.m3u8?cdn=1",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://sportsbite.org"
         }
@@ -2628,30 +2652,6 @@
       "streams": [],
       "id": "evt_6",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Missouri Tigers Vs Baylor Bears",
-      "eventInfo": {
-        "teamA": "Missouri Tigers",
-        "teamB": "Baylor Bears",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4314/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4359/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "01/01/2027 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "ESPN SPORTS HD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "drm_key": "64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_16988bde7716"
     },
     {
       "status": "UPCOMING",
