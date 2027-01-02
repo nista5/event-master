@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:40:14 PM 02-01-2027",
+  "last_update_time": "06:50:15 PM 02-01-2027",
   "total_matches": 95,
-  "live_match": 3,
-  "upcoming_match": 83,
+  "live_match": 5,
+  "upcoming_match": 81,
   "ended_match": 9,
   "matches": [
     {
@@ -126,13 +126,12 @@
       },
       "streams": [
         {
-          "channel_name": "LiveZoneTV FHD",
-          "stream_url": "https://pull.fmp.live/live/live_66793_lud.m3u8?auth_key=1798899508-0-0-ca8e9715caa229441b5f0adb5aa1cbf9"
+          "channel_name": "STAN SPORTS FHD",
+          "stream_url": "https://dovomin.cyou/web712?x=.m3u8"
         },
         {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63868/load-playlist-multi",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          "channel_name": "LiveZoneTV FHD",
+          "stream_url": "https://pull.fmp.live/live/live_66793_lud.m3u8?auth_key=1798899508-0-0-ca8e9715caa229441b5f0adb5aa1cbf9"
         },
         {
           "channel_name": "HD SERVER",
@@ -176,6 +175,11 @@
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
         },
         {
+          "channel_name": "LiveZoneTV LIVE",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63868/load-playlist-multi",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
           "channel_name": "STAN SPORTS AQ (AUS) ",
           "stream_url": "https://fastlylive.stan.video/out/v1/live/live-8669566B/CENCxHD/timeline.mpd",
           "drm_key": "6fdde31a1ffe3e2a84c4a2af681ba467:fb10757d475f504a76933326cea7d4b0"
@@ -191,7 +195,7 @@
       "id": "evt_8a00576345e6"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Rayo Vallecano Vs Atlético Madrid",
       "eventInfo": {
@@ -214,7 +218,7 @@
       "id": "evt_f33f9a855cdc"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Eibar Vs Real Sociedad B",
       "eventInfo": {
